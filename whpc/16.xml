@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="utf-8"?><root>
+  <Pager Name="657a4570-1a39-4d94-afa9-0a2a5ffe330c" TotalTime="7200" Sort="true" ExamType="0" PageSortRadix="1">
+    <QuestionType ID="qt559" Title="思想政治[单选题]" Sort="false"/>
+    <QuestionType ID="qt560" Title="思想政治[多选题]" Sort="false"/>
+    <QuestionType ID="qt566" Title="思想政治[简答题]" Sort="false"/>
+    <QuestionType ID="qt549" Title="语文[单选题]" Sort="false"/>
+    <QuestionType ID="qt550" Title="语文[多选题]" Sort="false"/>
+    <QuestionType ID="qt564" Title="语文[简答题]" Sort="false"/>
+    <QuestionType ID="qt544" Title="历史[单选题]" Sort="false"/>
+    <QuestionType ID="qt552" Title="数学[单选题]" Sort="false"/>
+    <QuestionType ID="qt554" Title="数学[判断题]" Sort="false"/>
+    <QuestionType ID="qt555" Title="英语[单选题]" Sort="false"/>
+    <QuestionType ID="qt565" Title="英语[简答题]" Sort="false"/>
+    <QuestionType ID="qt562" Title="信息技术[单选题]" Sort="false"/>
+    <QuestionType ID="qt563" Title="信息技术[判断题]" Sort="false"/>
+    <Question QID="q41048" GID="fde8b2cf-2aa7-464d-8ec7-7b24e86a9584" TypeModul="singleChoose" ParentTitle="t0" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[在阅览室内，同学们遵守规则，文明阅读 ]]></List>
+        <List Value="2"><![CDATA[大街上，人们使用共享单车，绿色出行，有序停放 ]]></List>
+        <List Value="4"><![CDATA[在电影院，有人三五成群，大声讨论影片内容 ]]></List>
+        <List Value="8"><![CDATA[同学们积极进行垃圾分类，低碳出行 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41049" GID="afea2b27-d7f5-46ed-a8e3-66659558bd26" TypeModul="singleChoose" ParentTitle="t1" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[技术工人应遵守操作规程，保证产品质量 ]]></List>
+        <List Value="2"><![CDATA[酒店服务人员应微笑服务，善于沟通 ]]></List>
+        <List Value="4"><![CDATA[超市营业员应具有良好语言能力，熟知产品种类和性能 ]]></List>
+        <List Value="8"><![CDATA[导游应该服务周到，满足游客提出的所有要求 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41050" GID="a2a6575b-5ba6-45c9-9acf-65cbcf533fe3" TypeModul="singleChoose" ParentTitle="t2" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[中国式现代化是中国共产党领导的社会主义现代化 ]]></List>
+        <List Value="2"><![CDATA[中国式现代化既有各国现代化的共同特征，更有基于自己国情的中国特色 ]]></List>
+        <List Value="4"><![CDATA[中国式现代化是走和平发展道路的现代化 ]]></List>
+        <List Value="8"><![CDATA[中国式现代化超越了各国社会发展规律，是中国所特有的现代化 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41051" GID="c49de28e-bbd3-4ab7-b447-f0fd12eed23c" TypeModul="singleChoose" ParentTitle="t3" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[培育和壮大新兴产业，实现经济高速发展]]></List>
+        <List Value="2"><![CDATA[实施多元化开放战略，优化对外开放格局]]></List>
+        <List Value="4"><![CDATA[实施创新驱动发展战略，推动高质量发展]]></List>
+        <List Value="8"><![CDATA[优化经济结构，经济发展环境明显好转]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41052" GID="bf82028c-dbc3-4ee2-97a7-92640bb04e0a" TypeModul="singleChoose" ParentTitle="t4" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[融汇中西才能促进中国文化的发展]]></List>
+        <List Value="2"><![CDATA[文明因多样而交流，因交流而互鉴，因互鉴而发展]]></List>
+        <List Value="4"><![CDATA[只有国际化的文学作品才是当前的主流]]></List>
+        <List Value="8"><![CDATA[中华文化在中西文化交流中是主导力量]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41053" GID="dd67b318-c078-435c-bd99-43e8d5eaaf47" TypeModul="singleChoose" ParentTitle="t5" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[人民安居乐业是国家安全的保证]]></List>
+        <List Value="2"><![CDATA[人人都是维护国家安全的主角]]></List>
+        <List Value="4"><![CDATA[依法服兵役是公民的基本义务]]></List>
+        <List Value="8"><![CDATA[维护国家安全是军人的事，与我们无关]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41054" GID="55714d5b-4154-4a9c-8893-e73af8fd9cd7" TypeModul="singleChoose" ParentTitle="t6" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[生理发育]]></List>
+        <List Value="2"><![CDATA[性格特征]]></List>
+        <List Value="4"><![CDATA[兴趣爱好]]></List>
+        <List Value="8"><![CDATA[思维方式]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41055" GID="43609c2b-d3d6-49df-9412-fa804f4926ed" TypeModul="singleChoose" ParentTitle="t7" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[性格变得更暴躁 ]]></List>
+        <List Value="2"><![CDATA[行为容易失控 ]]></List>
+        <List Value="4"><![CDATA[可能违法犯罪 ]]></List>
+        <List Value="8"><![CDATA[获得他人尊重 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q37204" GID="99463f78-ea91-459a-a5df-93e5cad92353" TypeModul="singleChoose" ParentTitle="t8" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[职业知识技能]]></List>
+        <List Value="2"><![CDATA[职业行为习惯]]></List>
+        <List Value="4"><![CDATA[职业信念]]></List>
+        <List Value="8"><![CDATA[职业兴趣]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41056" GID="bba9b408-bd87-4ff1-b11c-be8bd2ab1b12" TypeModul="singleChoose" ParentTitle="t9" Score="2" LimitTime="0" Tid="qt559" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[能够正确认识并遵循节气规律，能动地改造世界 ]]></List>
+        <List Value="2"><![CDATA[能够创造节气规律，利用规律为人类造福 ]]></List>
+        <List Value="4"><![CDATA[能够把握和发展节气规律，预见农业生产变化的趋势 ]]></List>
+        <List Value="8"><![CDATA[创新特有的时间和知识体系，实现客观符合主观 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41057" GID="ff2b3f85-bed9-4d64-98bf-c07ab61845c7" TypeModul="MultiSelect" ParentTitle="t10" Score="3" LimitTime="0" Tid="qt560" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[职业道德能够促进个人的成长]]></List>
+        <List Value="2"><![CDATA[职业道德有利于促进企事业及行业的发展]]></List>
+        <List Value="4"><![CDATA[职业道德有利于助推我国经济的高质量发展]]></List>
+        <List Value="8"><![CDATA[践行职业道德能够迅速实现财富自由]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41058" GID="a4933485-b705-4d2e-9172-3f860c34583a" TypeModul="MultiSelect" ParentTitle="t11" Score="3" LimitTime="0" Tid="qt560" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[要看到事物发展的总趋势，对未来充满必胜信心]]></List>
+        <List Value="2"><![CDATA[要把握矛盾的基本属性，防止同一性向斗争性转化]]></List>
+        <List Value="4"><![CDATA[要敢于承认矛盾，积极寻找正确的方法消除矛盾]]></List>
+        <List Value="8"><![CDATA[要认识发展道路的曲折性，做好迎接困难的准备]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41059" GID="d5f615ba-4dd8-43e8-9cdc-5b5963b0b844" TypeModul="MultiSelect" ParentTitle="t12" Score="3" LimitTime="0" Tid="qt560" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[中国共产党的领导是人民当家作主和依法治国的根本保证]]></List>
+        <List Value="2"><![CDATA[人民当家作主是社会主义民主政治的本质特征]]></List>
+        <List Value="4"><![CDATA[依法治国是党领导人民治理国家的唯一方式]]></List>
+        <List Value="8"><![CDATA[人民民主专政的本质是公民当家作主]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41060" GID="073119d8-8b50-4deb-8aee-bc55636f172a" TypeModul="MultiSelect" ParentTitle="t13" Score="3" LimitTime="0" Tid="qt560" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[个体之间存在差异，每个人都有自己的长处和短处 ]]></List>
+        <List Value="2"><![CDATA[我们应该识别并利用个人优势，合理规划职业生涯 ]]></List>
+        <List Value="4"><![CDATA[要接纳自我，不断完善自我，更好地适应职场的需求 ]]></List>
+        <List Value="8"><![CDATA[可以根据个人喜好、能力随意制订职业生涯规划]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41061" GID="d8218327-e1ef-4dfe-9216-128b5bad7048" TypeModul="writer" ParentTitle="t14" Score="8" LimitTime="0" Tid="qt566" PC="HxAIPing.dll@1.0.0.0" Count="1"/>
+    <Question QID="q41062" GID="8783743d-f635-4e4a-a127-92c935112f99" TypeModul="singleChoose" ParentTitle="t15" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">近年来，北京电视台的几个文化类节目都办得</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">栩栩如生</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">。</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">诗句石破天惊逗秋雨创设出神奇绝妙的意境，确实是</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">妙手偶得</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">。</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">作者怀着激动的心情写下了这篇</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">行云流水</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">、洋洋洒脱的文章。</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">言及设计，顾先生</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">侃侃而谈</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">，与其争辩的外国专家心悦诚服。</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41063" GID="21f34cd4-ef2a-4328-bc84-d8b2b23531fc" TypeModul="singleChoose" ParentTitle="t16" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[小朋友们便不再原谅我会读“秩秩斯干”，却全都嘲笑起来了。 ]]></List>
+        <List Value="2"><![CDATA[到了喝春酒时，就开出来请大家尝尝。“补气、健脾、明目的哟！”母亲总是得意地说。 ]]></List>
+        <List Value="4"><![CDATA[今年的暑假，你是打算去九寨沟旅游呢？还是去西藏旅游？ ]]></List>
+        <List Value="8"><![CDATA[布谷鸟开始唱歌，劳动人民懂得它在唱什么：“阿公阿婆，割麦插禾。” ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41064" GID="5451bbba-d9cb-4c15-858d-e510cd3cb999" TypeModul="singleChoose" ParentTitle="t17" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">寄来</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">拜读</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">冒昧</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">雅正</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41065" GID="c2fb2e19-8344-4a98-ad97-9624226a515a" TypeModul="singleChoose" ParentTitle="t18" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[韩愈 ]]></List>
+        <List Value="2"><![CDATA[苏洵 ]]></List>
+        <List Value="4"><![CDATA[苏轼 ]]></List>
+        <List Value="8"><![CDATA[曾巩 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41066" GID="270d7c1d-dbab-4910-a0ea-e8ca67f7b67b" TypeModul="singleChoose" ParentTitle="t19" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[运用夸张手法，表现人物感情。 ]]></List>
+        <List Value="2"><![CDATA[运用白描手法，写人物动作、情态。 ]]></List>
+        <List Value="4"><![CDATA[写人物行为，烘托离愁别绪。 ]]></List>
+        <List Value="8"><![CDATA[运用虚拟想象手法，表达深厚的感情。 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41067" GID="2e8d28ca-dc74-416d-b667-b05073a00c8c" TypeModul="singleChoose" ParentTitle="t20" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[人生得意需尽欢 ]]></List>
+        <List Value="2"><![CDATA[天生我才必有用 ]]></List>
+        <List Value="4"><![CDATA[径须沽取对君酌 ]]></List>
+        <List Value="8"><![CDATA[与尔同消万古愁 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41068" GID="8ee40484-54b2-4448-b2dc-0d1bf17a9d4c" TypeModul="singleChoose" ParentTitle="t21" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">炽</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（chì）热　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">济济</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（jì）一堂</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">发</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">酵</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（jiào）　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">否</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（pǐ）极泰来</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">荫</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">庇</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（pì）　　自惭形</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">秽</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（huì）</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">媲</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（bǐ）美　　层</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">峦</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（luán）叠嶂</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41069" GID="ce0023eb-3792-4d27-a380-7946cd95fabf" TypeModul="singleChoose" ParentTitle="t22" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[散文的特点是“形散神聚”，“形散”是说在选材方面极为广泛，表现的形式灵活多样等；“神聚”是指文章的立意深远，主题高度集中。 ]]></List>
+        <List Value="2"><![CDATA[小说可以不受时空限制，兼用叙述人的语言和人物的语言，自由地调动各种手段来塑造人物形象。 ]]></List>
+        <List Value="4"><![CDATA[意境美、语言美和韵律节奏的音乐美是诗歌的基本特征。 ]]></List>
+        <List Value="8"><![CDATA[戏剧是一种运用文学、音乐、舞蹈、美术等多种艺术手段，借助演员的表演来塑造人物形象、反映社会生活的综合性艺术。剧本是舞台演出依据的文本，是一种与小说、诗歌、散文并列的文学体裁。 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41070" GID="1fd233fe-3fb0-43c7-b59c-19352f696ee7" TypeModul="singleChoose" ParentTitle="t23" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[为倡导节约新风，食堂贴出标语：“一饭一蔬，来之不易；光盘行动，从我做起。” ]]></List>
+        <List Value="2"><![CDATA[赵明不小心弄坏了李强的新书，李强对他说：“你简直像只老鼠，啃书真给力！” ]]></List>
+        <List Value="4"><![CDATA[在十字路口，交通协管员一把拉住那个要闯红灯的人：“你色盲啊？连红绿灯都不分！” ]]></List>
+        <List Value="8"><![CDATA[黄老板的女儿在绘画比赛中获了奖，他逢人便说：“令爱真不赖，为咱长了脸！” ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41071" GID="320145b1-fc3a-4a9f-8387-c9d50ade8766" TypeModul="singleChoose" ParentTitle="t24" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">①与②的“惑”相同，③与④的“所以”不同。</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">①与②的“惑”相同，③与④的“所以”亦相同。</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">①与②的“惑”不相同，③与④的“所以”也不同。</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">①与②的“惑”不相同，③与④的“所以”相同。</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41072" GID="cddb62ec-121e-4c25-9b0d-a764a32292f6" TypeModul="singleChoose" ParentTitle="t25" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">读到泥人张贱卖海张五的情节，小雅同学</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">忍俊不禁</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">地笑了起来。</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">苏州园林的门和窗尽量工细而决不庸俗，即使简朴而</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">别有用心</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">。</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">谁见过顽石发芽？谁见过石头拔节？昆明石林如此</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">巧夺天工</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">的自然奇观真是令人叹为观止。</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">参观了人民英雄纪念碑后，这些英雄的事迹让我们不由得</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">肃然起敬</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">。</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41073" GID="1e43b71c-be39-4ef3-94b4-c5feac3ff8f0" TypeModul="singleChoose" ParentTitle="t26" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">对岸一片树林，</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">蓊蓊郁郁</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">的。</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">老李从小就养成了勤学好问的良好习惯，遇到问题，总是</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">不耻下问</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">，及时向同事、亲朋好友请教。</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">失望把勇气赋予那些由于恐惧而</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">逆来顺受</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">的人们。</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">既然个人不能控制，那就</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">顺其自然</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">，只做个人应该做的事。</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41074" GID="ce67dc42-c6f1-451c-830c-4fc0e8261ef8" TypeModul="singleChoose" ParentTitle="t27" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">项伯乃夜驰</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">之</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">沛公军　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">之</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">：到</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">昼夜勤</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">作息</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">作息</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">：工作和休息</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">不如</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">因</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">善与之　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">因</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">：</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt"><FONT color=#000000>因</FONT></SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">此</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">多谢</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">后世人　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">多谢</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">：多多感谢</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41075" GID="446d9e11-90d3-4068-9438-f8a232429d2b" TypeModul="singleChoose" ParentTitle="t28" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">当佳节大典来临之际，他们拿不出东西来，只好磕头贺喜，向主人讨一点</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">残羹冷炙</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">作奖赏。</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">小张长得和他的父亲</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">惟妙惟肖</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">，简直就是一个模样。</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">五月的西湖花儿怒放，</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">姹紫嫣红</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">，一片绚丽的景象。</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">他这一年来语文成绩进步很大，让人</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">刮目相看</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">。</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41076" GID="1cf3e89d-8b18-4876-aaa9-d7cbd4d85515" TypeModul="singleChoose" ParentTitle="t29" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">睿</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（ruì）智　　卑</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">鄙</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（bì）</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">执</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">着</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（zhé）　　奸</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">诈</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（zhà）</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">厌</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">恶</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（è）　　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">崇</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（chóng）高</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">结</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">缘</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（yuán）　　包</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">揽</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">（lǎn）</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41077" GID="55e3ed6d-6c1f-4f82-bf07-022f80782ab3" TypeModul="singleChoose" ParentTitle="t30" Score="2" LimitTime="0" Tid="qt549" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[《雨巷》的重要意象之一，就是“雨巷”，凄风苦雨狭窄破败的“雨巷”，使人感到沉闷窒息的时代气氛，这一形象具有很强的视觉效果，给人丰富的想象空间。 ]]></List>
+        <List Value="2"><![CDATA[《雨巷》的另一个重要意象，是丁香，可以象征诗人心中的理想，这种理想是高洁的美丽的，但这种理想如丁香姑娘一样稍纵即逝，令人惆怅。 ]]></List>
+        <List Value="4"><![CDATA[《雨巷》首尾的两节，除了“逢着”和“飘过”外，其他语句完全相同，诗句的重叠反复，构成声音和感情的回环往复，强化了节奏，增强了诗歌的抒情色彩。 ]]></List>
+        <List Value="8"><![CDATA[诗歌作品中丁香，常被诗人用来象征孤高、美丽、忧愁，《雨巷》的作者徐志摩却反其道而用之，写出了自己的理想。 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41078" GID="7c631eb9-c3e8-4419-8a03-2cd88f34a68d" TypeModul="MultiSelect" ParentTitle="t31" Score="4" LimitTime="0" Tid="qt550" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">自</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">诩</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">　xǔ　脑</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">髓</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">　suǐ　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">勃</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">然　bó</SPAN> ]]></List>
+        <List Value="2"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">孱</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">头　chàn　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">羡</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">慕　xiàn　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">冠</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">冕　guān</SPAN> ]]></List>
+        <List Value="4"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">徘</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">徊</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">　huí　国</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">粹</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">　cuì　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">摩</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">登　mó</SPAN> ]]></List>
+        <List Value="8"><![CDATA[<SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">吝</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">啬</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">　sè　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">蹩</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">进　bié　</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">给</SPAN><SPAN style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">与　geǐ</SPAN> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41079" GID="857ee879-7f91-496b-94d2-9114bd0882bd" TypeModul="MultiSelect" ParentTitle="t32" Score="4" LimitTime="0" Tid="qt550" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[自荐信是用书信求职的一种主要公关文书。]]></List>
+        <List Value="2"><![CDATA[如果需要，可以附上相应的获奖证书复印件、学历证书、技能证书等。]]></List>
+        <List Value="4"><![CDATA[自荐信只要把自己的特长和成绩写清楚就可以。]]></List>
+        <List Value="8"><![CDATA[自荐信的语言比较随便，但是书写要工整。]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41080" GID="d4754d5d-9915-4040-9611-172dae4a3954" TypeModul="writer" ParentTitle="t33" Score="10" LimitTime="0" Tid="qt564" PC="HxAIPing.dll@1.0.0.0" Count="3"/>
+    <Question QID="q41081" GID="c73f9061-f3cc-4ce3-b13f-68de0720a907" TypeModul="singleChoose" ParentTitle="t34" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[万里河山归人民，五亿群众庆新生 ]]></List>
+        <List Value="2"><![CDATA[自主权打通富裕路，责任制架起幸福桥 ]]></List>
+        <List Value="4"><![CDATA[食堂巧煮千家饭，公社饱暖万人心 ]]></List>
+        <List Value="8"><![CDATA[五环辉映奥梦圆满，十亿激昂国魂壮威 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41082" GID="e6ac8eae-d321-4814-b015-22ce5a7585ad" TypeModul="singleChoose" ParentTitle="t35" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[推行家庭联产承包责任制 ]]></List>
+        <List Value="2"><![CDATA[设立经济特区 ]]></List>
+        <List Value="4"><![CDATA[建立社会主义市场经济体制 ]]></List>
+        <List Value="8"><![CDATA[开展国企改革 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41083" GID="9298c93b-c386-4212-8e9b-cb58aff3af95" TypeModul="singleChoose" ParentTitle="t36" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[李四光 ]]></List>
+        <List Value="2"><![CDATA[袁隆平 ]]></List>
+        <List Value="4"><![CDATA[邓稼先 ]]></List>
+        <List Value="8"><![CDATA[华罗庚 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41084" GID="b7f4965b-7b3d-4430-97ed-92eb321ae666" TypeModul="singleChoose" ParentTitle="t37" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[①② ]]></List>
+        <List Value="2"><![CDATA[②③ ]]></List>
+        <List Value="4"><![CDATA[②④ ]]></List>
+        <List Value="8"><![CDATA[①④ ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41085" GID="6d3b9230-6d8f-4ca8-8191-c509f787d926" TypeModul="singleChoose" ParentTitle="t38" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[坚持“三个代表”重要思想 ]]></List>
+        <List Value="2"><![CDATA[坚持“九二共识” ]]></List>
+        <List Value="4"><![CDATA[坚持走和平发展道路 ]]></List>
+        <List Value="8"><![CDATA[坚持“一国两制”方针 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41086" GID="02e61db1-f847-4a0d-895d-648c4a82bd91" TypeModul="singleChoose" ParentTitle="t39" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[社会主义革命和建设时期 ]]></List>
+        <List Value="2"><![CDATA[“一五”计划时期 ]]></List>
+        <List Value="4"><![CDATA[改革开放初期 ]]></List>
+        <List Value="8"><![CDATA[新民主主义革命时期 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41087" GID="89903bc1-0dc2-4a9e-b398-77cec155bd33" TypeModul="singleChoose" ParentTitle="t40" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[它成功将社会主义由理论变为现实 ]]></List>
+        <List Value="2"><![CDATA[它实践和丰富了马克思主义 ]]></List>
+        <List Value="4"><![CDATA[它是无产阶级建立政权的第一次伟大尝试 ]]></List>
+        <List Value="8"><![CDATA[它是世界上第一次取得胜利的社会主义革命 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41088" GID="c6a701f6-2ec1-4895-9d4a-80cee3d2adc4" TypeModul="singleChoose" ParentTitle="t41" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[手工业合作化 ]]></List>
+        <List Value="2"><![CDATA[农业合作化 ]]></List>
+        <List Value="4"><![CDATA[社会主义工业化 ]]></List>
+        <List Value="8"><![CDATA[教育现代化 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41089" GID="44816fd7-2309-4c76-a20c-3d4b3468e8e3" TypeModul="singleChoose" ParentTitle="t42" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[①② ]]></List>
+        <List Value="2"><![CDATA[①④ ]]></List>
+        <List Value="4"><![CDATA[②③ ]]></List>
+        <List Value="8"><![CDATA[②④ ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41090" GID="c1ba530d-58ae-4b1c-9a69-2b058539a357" TypeModul="singleChoose" ParentTitle="t43" Score="2" LimitTime="0" Tid="qt544" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[中共八大 ]]></List>
+        <List Value="2"><![CDATA[中共十一届三中全会 ]]></List>
+        <List Value="4"><![CDATA[中共十二大 ]]></List>
+        <List Value="8"><![CDATA[中共十四届三中全会 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41091" GID="6ec609d3-1da5-431d-9d7c-0d15a5f7b04d" TypeModul="singleChoose" ParentTitle="t44" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[1]]></List>
+        <List Value="2"><![CDATA[-1]]></List>
+        <List Value="4"><![CDATA[2]]></List>
+        <List Value="8"><![CDATA[-2]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41092" GID="7a5db27f-2352-4a6b-831a-d00f1a9d79df" TypeModul="singleChoose" ParentTitle="t45" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[2]]></List>
+        <List Value="2"><![CDATA[-2]]></List>
+        <List Value="4"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACkAEQMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APdLiSaGJmiiMrBchAcZ/Pis/wANatLruhW2oyRCJ5hkoDwK0Z51ggkkfcQoOdqkk/QDmua8AMR4PtYGinjkjBDJLE0Z/wDHgKAOvooooAzbm5uonJiit2iUZZ5ZimP/AB0/zplle3F1IPks2iVtrNDc78H/AL5pmr6ZDqVmsMk8lvGkqSsUI+bawODkHg45rB8MwfaPEmsapagRabMyx28YG1ZCowz49CQcetAHbUUUUAZOs6RJrGmS2f2ua08zhpICu7Hp8wI56dKbpWiSadKzy6hPd/II0WRUVUUeiooH44rYooAKKKKAP//Z" style="vertical-align:middle;" >]]></List>
+        <List Value="8"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACgAKAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6KKKACsnxFqc+kaLd30Fv57QRNJtJwOBmtasLxiJJPCmpwRQTTSzWzoiQxl2JIIHAoA0NLunvbCC5dQpljVyByASKKg8PuzaHZrJFLFIsKhkljKMDj0PNFAFi8e8FtJ9j8r7Rj5PNBKZ98c1jZ8a/9S//AORq6Pbz1o2e/wClAGJYt4o+2oNQ/sj7N/H9n83f+G7ipb+/uLL97NNZQwAgBpyV/XpWr5Y9TmsjWreygkt9Vu5ZY0sS0g2MQDkYwQOuaAJtLvJL6EXEc1pNbsPkkgYsD+NFZfgvTZ7O1v7q6j8mfULp7toP+eW4khT7880UAdRRRRQAVmatodtrLW5uJblPs7+YnkTtH83bODzRRQBJpuk2+lrL5LzSPK255J5WkZscDJPPAooooA//2Q==" style="vertical-align:middle;" >]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41093" GID="91ef5b1a-5488-4a1a-a1d5-70d5d66f7ad6" TypeModul="singleChoose" ParentTitle="t46" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAEsAGgMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APfmdUUsxAUDJJ7VBZX9rqMHn2dxHPFuK70ORkdRSahbw3Wn3EM8YkjaMhlPQ8VxnwhRY/Aqoowq3UoA/EUAd5RRRQBBe+d9imFvGJJShCIzbQT9e1cv8OdG1bQPDrafq1vDFKJ3kUxTbwQ34DFa2q63cadcLFFpF5dqRnfChIHt0qkviq9LAf8ACN6mMnGTEeP0oA6aikRtyBiCMjoe1LQBDdXMNlayXNw4SGJdzsegFYPh7xzonie7e20yWaSRF3MWjwAPrU/i/Q7rxH4dn0y0vvsUkpGZdu7j0xXNeCNT1mx8Q3nhfxAkEt5DEJoLuGPaJY/f35FAHoVFFFAGR4htNZu7KMaHfw2dysgYtNEXVl7ggEfzqvomgT2l/PquqXMd1qcyhDJEhREUdlBJI/PtW/RQAUUUUAFFFFABRRRQB//Z" style="vertical-align:middle;" >]]></List>
+        <List Value="2"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADgAIwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APeLu8trC3a4u5khhX7zucAVDpur6drFuZ9OvIbqIHBaJsjNR6rotlrPkrfxiaCJt/lN91j2JHtXFeCNBisfHHiG/wBLjEGjvsiRE+60iltxA9OVoA9GooooAKKKKAOY8axeJ7nTUtfDcVuXlOJ5JZ/LKr6LweT69qqeE7bxXa3EVtqdjp1jpkMZCx203mMzduwxWlf+Ib60vJIItBvrhEOBLGvyt9KgTxRqLOqnw1qKgnklOlAHT0UinKgkYyOlLQAUUUUAU9U1O10fTZ7+9fZbwqWc9/wrL8OeMdL8UvOumi4PkgFzJHtHOcfypnjLw5eeJtLitbPVG0+SOUSiRU3ZI6dxWP4A1rWJNQ1Tw7r6RNf6cEb7REMCVGyAfr8poA7uiiigAooooAxNf0/W7xrV9G1WOxaJj5gkg8xZAcdsjp/Wl0LQBpUlzeXE/wBq1G6I8+427dwHQAc4AyeM96KKANqiiigAooooA//Z" style="vertical-align:middle;" >]]></List>
+        <List Value="4"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADsAGQMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APficAn0rib34gS6fq9pFdaJcR6ZdTCGO+Y8bj0+XHQ/Wu3rzX4mrrOntYa5FNbXGl2Nwkj2LRfMT/e3Z5I7cUAekg5AI70tNjbfEjYxlQcU6gBGG5SuSMjGRXMW3gi1jZFu9S1K/gjk8xILqYMgPbjA6Vt6lDd3dgU0+7W3mY5WUruGPpkVgf2H4r/6GSH/AMBj/wDFUAdYBgYFFZ2kWuoWlqU1G9W7lLZDrHtwPTGTWjQAnCrxwBXnw8WeItb8QXNv4cGly2NtL5TmWXMmR1OM9K9BYqEJYgLjnNeVeL/C+kaY2na/4YK22ptdoqC3fK3GeoI79KAPVRnaM9cc0tNTJjXd1wM06gBroskbI4yrDBFYml+DtA0a48+x09I5c5DbmbH0ya3aKACiiigD/9k=" style="vertical-align:middle;" >]]></List>
+        <List Value="8"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADQAGwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APfiQBknAFcJpnjm51b4jtolvEo0xbcusxHMjDPIPpWz41i1qfQGt9EgWaeVwsimXyz5f8WGwcGvONLudeg+LmnwyeH7e1K2IiMSXW4JHk5bO0ZPXigD2qijtRQAhYDqQKpnTtPOqDUzbw/bQnlifHzbfTPpVPVfDdrq9yJ57m8jYLjEMu0fyqh/wgun/wDP9qf/AIE//WoA6iiobW2W0tY7dGdljGAznJP1NTUAZHibWRoHh291Py2kaCMsqKOWPYVxXw71CbXb033/AAmEuoBFPm2DR7ChPTI3Hiu71vWdP0HTje6nJ5dsGCliMgE1xOlWmm6t8TIdf8PqptVtnS7niGElY/dHuRzn6igD0eiiigBskaSoUkQMp6gjIoSNI12oiqPQDFFFADqKKKAP/9k=" style="vertical-align:middle;" >]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41094" GID="02966283-c084-4a32-be3c-57cd9ee57459" TypeModul="singleChoose" ParentTitle="t47" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[（﹣2，8] ]]></List>
+        <List Value="2"><![CDATA[（﹣2，3） ]]></List>
+        <List Value="4"><![CDATA[[ -2，8 ] ]]></List>
+        <List Value="8"><![CDATA[<IMG class=kfformula style="VERTICAL-ALIGN: middle" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABsAEwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6y7LWPtutX1ikGI7QKDNu+85zlce3H51na3qV5PrEGiac/ksy+bc3HeKP29zzg9sVyfhhLrSjYapDqF1cLrF4xkguHDblOBuHA5HOfwoA9RooooA4jx/YXMFhNrGl3Ig1AxG3CsuVlz0H164+taPh3wx9gS0ub6YXF1DFsiCrtSIHrtHqc8810FxawXaIs8YkVHDqD2YdDU1ABRRRQB//2Q==" data-latex=""> ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41095" GID="4f5f6683-ab1d-4f36-a163-86c79576863c" TypeModul="singleChoose" ParentTitle="t48" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[垂直]]></List>
+        <List Value="2"><![CDATA[相交但不垂直]]></List>
+        <List Value="4"><![CDATA[平行]]></List>
+        <List Value="8"><![CDATA[重合]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41096" GID="dd255c55-1e91-4847-bec2-965937e077ab" TypeModul="singleChoose" ParentTitle="t49" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[(1,-1) ]]></List>
+        <List Value="2"><![CDATA[(-1,-1) ]]></List>
+        <List Value="4"><![CDATA[(-1,1) ]]></List>
+        <List Value="8"><![CDATA[(1,1) ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41097" GID="39c0f570-1983-4f5e-9dbd-f46ebe6fd0c8" TypeModul="singleChoose" ParentTitle="t50" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >]]></List>
+        <List Value="2"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >]]></List>
+        <List Value="4"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >]]></List>
+        <List Value="8"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41098" GID="0b14167f-40e6-48c8-878d-82539a879959" TypeModul="singleChoose" ParentTitle="t51" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[5,-5]]></List>
+        <List Value="2"><![CDATA[3,-3]]></List>
+        <List Value="4"><![CDATA[1,-5]]></List>
+        <List Value="8"><![CDATA[5,1]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41099" GID="72019cee-8c2d-44f4-bf0e-1759dd25ec77" TypeModul="singleChoose" ParentTitle="t52" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[第一象限 ]]></List>
+        <List Value="2"><![CDATA[第二象限 ]]></List>
+        <List Value="4"><![CDATA[第三象限 ]]></List>
+        <List Value="8"><![CDATA[第四象限 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41100" GID="785b8c11-ee4e-4802-ad44-72d4066bf1b6" TypeModul="singleChoose" ParentTitle="t53" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[30°]]></List>
+        <List Value="2"><![CDATA[60°]]></List>
+        <List Value="4"><![CDATA[90°]]></List>
+        <List Value="8"><![CDATA[45°]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41101" GID="8ed680ef-9e5e-43cf-8e9a-e916348d9328" TypeModul="singleChoose" ParentTitle="t54" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[0]]></List>
+        <List Value="2"><![CDATA[1]]></List>
+        <List Value="4"><![CDATA[2]]></List>
+        <List Value="8"><![CDATA[3]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41102" GID="fc99a466-600c-4a5e-8abb-6895d003f318" TypeModul="singleChoose" ParentTitle="t55" Score="2" LimitTime="0" Tid="qt552" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABkAPgMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APWtcuJZtX0/RYpGj+1iSa4dDhhDHjKg9izOi/TdjnkdJ0GBXKtkfFBN5GH0Y+WMf3Zhv/8AQk/StnUJNUhSM6dZ2ly5Pzi4umhwPUFY3yfbA+tAGlWbrFzLZaPdXVssbTxRlkVz8pPbNZ5vfFuP+QDo/wD4N5f/AJGpNVvBD4ZY63bvG02InjsXaYgscAg7VP47RQAaNdeJbp431Ox0+0h2ZbyLh5mcnuMqu0fXNWdX1UafLZ20bwrc3knlwiZsLwMk9RnjsDmsLV7q50TxD4bgsZpnhvJWtp4ppWfcgXIbDHgg9xium1A2UMP2u+SNlt/nVnTcVPT5e+T0460AYdrrlxJ4nu/DGqwxNL9lFzDPDlVmiJKkEEkqQc9zn2q14fu5pkvdNuppGuNNuDAX53OhUPGx+qMufcH6VT0fTnl8Tz6/qhEd9cw+TaWxILRW6HJz6sScn0yB2zT9GyfHvidgTsEdmjBOm/YxP/jpT9KALms2csl9p+rWkXmXFkzBo+hkhfAdQfXhWHYlACQDmtxSGUMM4IzyMGn0UAL2qnd2sN9bPBcRiWNxhkYcEf571cpKAMi20OytLlblI5XmVPLV553kZV9FLEkfhXP2HgnTTp8tpcW93Dam8e5hhS9lQoT/ABZV888nGeM129FAHP2PhzTtCllv7VL2SZYyuJbuac7epCh2bGcDpjoKk0PT7iyguZ7gIL29nNxOy8jJAVV/4Cique+3tW5RQB//2Q==" style="vertical-align:middle;" >]]></List>
+        <List Value="2"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABsAWQMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APWvEN7Ot1Y6VbSGOe/dgzjqkS8sR78gV0MSCKFEXOFUAZPNcpeZPxN08OBsGnSFAT/Fv+b+lb+oXVxZ2rTQafcX7g48m3ZFY+43so/WgDQHSo2AJOfTrXO/8JLqg4/4QzXD7iaz/wDj9XdK1O71CSb7To17puzG03Twtu9QPLkf9cUAYx13xHLq19bWei289tDMYo7g3Ozb67lxz+GK6u0MxtYzc7POx8+zO3PtmuXtVt7qx1W/0jWZpFllkceUBtjdeo5GTyKu+DNbn8Q+ErHVLmNYp5lIkAzt3KxUkexxmgDoqKxtT1i9sLgR2+gajqKkZMls8CqvsfMkU/lmqJ8S6qRx4N1sfWaz/wDj9AGvrOoR6Vpr3kucJgBQcbmPAGfrXP6l4gv9C1HTk1WG2exv5RAs0G4GKUjIDZPIOO3pWy8EWuaQItT06SOOYZe2uSpIPoShI/ImuZ1e0/4S7WrCyi40jSpxPNPn5ZJ14WNT3285PTPHXOADVe6k0jxXbQO7Gy1MMqgn7kyjdx7EA/jiulw3oK5PxkGF14cKD94NWhx/uk/N+ma6nzl/vUAc74jt2i1HTdbgVnezZllCDJMT43cd8YB/OujjdZY1dGDIwyCDxineUmMbRjv70qoqABVAA7CgBR0qNxkkDA7596lpNoJzjmgDmj4bZILi2tNQmt7SdiTCqKdu48gN1ANUdR0mTTp/DsGjX1xZQ20pi+xRf6uaPGWL+uAOvq1dntX0pNi5ztGfWgBsX3Tn1p+Ae1AAA4paAKGr2c1/pk1rb3clpJINomjUFl9xmuatvCd/DFb28niO5ms43Um3FvGobBDAZAyOQK7PAPWjaPSgDl7iI6x4tsQFJtdM3Ssx6GYgqF/AEn8q6Ty4/wC7TlijT7qKuTk4GKdgUAf/2Q==" style="vertical-align:middle;" >]]></List>
+        <List Value="4"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAB0ASAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APW/EmoXEDWen2jmO71GXykfuijlmHuBUWt6pfaHbadb6Xp4vpJHEYikk2sVA6gnv9ar6nl/iVo6OuY1s5WUHu3Of0rQ1tYrjVdMgXUVtbpHMqJgFpFHXANADtHvdZvJHe+02Owhx8kZlDyE+pI4rcjzg5GOelciNfvLDx9F4duH+0QXdobmFyoDIwJBXgYI4ByeeTXUSTNDDJLtdwoJ2ouWPsBQBZpr/d6Z5rnB4uP/AEL+vfhZf/XqW28Si7uY4DoutQbzjzJrXai/U5oAlvNTnGpJptksT3BQySNITiNeg4HOST+hrN0nxA+qavqfh/UrYQ31qgZ/LJ2yxtwGXPIrSu7PSbXUW1y4iRLqOAwm4YnhMg7ffkCsLwzpk954n1LxXexmF7yJba3hbhhCpyCw9TQBp+HL2d573SruQtPYSgK5PLxtyhP1AoqpZll+KN6F4RtNRnH+0GUD9CaKAJPFMJtr/S9ejyfsErCXaM/unGGOO+BzVzUtK+2ala6rZywpeW6lYpHiDoyMOc9D+II/Gts28ZXBGQeCD3pIrWGGJYo02xqMBQeAPSgDnP8AhH5m1W51i6vUbUnt/IgkSLEdunJ4Uk5JJOST+VT+C5dSn8OR/wBrXa3t0ksiG6EYj84ByA20cD0/Ct94ldSrDIIwaIYY4IljiQIijCqBgAUAOwPSmycLwB19KfSEAjBoA5TxBo2uateWsllqNlb20HzNBPaNKHfseHXp27VNpGna1bag97rOp2tyqwmKNLeBoVUEgknLtn7vt3rpNi0yS3imheKRd0bjDL6igDmfDkZuta1TXHRh9qZIYAf+eacbvx6/hRXUJEkaqqqAF6AUUAf/2Q==" style="vertical-align:middle;" >]]></List>
+        <List Value="8"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACQAPQMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APZte1ZNF0ue/kXf5YPloDy7dgPqar6MLmy0h7u9lM13KpnkUDpxwB6cYrH8fMJrjQNOJ+S4v0Zh6hGU/wBa6q8hB0q5jA3EwsB78UAcZafEu1u1Ma6Hqv2jeypEts7Ixz134xXY2N1PcWMc11btbyMm5oi27b+Nc5o2oz2PhhZ5dHn/AHG7cMqGIB5P0710GkatY61pkOoadKJraVdyMOMj6GgBl/qgspooFQz3U+fLhBxkDqSayU8Wxxa9FourWT2FzPzbEyh0l/HA54PFWLrRruXxXaazBfbII4jHLbkD5xzg9PeuR+JKSat4o8L6dpw/0yG5+0yOvVIgCCD6Z/rQB0muXk/h/VrXUfMZtPnkEV2v9z0f9MfjXWr6joe9c342tVuvBmqIwHMW4Z9iDV3wpfNqXhXTL1jzPbpIfxFAHPfEAfZ7nw/qG35bfUY0Y+gdlGf0rd8SXd7a+Hbq40vyzcom6PfyPc/lUmu6dHrWkz2JYo0g+RgMmNux/CoNCuZZdNhgvIhFd237uRRyD2DKe4Ix+tAEMeqRt4P+1311C0rWmZCnTJXoB9a5P4e3Nr4P+H9tca9diyiuJ2ki84Y2h+QMDpXajw3oxneR9NtWlL72bYOW9frVHxppdvq3h6a1n06O9mdgsCOm4LJ2Ptj1oAs6/wCILfSbRCkkLXE4/wBHRmwCfU+w61h6bJpOhCbVJbyK/wBVvHQSMr5PJC7VHYD29K2J/B+iajZ2seqaVa3zQIFUzxBivr1plt4G8L2N5Fc2fh+winQ5V1gAZfoe1AEnje6W28GanN1/d7cfUgVc8K2LaX4Z06wYY+z26R4+grK1u3n17VbXT1XFlbSiS5fs/HCj165/CutUAcAUAJsXGMUbF/ujn2oooAXAHak2LkHA46UUUALtGMYoKqeooooANi/3RzS0UUAf/9k=" style="vertical-align:middle;" >]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41103" GID="82bc0b96-4c2a-4890-8a56-675a671fa667" TypeModul="judgement" ParentTitle="t56" Score="1" LimitTime="0" Tid="qt554" PC=""/>
+    <Question QID="q41104" GID="f01406c8-55a1-4b04-967a-6ff52591b3f7" TypeModul="judgement" ParentTitle="t57" Score="1" LimitTime="0" Tid="qt554" PC=""/>
+    <Question QID="q41105" GID="4cffbe23-9349-44d2-937b-675c8a43e909" TypeModul="judgement" ParentTitle="t58" Score="1" LimitTime="0" Tid="qt554" PC=""/>
+    <Question QID="q41106" GID="bdecab5b-a622-4515-a56b-9d265f9eb897" TypeModul="judgement" ParentTitle="t59" Score="1" LimitTime="0" Tid="qt554" PC=""/>
+    <Question QID="q41107" GID="e54df7fb-b3b2-40f6-b9e4-0b8e1076a611" TypeModul="judgement" ParentTitle="t60" Score="1" LimitTime="0" Tid="qt554" PC=""/>
+    <Question QID="q41108" GID="3baccb1e-faec-4deb-8152-9a10ded3384f" TypeModul="judgement" ParentTitle="t61" Score="1" LimitTime="0" Tid="qt554" PC=""/>
+    <Question QID="q41109" GID="60bf3d11-47aa-4447-982a-6d9dd236fc0b" TypeModul="singleChoose" ParentTitle="t62" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[view]]></List>
+        <List Value="2"><![CDATA[variety]]></List>
+        <List Value="4"><![CDATA[vehicle]]></List>
+        <List Value="8"><![CDATA[victory]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41110" GID="a6eecefb-ec78-47aa-bcda-2c06cfd3fd31" TypeModul="singleChoose" ParentTitle="t63" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[on]]></List>
+        <List Value="2"><![CDATA[by]]></List>
+        <List Value="4"><![CDATA[in]]></List>
+        <List Value="8"><![CDATA[with]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41111" GID="37d41b24-abfd-446b-bb2e-02a0b75d5063" TypeModul="singleChoose" ParentTitle="t64" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[I am Jack. ]]></List>
+        <List Value="2"><![CDATA[I am speaking. ]]></List>
+        <List Value="4"><![CDATA[Jack is me. ]]></List>
+        <List Value="8"><![CDATA[This is Jack speaking. ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41112" GID="12c2e275-430d-4ce7-8d85-90ebbdb0de46" TypeModul="singleChoose" ParentTitle="t65" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[Bad luck. ]]></List>
+        <List Value="2"><![CDATA[What a pity. ]]></List>
+        <List Value="4"><![CDATA[My pleasure. ]]></List>
+        <List Value="8"><![CDATA[That's right. ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41113" GID="704bae95-e005-4448-8b3e-f938af8f9e25" TypeModul="singleChoose" ParentTitle="t66" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[at]]></List>
+        <List Value="2"><![CDATA[in]]></List>
+        <List Value="4"><![CDATA[on]]></List>
+        <List Value="8"><![CDATA[of]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41114" GID="5deff781-f640-46ef-8662-5030cd926ce7" TypeModul="singleChoose" ParentTitle="t67" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[Sorry. ]]></List>
+        <List Value="2"><![CDATA[See you later. ]]></List>
+        <List Value="4"><![CDATA[Thank you. ]]></List>
+        <List Value="8"><![CDATA[Well. ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41115" GID="28fc42b3-f41c-455d-b180-ddc2d8b82028" TypeModul="singleChoose" ParentTitle="t68" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[This way, please ]]></List>
+        <List Value="2"><![CDATA[Opening ]]></List>
+        <List Value="4"><![CDATA[Warning ]]></List>
+        <List Value="8"><![CDATA[Closing ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41116" GID="211381e9-ae24-415e-8cb8-5d97efe1ef6f" TypeModul="singleChoose" ParentTitle="t69" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[cleans; plays]]></List>
+        <List Value="2"><![CDATA[cleaning; playing]]></List>
+        <List Value="4"><![CDATA[cleans; is playing]]></List>
+        <List Value="8"><![CDATA[cleans; is playing the]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41117" GID="386b23c4-4117-4d68-812e-c2f5b912dfd6" TypeModul="singleChoose" ParentTitle="t70" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[meet]]></List>
+        <List Value="2"><![CDATA[meeting]]></List>
+        <List Value="4"><![CDATA[meeted]]></List>
+        <List Value="8"><![CDATA[met]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41118" GID="03c623e7-452e-4e3d-9d5a-2269a5b347e3" TypeModul="singleChoose" ParentTitle="t71" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[vocation]]></List>
+        <List Value="2"><![CDATA[vacation]]></List>
+        <List Value="4"><![CDATA[value]]></List>
+        <List Value="8"><![CDATA[variety]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41119" GID="aa569980-5ab3-4e27-acbc-8526d85f71db" TypeModul="singleChoose" ParentTitle="t72" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[I don't know. ]]></List>
+        <List Value="2"><![CDATA[It's right. ]]></List>
+        <List Value="4"><![CDATA[Sorry, I won't do it again. ]]></List>
+        <List Value="8"><![CDATA[It doesn't matter. ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41120" GID="9fdf0ba2-9595-470e-8cad-790671317850" TypeModul="singleChoose" ParentTitle="t73" Score="2" LimitTime="0" Tid="qt555" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[clock]]></List>
+        <List Value="2"><![CDATA[cloud]]></List>
+        <List Value="4"><![CDATA[coat]]></List>
+        <List Value="8"><![CDATA[cold]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41121" GID="a6aa7a19-a5e9-4b13-8537-a779dbef4e10" TypeModul="writer" ParentTitle="t74" Score="6" LimitTime="0" Tid="qt565" PC="HxAIPing.dll@1.0.0.0" Count="3"/>
+    <Question QID="q41122" GID="9b5f6fee-d727-4c82-91cb-c505b9796695" TypeModul="singleChoose" ParentTitle="t75" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[=(15-A1)/3 ]]></List>
+        <List Value="2"><![CDATA[=A2/C1 ]]></List>
+        <List Value="4"><![CDATA[SUM(A2:A4) ]]></List>
+        <List Value="8"><![CDATA[=A2+A3 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41123" GID="e3b47002-8fe8-4f0e-92c1-a7ad2e96d17b" TypeModul="singleChoose" ParentTitle="t76" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[自动版式 ]]></List>
+        <List Value="2"><![CDATA[放映方式 ]]></List>
+        <List Value="4"><![CDATA[幻灯片母版 ]]></List>
+        <List Value="8"><![CDATA[幻灯片切换 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41124" GID="28b68dfe-7326-4a8a-98ea-121a4a6f2e44" TypeModul="singleChoose" ParentTitle="t77" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[6/20 ]]></List>
+        <List Value="2"><![CDATA[=6/20 ]]></List>
+        <List Value="4"><![CDATA["6/20" ]]></List>
+        <List Value="8"><![CDATA[="6/20" ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41125" GID="8d558cab-cc63-41b3-b8f6-3b672277b747" TypeModul="singleChoose" ParentTitle="t78" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[不可裁剪，也不能改变大小 ]]></List>
+        <List Value="2"><![CDATA[不可裁剪，但能改变大小 ]]></List>
+        <List Value="4"><![CDATA[可裁剪，且裁剪后的图片可被复原 ]]></List>
+        <List Value="8"><![CDATA[可裁剪，但裁剪后的图片不可被复原 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41126" GID="d4b11c62-f6bc-40f0-9d8f-4fa8cd25fd75" TypeModul="singleChoose" ParentTitle="t79" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[向上 ]]></List>
+        <List Value="2"><![CDATA[前进 ]]></List>
+        <List Value="4"><![CDATA[后退 ]]></List>
+        <List Value="8"><![CDATA[撤销 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41127" GID="94296c5d-f118-4f64-9c35-034fc52916bf" TypeModul="singleChoose" ParentTitle="t80" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[单击格式刷 ]]></List>
+        <List Value="2"><![CDATA[双击格式刷 ]]></List>
+        <List Value="4"><![CDATA[右击格式刷 ]]></List>
+        <List Value="8"><![CDATA[三击格式刷 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41128" GID="834cbf2a-f788-46f7-9704-de2f19ce1e91" TypeModul="singleChoose" ParentTitle="t81" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[移动幻灯片 ]]></List>
+        <List Value="2"><![CDATA[选定幻灯片 ]]></List>
+        <List Value="4"><![CDATA[复制幻灯片 ]]></List>
+        <List Value="8"><![CDATA[删除幻灯片 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41129" GID="2908793a-090b-45b7-93c5-d043121ec916" TypeModul="singleChoose" ParentTitle="t82" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[帮助菜单 ]]></List>
+        <List Value="2"><![CDATA[下拉菜单 ]]></List>
+        <List Value="4"><![CDATA[快捷菜单 ]]></List>
+        <List Value="8"><![CDATA[开始菜单 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41130" GID="96943a5a-7ce6-4420-8bcb-787aad9bcbca" TypeModul="singleChoose" ParentTitle="t83" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[Word ]]></List>
+        <List Value="2"><![CDATA[Excel ]]></List>
+        <List Value="4"><![CDATA[演示文稿 ]]></List>
+        <List Value="8"><![CDATA[文本 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41131" GID="07897c96-e4a0-4ab5-a386-67a5bfcca8e8" TypeModul="singleChoose" ParentTitle="t84" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[Internet属于互联网名称与数字地址分配机构 ]]></List>
+        <List Value="2"><![CDATA[Internet属于联合国 ]]></List>
+        <List Value="4"><![CDATA[Internet属于国际红十字会 ]]></List>
+        <List Value="8"><![CDATA[Internet不属于某个国家或组织 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41132" GID="231a3057-6c2b-4a4e-b8cf-0a329360baf2" TypeModul="singleChoose" ParentTitle="t85" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="false" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[柱形图 ]]></List>
+        <List Value="2"><![CDATA[拆线图 ]]></List>
+        <List Value="4"><![CDATA[饼图 ]]></List>
+        <List Value="8"><![CDATA[其他几项都可以 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41133" GID="2d9ba420-4616-462e-bf62-063c8ac55516" TypeModul="singleChoose" ParentTitle="t86" Score="2" LimitTime="0" Tid="qt562" PC="">
+      <Candidacy Sort="true" ShowStyle="A|B|C|D">
+        <List Value="1"><![CDATA[移动工作表 ]]></List>
+        <List Value="2"><![CDATA[复制工作表 ]]></List>
+        <List Value="4"><![CDATA[建立副本 ]]></List>
+        <List Value="8"><![CDATA[移动最后 ]]></List>
+      </Candidacy>
+    </Question>
+    <Question QID="q41134" GID="4bd50313-1515-41b7-8af0-0f561b36aca3" TypeModul="judgement" ParentTitle="t87" Score="1" LimitTime="0" Tid="qt563" PC=""/>
+    <Question QID="q41135" GID="2ba0e604-60a5-4a02-8064-493365358804" TypeModul="judgement" ParentTitle="t88" Score="1" LimitTime="0" Tid="qt563" PC=""/>
+    <Question QID="q41136" GID="ce0d2101-ba93-450e-bc29-900186c968c2" TypeModul="judgement" ParentTitle="t89" Score="1" LimitTime="0" Tid="qt563" PC=""/>
+    <Question QID="q41137" GID="19850595-3fd7-4234-9ffc-f7817ddec488" TypeModul="judgement" ParentTitle="t90" Score="1" LimitTime="0" Tid="qt563" PC=""/>
+    <Question QID="q41138" GID="a5201f20-48a3-4ed9-ac93-fe9675af2118" TypeModul="judgement" ParentTitle="t91" Score="1" LimitTime="0" Tid="qt563" PC=""/>
+    <Question QID="q41139" GID="8ad78004-fe5d-4b2c-a746-b1353ca4cf5d" TypeModul="judgement" ParentTitle="t92" Score="1" LimitTime="0" Tid="qt563" PC=""/>
+    <TitleList>
+      <QuestionTitle ID="t0" ParentTitle="0"><![CDATA[<div id="editDemo">“赠人玫瑰，手留余香。”美德如同一缕温暖的阳光，照亮人生的每一个角落。美德既能温暖他人，也能快乐自己。下列做法不符合道德要求的是（&nbsp;&nbsp;&nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t1" ParentTitle="0"><![CDATA[<div id="editDemo">爱岗敬业是各行各业都必须遵守的职业道德规范，除了忠于职守、尽职尽责等一般性要求之外，爱岗敬业在不同行业中还被具象化为不同的制度和要求。下列不能体现爱岗敬业基本要求的是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t2" ParentTitle="0"><![CDATA[以下选项对中国式现代化理解不正确的是（&nbsp;&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t3" ParentTitle="0"><![CDATA[近年来，我国在载人航天、量子通信、天文观测、深海潜水等领域达到世界先进水平，这些成就的取得表明我国（&nbsp;&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t4" ParentTitle="0"><![CDATA[《经典咏流传》舞台上，清华大学上海校友会艺术团数十位老人以中、英、德、法、俄五语演绎《登鹳雀楼》，令这首古诗在跨文化传播中绽放新魅力。由此可见（&nbsp;&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t5" ParentTitle="0"><![CDATA[“不管你在哪里遇到军列、军车、军机、战舰等军事设备，请不要拍照、录视频发到朋友圈。你的好奇和无意可能会泄露军事机密。”对此理解正确的有（&nbsp;&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t6" ParentTitle="0"><![CDATA[进入青春期后，在神经内分泌的调节下，第二性征出现，男女身体形态发生了显著的变化。这是男女在（&nbsp;&nbsp;）方面的差异。]]></QuestionTitle>
+      <QuestionTitle ID="t7" ParentTitle="0"><![CDATA[<div id="editDemo">校园欺凌和暴力对施暴者的负面影响通常不包括（&nbsp;&nbsp;&nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t8" ParentTitle="0"><![CDATA[“劳动最光荣”的观念属于职业素养中的（&nbsp;&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t9" ParentTitle="0"><![CDATA[<div id="editDemo">二十四节气是古人留给我们的宝贵遗产，是中国传统文化的精髓。它指导人们顺应大自然四季更替、万物循环的客观规律，合理安排生产和生活中的各项事务。这说明人们（&nbsp;&nbsp;&nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t10" ParentTitle="0"><![CDATA[“战机心脏打磨师”洪家光，20多年来先后完成了200多项技术革新，攻克了300多项技术难题，为我国航空事业发展提供了强有力的技术支撑，这是践行职业道德的具体表现。他的事迹启示我们（&nbsp;&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t11" ParentTitle="0"><![CDATA[常言道，前途是光明的，道路是曲折的。这启示我们（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t12" ParentTitle="0"><![CDATA[发展社会主义民主政治，保证人民当家作主，保证国家政治生活既充满活力又安定有序，关键是把党的领导、人民当家作主、依法治国有机统一起来。以下说法正确的是（&nbsp;&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t13" ParentTitle="0"><![CDATA[根据多元智能理论，人类的智能可以划分为八种类型，每个人优势智能各不相同，例如，有些人擅长语言表达，有人人际关系方面更为出色。这一理论启示我们（&nbsp;）。]]></QuestionTitle>
+      <QuestionTitle ID="t14" ParentTitle="0"><![CDATA[<div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo">2025年4月30日第十四届全国人民代表大会常务委员会第十五次会议审议通过的《中华人民共和国民营经济促进法》，第一次将“毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济发展”“促进民营经济健康发展和民营经济人士健康成长”写入法律。这必将有利于进一步激发民营经济组织发展内生动力，鼓励、引导广大民营经济组织经营者坚定做中国特色社会主义的建设者、中国式现代化的促进者，发挥民营经济在强国建设、民族复兴伟业中的重要作用。<br /><br />请结合上述材料，简述我国社会主义初级阶段的生产资料所有制的主要内容？（8分） </div></div></div></div></div></div></div></div></div>]]></QuestionTitle>
+      <QuestionTitle ID="t15" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，标红的成语使用不正确的一项是（　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t16" ParentTitle="0"><![CDATA[<div id="editDemo">下列选项中，标点符号使用不正确的一项是&nbsp;(&nbsp;&nbsp;&nbsp;&nbsp;)。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t17" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下面这封信中，红色标记的词语表达不得体的一项是（　　）。<br /></span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">XX学兄：<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">寄来</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">的大作收悉，</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">拜读</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">再三，激动不已。你的诗构思巧妙，语言隽永，弟自愧不如。只是个别字句略有笔误或不合韵律，我</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">冒昧</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">地做了一点</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">雅正</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">，随信寄回，仅供参考。</span> </div>]]></QuestionTitle>
+      <QuestionTitle ID="t18" ParentTitle="0"><![CDATA[<div id="editDemo">被后人誉为“唐宋八大家”之首的唐代古文运动的倡导者是（&nbsp;&nbsp; &nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t19" ParentTitle="0"><![CDATA[<div id="editDemo">对“执手相看泪眼，竟无语凝噎”的写作技法理解正确的一项是（&nbsp;&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t20" ParentTitle="0"><![CDATA[<div id="editDemo">以下诗句没有错别字的一项是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t21" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，红色字的注音完全正确的一项是（　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t22" ParentTitle="0"><![CDATA[<div id="editDemo">下列关于文学体裁的表述，不正确的一项是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t23" ParentTitle="0"><![CDATA[<div id="editDemo">下列选项中，表达得体的一项是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t24" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项，对下面四个句子的红色词语的含义分析正确的一项是（　　）。<br /></span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">①　其为</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">惑</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">也，终不解矣　　②　于其身也，则耻师焉，</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">惑</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">矣　　③　圣人之</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">所以</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">为圣　　④　师者，</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt">所以</span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">传道受业解</span><span style="FONT-FAMILY: ); COLOR: #ff0000; FONT-SIZE: 10.5pt"><font color="#000000">惑</font></span><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">也</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t25" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，红色词语使用正确的一项是（　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t26" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，标红的成语使用不正确的一项是（　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t27" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，红色字词的解释正确的一项是（　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t28" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，标红的成语使用不正确的一项是（　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t29" ParentTitle="0"><![CDATA[<div id="editDemo"><span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，红色字的注音完全正确的一项是（　　　）。</span></div>]]></QuestionTitle>
+      <QuestionTitle ID="t30" ParentTitle="0"><![CDATA[<div id="editDemo">下列选项中关于《雨巷》的表述，有误的一项是（&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t31" ParentTitle="0"><![CDATA[<span style="FONT-FAMILY: ); COLOR: #000000; FONT-SIZE: 10.5pt">下列选项中，标红的词语注音错误的是（　　）</span>]]></QuestionTitle>
+      <QuestionTitle ID="t32" ParentTitle="0"><![CDATA[下列有关自荐信表述正确的两项是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t33" ParentTitle="0"><![CDATA[<div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><p>阅读下面文段，依次回答后面的问题。（10分）</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 曲曲折折的荷塘上面，弥望的是田田的叶子。叶子出水很高，像亭亭的舞女的裙。层层的叶子中间，零星地点缀着些白花，有袅娜地开着的，有羞涩地打着朵儿的；正如一粒粒的明珠，又如碧天里的星星，又如刚出浴的美人。微风过处，送来缕缕清香，仿佛远处高楼上渺茫的歌声似的。这时候叶子与花也有一丝的颤动，像闪电般，霎时传过荷塘的那边去了。叶子本是肩并肩密密地挨着，这便宛然有了一道凝碧的波痕。叶子底下是脉脉的流水，遮住了，不能见一些颜色；而叶子却更见风致了。</p><p><br />1.文段出自哪篇散文？作者是谁？（2分）<br />2.文段描写了月下荷塘的（&nbsp;&nbsp; ）、（&nbsp;&nbsp;&nbsp;&nbsp; ）、（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ）、（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ）、流水等景物？（4分）<br />3.从修辞角度赏析句子：“微风过处，送来缕缕清香，仿佛远处高楼上渺茫的歌声似的。”（4分）</p><p /></div></div></div></div></div></div></div></div></div></div>]]></QuestionTitle>
+      <QuestionTitle ID="t34" ParentTitle="0"><![CDATA[<div id="editDemo">下列对联中，反映中共十一届三中全会后社会状况的是（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t35" ParentTitle="0"><![CDATA[<div id="editDemo">1979年7月，中共中央作出决定，要求广东和福建两省“发挥优越条件，抓紧当前有利的国际形势，先走一步”。其直接结果是（&nbsp;&nbsp;&nbsp; ）。&nbsp;</div>]]></QuestionTitle>
+      <QuestionTitle ID="t36" ParentTitle="0"><![CDATA[<div id="editDemo">在社会主义建设时期，组织和领导了我国核武器的研究、设计工作，被誉为“两弹元勋”的科学家是（&nbsp;&nbsp;&nbsp; ）。&nbsp;</div>]]></QuestionTitle>
+      <QuestionTitle ID="t37" ParentTitle="0"><![CDATA[<div>西欧封建社会的主要特征是（&nbsp;&nbsp;&nbsp; ）。</div><div>① 封君封臣制度&nbsp;&nbsp;&nbsp;&nbsp; ② 庄园农奴制度<br />③ 君主专制&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ④ 中央集权制 </div>]]></QuestionTitle>
+      <QuestionTitle ID="t38" ParentTitle="0"><![CDATA[<div id="editDemo">2011年，香港地区生产总值较回归前的1996年增长54%，澳门地区生产总值较2000年翻了两番多，年均增长率达12.5%。香港、澳门地区经济持续繁荣发展的政策性原因在于（&nbsp;&nbsp;&nbsp; ）。&nbsp;</div>]]></QuestionTitle>
+      <QuestionTitle ID="t39" ParentTitle="0"><![CDATA[<div id="editDemo">在20世纪的某一天，20多名知青在北京前门箭楼西侧，搭棚盘灶，烹茶迎宾，大碗茶青年茶舍开门营业。大概同一时间，浙江温州的章华妹在自家门口支了一张小桌子，摆上针头线脑，也成为个体户，她向当时的温州工商局申领了全国第一份个体户营业执照。“个体户”这个名词出现在（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t40" ParentTitle="0"><![CDATA[<div id="editDemo">关于巴黎公社的历史意义，下列表述正确的是（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t41" ParentTitle="0"><![CDATA[<div id="editDemo">毛泽东说：“现在我们能造什么？能造桌子椅子，能造茶碗茶壶，能种粮食，还能磨成面粉，还能造纸，但是，一辆汽车、一架飞机、一辆坦克、一辆拖拉机都不能造。”针对这一现实，1953年，他提出以“一化三改”为核心的过渡时期总路线。其中“一化”是指（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t42" ParentTitle="0"><![CDATA[<div id="editDemo">新中国成立初期，上海的投机商囤积粮食、棉纱、棉布和煤炭。哄抬物价，掀起全国涨价风潮。为平抑物价，人民政府发动（&nbsp;&nbsp;&nbsp; ）。<br />① 银元之战&nbsp;&nbsp; ②&nbsp;米棉之战&nbsp;&nbsp; ③ 土地改革&nbsp; &nbsp;④ 镇压反革命运动</div>]]></QuestionTitle>
+      <QuestionTitle ID="t43" ParentTitle="0"><![CDATA[<div id="editDemo">改革开放对于现代中国的发展，犹如一次“壮丽的日出”。开启这一伟大历史转折的重要会议是（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t44" ParentTitle="0"><![CDATA[tan405°的值为（&nbsp;&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t45" ParentTitle="0"><![CDATA[若直线<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >和直线<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABkAawMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APWvGOsXWg+F7zUrR4BcQr+7E0ZdWYnABAZTycc5/Otix882Vu10V+0FFMoRcDdgZwMk4z71yXj5lu5fD+kMyhLvUUkmB/55RZcn9F/Ormv6vqthbXF7biMW8Zh+zqRu+0liAV9R1oA66iuN8X6lN4W8Oapr9u00l5MsUUcLvujWRiEXA7ctk+uKy7hZdK8WeG9OGpXLOsMtxqEzzEiQLgfMOgyx7UAejUV598Qfttno891DfSxXl1dW9vYGNivlMXGeO+QGznNdDo+ltpk2oSJfT3ZlKfuJJNwiZUAIGehbhj9aAOgornf7T17b/wAi230+2x1b0+61G6Lre6W1moX5WM6ybj9BQBr0V59FNeL8R5kN1IbbTrKS5uzvO1zKx8tMdBtVOtWfB9xdz+DG1W8vZUe8lkuEkdTJ5aM3ygD6Y4oA7io5MAbicAdT6Vyg1hh/zMQH/cNar9tdPfaXfquofbH8pgpFsYtpKn160AUz4uQaT/bJtsaX54iMpfDBS+wPtx0yR36c11UeCgI6GvJp1Zv2eJYCf3xtxFjvvMoGPrmvVbQEWcIb7wQA/lQBmanoFjrFxbzXkLM9vuEbKxU4YYYHHUH0qrf6NqVzqMc8V1arbwriCOS3ZzG3dwQwBPpxxXR0UAYVx4dsr5L1LyOWYXyIkys52/J90gfwkcHI74qGTwlpb6kl+8MslyqbGkklYl1yCFPqMjOK6OigDmbrwZpN7eyXc0dyZZJ1ueJ3AWQYwyjPB47eprasrKKyDLErDcxd2Ykl2PcnucAVcooAKZIMgfWn0UAef654f1LWhrMaae9pdXeLSO7juPkeAdHkAOSwy2Bj2z3rs9KsY9L0y2sIQRHbxLGufQDFXaKACo5QSBtzmpKKAMMeG9PGFEDeV53n+TuPl+ZnOdvTrz9a21GFA9KWigD/2Q==" style="vertical-align:middle;" >垂直，则<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABYAHwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APd7m+tbNFa5uIoVZtql2AyfQUtre2t9D5trcRTx5I3RsGGR16VyN9DdRePW1G4t7ia1t9OIsxFEzgylvm6DAbAUc46/WjwHbXMfhp4LnT5IJ5HkllWdSm6SQlmHIzgZAz37UAdpketLnPSuX/4R+bbj+yNJ/wC/z/8AxFa+kWT2MDo9rbW+WyFt3ZgfrkCgC4YcnO49KcEw2f6UUUAPooooA//Z" style="vertical-align:middle;" >（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t46" ParentTitle="0"><![CDATA[某志愿者服务小分队有3名男生，2名女生，从中选出1人担任队长，则队长是男生的概率为（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t47" ParentTitle="0"><![CDATA[设集合A=(<font face="宋体">-</font>2，2)，集合B&nbsp;=&nbsp;[&nbsp;2，8&nbsp;]，则<img class="kfformula" style="VERTICAL-ALIGN: middle" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABUAUAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APYvFviRfC2htqH2WS7l3hI7eM/NIeScfRQx/CtaC7hubKO8gcSQSxiVHX+JSMg/lXN69oeqa34nspIrl7KysYWdJlVH8yV/lI2tnoueSO9WPBulX2jeHzot8C0dnI8NtMWU+bB1Q4HQgHbjjpQBr6TqcGs6PZ6nahxb3cKzRiQYYKwyMj15rOm8UW//AAhM/ie2hkkt47N7pI3wrMFUnB646VhaPqOreGdAt/Dx8PajeX1lELa2lhRfs86rwjmQnCDGMg8jnGauXHhu8tvhRceHINtzfDSntl2kKJJShHBOAAWPegCzpvia7m1Wz07UdOjt5L2Bp4Hgn81cDGQ3AIPI9q6N5EjGXdVz03HFeeaFoF9Fr+k3Vp4cn0RLeMpey3FzE/2hduAiqjv/ABYOTjpXV+IdAGuxQIfsn7ok/wCk2iTjn03dKANdJopDhJEY+isDUEl6i6jFZKpaV0MjYP3FHGT9Tx+dYugeFRol81yP7P8AmQp/o+nxwN/30vOParigw+LXZwdtxaARsemVY5X9QaANiqsN6kl9PZspSWIBgCfvKe4/HIq1WOimbxdLKg/dw2gidv8AaLEgflz+NAGxRRRQAUUUUAFFFFABSFVYglQSpyCR0oooAWkCqpJVQMnJwOpoooA//9k=" />]]></QuestionTitle>
+      <QuestionTitle ID="t48" ParentTitle="0"><![CDATA[直线<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABoAXwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6Kx9TtPtrQGa422kJZ5ozx5mPu5PoOTj6Vw/gbSTq+i2WrXF7cxML2SW2USf8sgSFT/dxQB6hVG3vra8e5WCUMbeUwy8H5XABx+TCory61GGRRa6b9pQjlvtCpj8DXK+Gr7VFm1zytI8wtqjlx9pUYPlRcfyoA6bWtWi0jTpLmTbnesaBm2gsxwMn0/wrHuvEN7pPiHTLDU1gktdTzHBPCrLskAztYEnIPrxW5cW8WoaeseoWse04d4pCGCsOevt61zc9n/wkviGw1GYeVpWmsTaluDPKRjcB/dHb1oA7ZfuilrzeBbr/AIWcIluHZNPtHnu3B4kMnCrj0AGaueAbm4vtD1XWri5crfX08sDHkJEvyLgf8BzQB3lNbrXIDV06f8Jd0OP+PJf8KtaZqKT6giDxD9sJBxF9mCZ/ECgCeTWZrnxJNo9ksQa3gE00sgLAbjhVABHoT+FS+G9a/tmzuC6CO5tLmS1nQHgOuOR7FSp/Guf0BHi+J/iYSdZIIHQHuvIp3w+R/wC0/Fkv/LJ9YcIfUhEBoA3NW0C11m4hlnuLuMxI8eyCbarq+M7h36UzS/DVjo8VrBbtO8NrlYI5HBEQ9uB+ua38D0FGB6UAA6VkaRpf9ny6kxkDm7vGuRj+EFFTH/jtbFJgenWgDL1bTF1iwmspLi5gjlwGe3cK/B6ZIIrJtPB8VpdQSvq+rXKW7h0hnmQx5HTICjpXVYHpRgegoA861i0vL9tantdN1Gy1S4X7HE8ZxHOnZ2bBAAye/Sux8N6PFoXhzT9Ljwy2sIjyB1Pc/nmtTA9BSgADAGAKACiiigDMutGtrjU11BWkhuhGYjJEwBZfQ8c1NpemW2lWf2a2Tau9nYk5LMxyWJ9Sau0UAf/Z" style="vertical-align:middle;" >与直线<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABgAcgMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APYbnUpH1tNJtJYIro25uGaZS3y52jChhnnvnj8ag8Ma9PrCX0F7EkV5p1ybe4EbZUkDIYZ6Ag9D0q1q12lhseGOOTUJV8uBTjJ+p7L3NY+m6RY2WmXVnc6kn2u6uVkvplYL5kjchAT2IGMelAHX+fCekqcnA+YdakryzRdJ0rWtW8UXl2WSwfVY7W1SNioV4lQEpjoWcDJHXFd5ejWRKh01bLZj5vtRcHPttoA16azogyzKo9ScVgk+K9pymi4/3pf8KyfiFuh8Jy3GA04AiRCMpvfCAn6Z4oA7Teny/MvzdOetJK4SNnJwFBJxXntpas3jzRNHEzSR6HphlkO7JMr4QZ9flBrrNQ/tfbN9mFl5Ow480vu6c9OKALlneRahZw3dsxaGUblJGM/nWL4r1290CxgntbNJRJcwQNJI3yqHkC8Ack8/56VW8Jf21/wjmn5Fh5O3nl92MnP41H8Rs/8ACMwZx/yE7PH/AH+WgDsY84OeD3p9Z2q7vsp2m8HvaAb/ANawgJf+enij/vlP8KAOg1S8j0+wub2UgRwRNI30AzXOf8JLeWljomoXkcItdSmSEqobdCZAdhzn5ucA8DrS61aT33gbWraL7e8slvIF+2geYTt6DHasHWx/aPgLwfb25LSy3lkVA6/IMt+W00AejZn/ALw/L/69FKFOOAp9yKKAMzUfDOkatcLPqGnQXEqLtV5FyVHWkTwxo0dkbRNMtxb+YJfK2fLvHQ/UUUUATWejafZXHmW9hDC27dlUxzjGfrgAVq0UUAI33emaxNdsr6/itobVLaS3MwN1DcqcSR+gODg5xRRQBW8N+Gl0fU9S1CRYluL1lG2IHbGijCqCev1ropVDxshzhgQcUUUAVdPsItNsYrOAHyol2rnr1zUOpaJp+sRqmo2UdyqkECVc8jkH/PpRRQBet4khiEca7VXoBUtFFAEUikv0yMc1Si0qzhkWVLSJHUnaQnIz1x6UUUAXQnA++PxooooA/9k=" style="vertical-align:middle;" >的位置关系是（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t49" ParentTitle="0"><![CDATA[已知点A(<font face="宋体">-</font>1,<font face="宋体">-</font>2)和点B(<font face="宋体">-</font>1,4),则线段AB的中点坐标为（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t50" ParentTitle="0"><![CDATA[函数<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAB4AUgMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6K5fxn4kvvDumyXVnaJKyBAglBInldwqxLgjk8knnHHBzVptflPja30CKGMgWDXl05JzHlgqAduSH/IUAb1FZlzfalFcOkGjvPGD8sguEXd+B5qNdR1YuA2hOoJ5P2qPj9aANeis7XNRfSdGub6OFpWhUEqqlsDIBOByQBk4HpWdo+uSa3PL/AGfqWl31mIMrcWwJMcueFdN5OMc9QT7UAa+m6laavYR31jN5tvJnY+0jODg8HnqKt1wtx4r1qP4aX3iFPsH9oWRnLKYHMUgjdl4Xflc4/vGtldY1C31nSLS8W2aPUo5CBEjBomVQ2CSxDDGR0FAHQ0VUvZbsPDDZxpukJLzSAlIgPUAgknoBkdz2weZ8OeIfEHiC0sr+G00/7E13NBO+5lLRozKJU5OMsB8pz35oA7GiiigDl/FSWl7qmhWDXQjv0uvttvC8bMkoiHzbiBhQNwwT3xVHwPb3N9rniPxLd7D9tuVtrUpnaYIRgFc9ixbnvjNdddWNre7ftNvHLtBA3LnAPUfjgflU0caQxrHEipGgwqqMAD0AoAzrnw/pd3cPPPa75XOWbzGGfyNRr4Z0dHDLZ4ZTkHzX/wAa16KAKOrWt1eae0Nnci2n3oyyFSQNrAkEDGQQMfjVCPQ3HiD+2zHbRXS2j24SHIEpZlbLnGTgrgccbmrdooA4iXwlqsvw+1Lw4ZrIT3jTYl3NtVZHLemcjOK1LvSNUuNY0K9U2YXT1fzVLtliy7Tt+XoBzzXR0UAZOqWmr3NzH9hv4YLUwyRyxvFklmwFcH/Z544z61V8OaBc6LpmmWElypg0+DylEWR5zdN7/qcerH0FdBRQAUUUUAf/2Q==" style="vertical-align:middle;" >在下列哪个区间上为减函数（&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t51" ParentTitle="0"><![CDATA[函数<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >的最大值和最小值分别是（&nbsp;&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t52" ParentTitle="0"><![CDATA[<font face="宋体">-</font>30°是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;）角]]></QuestionTitle>
+      <QuestionTitle ID="t53" ParentTitle="0"><![CDATA[若α为锐角，且cos(90°－α)＝<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACUADwMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APZNa1O40qOzljtBMkt5BbyMZAvliSVEzjv97oPStrIzjIzXP+JoL660yGOytvPmW8tpim8J8scySHk+yY/GtqIbWA/rQBmX8GuSXWdP1LT4INoGy4sXlbPrkTIMe2Pxq3pyX0cQXULm3nnyfnt4GhXHptZ3P61Q1600+aCKbVN0lvCT/o/3hKzYx8oGWbsAPU+tWNCjvINPgiv2LTgNnc25guTtDHuwXAJycnPJ6kAXUtDt9Ukt5Jp7mJ7csY2glMZGRg9Pb+vrVjT9Oj061jtoZJXSMsQZXLsSSScseTyaKKAP/9k=" style="vertical-align:middle;" >，则α=（&nbsp;&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t54" ParentTitle="0"><![CDATA[已知集合A={2,3,2a}，若<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABgAJQMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APcbnWLGzufInuFWQY3ei56Z9M1bkljhQvLIqIOrMcCvONbikW38d20ylrm72G1A6yAxqAF+h4+tdD4j0q+u9N03Cvci3/18KBWMhwBnDfKcEHg+tAHSQXMFypaCVJFBwSpzTb28hsLKa6nbbFEpZj9KyvDUMkNrMJLa4gJfhZoIoyeBziMkfnVDxBBqOsWGpLHbXsP2eN0tok8vNw5Ujdzn5RnA6d/agDe0jUV1bSbe/WMxrOu4K3UDJoqHw7by2nhzT7eeJopo4FV0bGQ2OenvRQBfaCJ5BI0SM69GKjIqSiigAooooAKKKKAP/9k=" style="vertical-align:middle;" >,则a的值为（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t55" ParentTitle="0"><![CDATA[已知圆的方程为<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >，则圆心坐标为（&nbsp;&nbsp;&nbsp;）]]></QuestionTitle>
+      <QuestionTitle ID="t56" ParentTitle="0"><![CDATA[圆<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >与两坐标轴都相切.]]></QuestionTitle>
+      <QuestionTitle ID="t57" ParentTitle="0"><![CDATA[集合<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABsAQAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APa9e1NtF8O6pqqxiVrK0luRGTgMUQtjPvisKx1e70/wEPEep3j3kz2C3hhWNUQMyBhGgAzySFG4mj4iakln4K1O1MMrvfW0lqrhCIoTIpTfJJ91FG7JJNVvEli+m/C22snkVxZrYJLIoypSOaLefptU0Abdst7o+gb3je/1BlMs58wIDIRk8n7qjG0AA4AHFP8ACWsTeIPCml6vcRpHLeW6zMkedqk9hmtO+/48bn/rk38jXO/DP/kmfh3/AK8Y/wCVACahc+Lh4onTSbPT5tKS1jGL6V4SZizlijLG2Rt2gg98Y707TptU8R6XfR38dvYsspjtrrT7lpfmX/lopZF6NxgjBweoPMnjbVJNN8PFYJPLuL24hsYXHBVpZAhYe4UsR7it+CCK1t44II1jhjUIiKMBQOABQBhaZe3XiPw1BcJdvp97ueKc26qwSaNijrh1Py7lPocd6b4F1258S+ELHVbyONLqQyJKIgQpZJGQkZ6A7c496i8D82esyA5ifWr0xkDjAlIP/jwasv4ZSjT9KuPDjq8kum3c6G5iUvBKGkZ/lccAjdgqeQQaAN/x3z8PvEoxn/iVXXH/AGyaoNE0+31j4b6bYXeXgu9Jiik55IaIAnPrz1ronRJAY3UMjLgqRkGqWmaNY6Mn2bT4nhtz92LzXZIx6IpJCD2XAoAq2Vvc3mirY6uJDcxDyppIZXjE+BjepUg4Yc4zwcjtms7UPB+mJ4NuvD9tp8s9iYwkVo13KRkHKAMz5UBsE4PQfhXW0UAY02hWl5p2n2moI119ieKWN3Yg+bH91+CMnPNWNRnuYLGWSzh865PyxI3C7j0LHso6n2960aKAMvQ9LXRdHttPVzIYk+eQjBkcks7H3LEn8a5n4QnPw3sWPJa4uiT6/wCkSV1F9ZxajbLBcGby2k2kRTPESPTKEGrNnZW2nWsVnZwRwW0KBI4oxhVHoBQB/9k=" style="vertical-align:middle;" >与集合<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABoAMAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APZvEurSaF4Y1PVYkWSS0t3mVG6EgZqvpM+pL4cgvp5pL+6nhWYphI0UsoOBgA4HuSazPiNdOng6+sxbyFbyIwPcEfu7dW4LsfQZrobOEWugQW6uJFitVQOOjYTGaAKfhTVp9e8N2mpXKJHLOCWRMkDBI4z9KpX8/ixfEM/9lw6e2lR2sfF7I8ZMpLFmVlRsjbtBz/jUfw+nhtfh7p81xLHDEqtueRgqj5j1JqfxpqRtNGt7eJ9smoXcNmrD0dvmx+GaAJNIuNZ1rSpJLx4dPkMhWGWyfzQyj+L94nQn2pvgjWrrX/D0d5ehPtCTywOyDAYo5XOO2cV0CRiONY41Coo2qB0A7VxXw7c2Y1LR1Rp4be9mZL2PmN9zliufUE4/CgDX+IKPL8PtfjjQu7WMoVVGSTt7VZ0WO31DwnpaOEmhezi75B+QVsEAkqQCCOQap2NjaWTSraWsECu25xFGFDH1OOpoAy73wtpv/COXWk2ml23kTLgQMP3ec8E/Q8/hWimjWjWdlbXEKzrZ7DE0gyVZBhW+vvWnR2oAYWVVLMQFHJOelcX8LQf+ETdiDh765ZSf4gZWII9q6i/tbe8gEV1BFPGX5SVAw/I1PbRxxKI40VETAVVGAox0A7UAf//Z" style="vertical-align:middle;" >是同一集合.]]></QuestionTitle>
+      <QuestionTitle ID="t58" ParentTitle="0"><![CDATA[集合A={1,2}的所有子集为{1},{2},{1,2}.]]></QuestionTitle>
+      <QuestionTitle ID="t59" ParentTitle="0"><![CDATA[<img class="kfformula" data-latex="" src="data:image/gif;base64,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" style="vertical-align:middle;" >.]]></QuestionTitle>
+      <QuestionTitle ID="t60" ParentTitle="0"><![CDATA[函数<img class="kfformula" data-latex="" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABgAWAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6pvqtkmpR6c04+1SfdTaTzgtjOMA4BOM5xzRq1wtppF5dSXD20cELSvMiBmRVGSQCCDwD2rjtak1Twv8AB/VLyectrH2N5riTIBSeT7+0rj7pYhT2Cj0oA7iC4iuVZoXDqrshI6bgcEfgePwoluIoGiErhDK+xM92wTj9K5vxHJceEvAyNos9rAumQxoi3iNIrxIu3blSDnAByMng8c1J4qtJz8P9aS7vHluEs5ZhNCPKKuql124OVAZRjkn3PWgDpaK5qLXLy78G6Pq6zwWlxe28M0mbKW5QF49xUKjBhyepJ6e9TaHqV5eXjx3GoW9wojLBY9KntiDkc7pHYH6Yz+VAG/WRf3moWepWpH2U2c0ywCHYxlYkEl92cADBO3aeATkds3V7/WY/GGn6Za6jZxWV9E+4fZy08DKCwIO4qd+H+8oA8s4ya1Z9Cgn1uLVmubsTxoEVFlwgXOSMehIBPrtXOcDABqUVznjPUb2x8M6sbSxvJCLCZxdQSRqIW2Nzy4bI68A+3NaUbNrFpdWmoaTcW0EkZjdLh4yJVYEMB5bt29cdeKAJ7XUrC+muIbS9triW2bZOkUqu0TcjDAH5TwevoaK4rRv3PxbvLO+06G2uIdHVdMazkzCLIS42suBtfdt4HGBgdMsUAdPqlnqWoXsVqFtBpRMckkhkYTB0cttC7cEHCc7gRzwa0L6zh1HT7mxuATBcxNDIAcEqwIPP0NFFAGZo2gLYrby3rm8v7aIW0d5I5Z5I13bC46bwGYFup3Nz8xFNv/DVtN4ZTw5YotlpjoIJFhYoyw9wuO7dCSejE8nglFAG7RRRQBmroGlLE8X2GIo919rZWBbM27dv57huR6VpUUUARXVtDe2k1pcxiSCeNo5EPRlYYI/I0XVtDe2k1pcxiSCeNo5EPRlYYI/I0UUAUdI8P6XoKSLptoIfMVEZi7OxVBhFyxJ2qOAOgycUUUUAf//Z" style="vertical-align:middle;" >在定义域内为偶函数.]]></QuestionTitle>
+      <QuestionTitle ID="t61" ParentTitle="0"><![CDATA[直线x=<font face="宋体">-</font>1的倾斜角为0°.]]></QuestionTitle>
+      <QuestionTitle ID="t62" ParentTitle="0"><![CDATA[They&nbsp;all&nbsp;celebrated&nbsp;their&nbsp;______&nbsp;at&nbsp;the&nbsp;party.]]></QuestionTitle>
+      <QuestionTitle ID="t63" ParentTitle="0"><![CDATA[Do&nbsp;you&nbsp;often&nbsp;watch&nbsp;the&nbsp;evening&nbsp;news&nbsp;______&nbsp;TV&#63;]]></QuestionTitle>
+      <QuestionTitle ID="t64" ParentTitle="0"><![CDATA[<div id="editDemo">--Who’s&nbsp;that&nbsp;speaking&#63;<br />--__________</div>]]></QuestionTitle>
+      <QuestionTitle ID="t65" ParentTitle="0"><![CDATA[<div id="editDemo">--Thank&nbsp;you&nbsp;for&nbsp;showing&nbsp;me&nbsp;the&nbsp;way,&nbsp;Benny.<br />--________</div>]]></QuestionTitle>
+      <QuestionTitle ID="t66" ParentTitle="0"><![CDATA[We&nbsp;often&nbsp;go&nbsp;to&nbsp;the&nbsp;zoo&nbsp;______&nbsp;Saturday&nbsp;mornings.]]></QuestionTitle>
+      <QuestionTitle ID="t67" ParentTitle="0"><![CDATA[<div id="editDemo">--I&nbsp;think&nbsp;it’s&nbsp;time&nbsp;for&nbsp;us&nbsp;to&nbsp;go&nbsp;now.<br />--________</div>]]></QuestionTitle>
+      <QuestionTitle ID="t68" ParentTitle="0"><![CDATA[<div id="editDemo">What&nbsp;does&nbsp;the&nbsp;picture&nbsp;mean&#63;<br /><img style="WIDTH: 98px; HEIGHT: 70px; VERTICAL-ALIGN: middle" class="kfformula" src="data:image/gif;base64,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" width="98" height="70" /><br />----_________. </div>]]></QuestionTitle>
+      <QuestionTitle ID="t69" ParentTitle="0"><![CDATA[My&nbsp;brother&nbsp;usually&nbsp;_____&nbsp;his&nbsp;room&nbsp;after&nbsp;school.&nbsp;But&nbsp;now&nbsp;he&nbsp;_____&nbsp;soccer.]]></QuestionTitle>
+      <QuestionTitle ID="t70" ParentTitle="0"><![CDATA[I&nbsp;______&nbsp;Zhang&nbsp;Hua&nbsp;in&nbsp;the&nbsp;bookstore&nbsp;last&nbsp;Sunday.]]></QuestionTitle>
+      <QuestionTitle ID="t71" ParentTitle="0"><![CDATA[They&nbsp;are&nbsp;looking&nbsp;forward&nbsp;to&nbsp;the&nbsp;summer&nbsp;_____.]]></QuestionTitle>
+      <QuestionTitle ID="t72" ParentTitle="0"><![CDATA[<div id="editDemo">--Tom,&nbsp;please&nbsp;don’t&nbsp;look&nbsp;out&nbsp;of&nbsp;the&nbsp;window.<br />--_______</div>]]></QuestionTitle>
+      <QuestionTitle ID="t73" ParentTitle="0"><![CDATA[Look&nbsp;at&nbsp;the&nbsp;____!&nbsp;We&nbsp;are&nbsp;late&nbsp;again.]]></QuestionTitle>
+      <QuestionTitle ID="t74" ParentTitle="0"><![CDATA[<div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><div id="editDemo"><p align="center">The Mid-Autumn Festival</p><br />&nbsp;&nbsp;&nbsp; The Mid-Autumn Festival is one of China’s most important traditional festivals. It falls on the 15th day of the 8th lunar month, usually in September or early October.<br />Mooncakes<br />&nbsp;&nbsp;&nbsp; The most typical food is mooncakes. They are round like the full moon, symbolizing family reunion. Mooncakes have various fillings, such as sweet bean paste, lotus seed paste and salted egg yolk. Families share them while enjoying the bright moon.<br />Admiring the Moon <br />&nbsp;&nbsp;&nbsp; People celebrate the night by sharing mooncakes, admiring the full moon and enjoying time with family. Families gather outdoors to gaze at the bright moon, which is believed to be at its brightest and fullest. This beautiful sight represents harmony and unity, making the celebration even more meaningful.<br />Legends<br />&nbsp;&nbsp;&nbsp; Stories about the moon are passed down through generations. The most famous one is Chang’e Flying to the Moon. It tells how Chang’e took the elixir of life and floated to the moon, where she now lives with the Jade Rabbit.<br />&nbsp;&nbsp;&nbsp; This festival is a beautiful time for families to reunite, give thanks and enjoy the peaceful beauty of the moon. <p /><p><br />1. When is the Mid-Autumn Festival celebrated&#63;</p><p>2.How do people celebrate the Mid-Autumn Festival&#63;</p><p>3.What is the most famous story about The Mid-Autumn Festival&#63;</p></div></div></div></div></div>]]></QuestionTitle>
+      <QuestionTitle ID="t75" ParentTitle="0"><![CDATA[<div id="editDemo">在Excel工作表单元格中，输入下列公式肯定是错误的（&nbsp;&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t76" ParentTitle="0"><![CDATA[<div id="editDemo">在PowerPoint&nbsp;中，为所有幻灯片设置统一的、特有的外观风格，应使用（&nbsp;&nbsp;&nbsp; &nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t77" ParentTitle="0"><![CDATA[<div id="editDemo">在Excel中，在单元格输入（&nbsp;&nbsp;&nbsp; ），该单元格显示0.3。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t78" ParentTitle="0"><![CDATA[<div id="editDemo">在Word中，对插入的图片，以下说法正确的是（&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t79" ParentTitle="0"><![CDATA[<div id="editDemo">在浏览网页时，要回到上一页浏览过的网页，单击工具栏上的（&nbsp;&nbsp;&nbsp;&nbsp; ）按钮。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t80" ParentTitle="0"><![CDATA[<div id="editDemo">Word&nbsp;中的格式刷可用于复制文本和段落的格式，若要将选中的文本和段落格式重复应用多次，应（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t81" ParentTitle="0"><![CDATA[<div id="editDemo">PowerPoint中，在幻灯片浏览视图下，按住【Ctrl】键并拖动某幻灯片，可以完成（&nbsp;&nbsp;&nbsp;&nbsp; ）操作。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t82" ParentTitle="0"><![CDATA[按鼠标右键一次，一般弹出（&nbsp;&nbsp;&nbsp;&nbsp; ）。]]></QuestionTitle>
+      <QuestionTitle ID="t83" ParentTitle="0"><![CDATA[<div id="editDemo">文件是被命名的一组相关信息的集合。不同类型的文件，图标不同，<img style="VERTICAL-ALIGN: middle" class="kfformula" src="data:image/gif;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBaRXhpZgAATU0AKgAAAAgABQMBAAUAAAABAAAASgMDAAEAAAABAAAAAFEQAAEAAAABAQAAAFERAAQAAAABAAAOw1ESAAQAAAABAAAOwwAAAAAAAYagAACxj//bAEMACAYGBwYFCAcHBwkJCAoMFA0MCwsMGRITDxQdGh8eHRocHCAkLicgIiwjHBwoNyksMDE0NDQfJzk9ODI8LjM0Mv/bAEMBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAEcASgMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APf6YzhRkmlJwK5LVNVhO6W9uGis92xVU43n3qoQc3ZETmoK7OmF0CMgcUv2n2/WuKv5tC0+ON7gIqyfdJ71n3er+HLS8W1l8tZmxhfrWyw83sjP26PRftP+zSPdqn3wVHrXFGC2huLSW3jCN5yDI9CRXYXaBrWT12mspQ5TSMrlxXDKCDwaWse1vY7dI1aVSpHr0NayMHUMpyDUFjqWkpaAGN90/SvN/Esfm+Epm7xuX/KvSG+6fpXG21h/aljcWzDKMrL+ddGGnyS5uxz4iHPFx7nmXiC+OrWdlFbks0EG6T2pm/8AtrxHpZRBIVhEr7Rk8E8fpXReDvBmoxyan/aFs0YkiaOPcPXNWPht4SvtJ1+9vNSgaNEXbEWHXOc16tTEU4Rkov4dvmcNKhO6cupNZ3jvexK+flmTAP8AvV0sniuZSVOlybc4yX6/pWjrCabDCly0UZkZwEYeua8t0zxtdxXc8V1b+bGJGx+deepwqO8o3Oqpzw+Fnpa30MyR7rPb5h9elbFhkIydlPFcfo3iWC+mVGtSmTwc12Fjz5n1rCqop2SNaEpSWrLtLSUtYm5G33TXMadfSabDJFJp12z7ydyxkg11OKRh8p4pp2ViWru5zb+JHGCmnXmD2MRqKXXiwzFY30bf9ciR+VarY8tOn54pmR6j/voVokuwte5zmoXdxqtzYxpZTosUqszNGQOvNao0XSwS32G33E5J2f8A16vZX1H/AH0KTcPUf99VV+wuVdSCHTrKJ1MdtEuDxha1LD/lp/vVTBGRyP8AvqrmnnIk/wB6omVFWLtLSUtZlBTW+6adTSMgigDJbOxMZ6U3n3/KpzZ3YOFlh29sof8AGk+x3v8Az2h/74P+NaKSJaZXyfek596sfYrz/nrD/wB8H/Gl+xXn/PWH/vg/40+dCsysCc96vad92T/eqH7Def8APaH/AL4P+NWrO3eBGDsGYnJIGBUykmhotUtJS1BQUUUUAFGKKKADFFFFABRRRQAUUUUAf//Z" />代表的是（&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ）文件。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t84" ParentTitle="0"><![CDATA[<div id="editDemo">关于Internet，以下说法正确的是（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t85" ParentTitle="0"><![CDATA[<div id="editDemo">Excel可以生成的图表类型有（&nbsp;&nbsp;&nbsp; &nbsp;）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t86" ParentTitle="0"><![CDATA[<div id="editDemo">在Excel中，想复制一个工作表，可在移动或复制工作表对话框中勾选（&nbsp;&nbsp;&nbsp; ）。</div>]]></QuestionTitle>
+      <QuestionTitle ID="t87" ParentTitle="0"><![CDATA[在Excel中，只能通过鼠标调整列宽。]]></QuestionTitle>
+      <QuestionTitle ID="t88" ParentTitle="0"><![CDATA[在Excel中，排序时如果有多个关键字段，则所有关键字段必须选用相同的排序方式（升序/降序）。]]></QuestionTitle>
+      <QuestionTitle ID="t89" ParentTitle="0"><![CDATA[即时通信软件是一种能够跟踪网络用户在线状态并允许用户双向实时沟通的交流软件。]]></QuestionTitle>
+      <QuestionTitle ID="t90" ParentTitle="0"><![CDATA[Word中，页眉页脚的设置可以奇偶页不同还可以首页不同。]]></QuestionTitle>
+      <QuestionTitle ID="t91" ParentTitle="0"><![CDATA[IPv4地址用32位二进制数表示，分为4段，每段8位，每段对应的十进制数范围为0-254。]]></QuestionTitle>
+      <QuestionTitle ID="t92" ParentTitle="0"><![CDATA[202.108.22-5是一个格式正确的IP地址。]]></QuestionTitle>
+    </TitleList>
+  </Pager>
+  <content>{PaperInfoID:"484",PaperUseInfoID:"1192",SubjectInfoID:"8",PaperName:"{657a4570-1a39-4d94-afa9-0a2a5ffe330c}.pix",PaperContent:"",PaperUseStatus:"Used",PaperCreateDate:"2026/11/18 15:01:12",PaperMd5:"114fefba43fd1137466b0db4631c4802",SeverID:"0",ServerPath:"http://172.1.1.6/NetExam",SortRadix:"1"}</content>
+</root>
