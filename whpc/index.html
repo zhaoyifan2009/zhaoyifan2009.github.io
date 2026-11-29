@@ -339,10 +339,6 @@ table.rtab td.num{font-variant-numeric:tabular-nums}
     <div class="section-title"><h2>选择题库</h2><span>每套对应同目录下的一个 XML 文件，点击即自动加载</span></div>
     <div class="legend" id="legend"></div>
     <div class="set-grid" id="setGrid"></div>
-
-    <div class="foot-note">
-    © 2005—2026 长沙华中涉外职业高中    技术支持：2404赵毅凡    微信：18075173146
-    </div>
   </div>
 </div>
 
@@ -459,9 +455,13 @@ const SUBJECT_COLOR = {
 const TYPE_LABEL = {singleChoose:"单选题",MultiSelect:"多选题",judgement:"判断题",writer:"简答题"};
 
 const ANSWER_FILE = "答案.xml";
+const ANALYSIS_FILE = "解析.xml";
 let AI_KEYS = {};              // { gid: "A" | "AC" }
+let AI_ANALYSES = {};          // { gid: "解析文本" }
 let ANSWER_STATE = "idle";     // idle | loading | ok | error
 let ANSWER_COUNT = 0;
+let ANALYSIS_STATE = "idle";   // idle | loading | ok | error
+let ANALYSIS_COUNT = 0;
 let LS_ANS = "whpc.ans.v1";   // 作答记录（localStorage）
 
 const S = {                    // 运行时状态
@@ -621,6 +621,54 @@ function answerStateText(){
   if(ANSWER_STATE === "loading") return "加载中…";
   if(ANSWER_STATE === "error") return "未找到或无法读取 " + ANSWER_FILE;
   return "未加载";
+}
+
+/* 读取独立解析库 解析.xml：
+   <AnalysisBank><Analysis GID="…">解析</Analysis></AnalysisBank>，同样兼容 GBK */
+async function loadAnalysisBank(){
+  ANALYSIS_STATE = "loading";
+  try{
+    const res = await fetch(ANALYSIS_FILE, {cache:"no-store"});
+    if(!res.ok) throw new Error("HTTP " + res.status);
+    const buf = await res.arrayBuffer();
+    let text = new TextDecoder("utf-8").decode(buf);
+    if(text.includes("\uFFFD")){
+      try{ text = new TextDecoder("gbk").decode(buf); }catch(e){}
+    }
+    ANALYSIS_COUNT = parseAnalysisBank(text);
+    ANALYSIS_STATE = "ok";
+  }catch(e){
+    ANALYSIS_STATE = "error";
+    ANALYSIS_COUNT = 0;
+  }
+  return ANALYSIS_COUNT;
+}
+function parseAnalysisBank(text){
+  const doc = new DOMParser().parseFromString(text, "text/xml");
+  if(doc.getElementsByTagName("parsererror").length) throw new Error("解析库 XML 解析失败");
+  let n = 0;
+  Array.prototype.forEach.call(doc.getElementsByTagName("Analysis"), node=>{
+    const gid = node.getAttribute("GID") || node.getAttribute("gid") || "";
+    const txt = String(node.textContent || "").trim();
+    if(gid && txt){ AI_ANALYSES[gid] = txt; n++; }
+  });
+  return n;
+}
+function analysisStateText(){
+  if(ANALYSIS_STATE === "ok") return "已加载 " + ANALYSIS_COUNT + " 条";
+  if(ANALYSIS_STATE === "loading") return "加载中…";
+  if(ANALYSIS_STATE === "error") return "未找到或无法读取 " + ANALYSIS_FILE;
+  return "未加载";
+}
+/* 取某题的解析：优先 解析.xml，其次题库自带 analysis 字段 */
+function anaOf(q){
+  if(!q) return "";
+  return AI_ANALYSES[q.gid] || q.analysis || "";
+}
+function analysisBlock(q){
+  const a = anaOf(q);
+  if(!a) return '<div class="analysis" style="color:#8a97ab">解析库（' + ANALYSIS_FILE + '，当前' + escapeHtml(analysisStateText()) + '）未收录本题解析。</div>';
+  return '<div class="analysis atext">' + escapeHtml(a).replace(/\n/g, "<br>") + '</div>';
 }
 function normalizeAnswer(q, raw){
   if(raw === null || raw === undefined || raw === "") return "";
@@ -957,12 +1005,14 @@ function renderPracticePanel(q, key, ans){
 
   if(q.type === "writer"){
     box.innerHTML = '<div class="panel"><div class="ptitle">✎ 简答题</div>' +
-      '<div class="analysis">简答题需人工评阅，交卷后可在成绩单中查看作答原文。系统不自动打分。</div></div>';
+      '<div class="analysis">简答题需人工评阅，交卷后可在成绩单中查看作答原文。系统不自动打分。</div>' +
+      '<div class="ptitle" style="margin-top:14px">参考答案与解析</div>' + analysisBlock(q) + '</div>';
     return;
   }
   if(!key){
     box.innerHTML = '<div class="panel warn"><div class="ptitle">⚠ 本题暂无标准答案</div>' +
-      '<div class="analysis">答案库（' + ANSWER_FILE + '，当前' + answerStateText() + '）中没有收录本题答案，判分时按 0 分计。<br>作答可以照常提交，只是这道题不会给出对错。</div></div>';
+      '<div class="analysis">答案库（' + ANSWER_FILE + '，当前' + answerStateText() + '）中没有收录本题答案，判分时按 0 分计。<br>作答可以照常提交，只是这道题不会给出对错。</div>' +
+      '<div class="ptitle" style="margin-top:14px">解析</div>' + analysisBlock(q) + '</div>';
     return;
   }
   const ok = isCorrect(q, ans, key);
@@ -974,8 +1024,10 @@ function renderPracticePanel(q, key, ans){
     '<div class="ptitle">' + (ok ? "✓ 回答正确" : "✗ 回答错误") + '</div>' +
     '<div class="analysis">你的答案：<b>' + escapeHtml(yours) + '</b>　正确答案：<b>' + escapeHtml(key) + '</b>' +
     multiNote +
-    (q.analysis ? '<br><br>' + escapeHtml(q.analysis).replace(/\n/g,"<br>") : "") +
-    '</div></div>';
+    '</div>' +
+    '<div class="ptitle" style="margin-top:12px">解析</div>' +
+    analysisBlock(q) +
+    '</div>';
 }
 
 /* =====================================================================
@@ -1217,8 +1269,9 @@ function reviewQuestion(i){
       '<div class="panel ' + (key ? "" : "warn") + '" style="margin-top:14px">' +
         '<div class="analysis">你的答案：<b>' + escapeHtml(yourText) + '</b><br>' +
         '正确答案：<b>' + (key ? escapeHtml(key) : "题库未提供") + '</b>' +
-        (q.analysis ? '<br><br>' + escapeHtml(q.analysis).replace(/\n/g,"<br>") : "") +
-        '</div></div>',
+        '</div>' +
+        '<div class="ptitle" style="margin-top:12px">解析</div>' + analysisBlock(q) +
+        '</div>',
     buttons:[{text:"关闭", cls:"ghost"}]
   });
 }
@@ -1363,9 +1416,9 @@ $("#overlay").addEventListener("click", e=>{ if(e.target === $("#overlay")) clos
    16. 初始化
    ===================================================================== */
 buildHome();
-loadAnswerBank().then(()=>{
+Promise.all([loadAnswerBank(), loadAnalysisBank()]).then(()=>{
   const el = $("#bankState");
-  if(el) el.textContent = "答案库 " + ANSWER_FILE + "：" + answerStateText();
+  if(el) el.textContent = "答案库 " + ANSWER_FILE + "：" + answerStateText() + "　·　解析库 " + ANALYSIS_FILE + "：" + analysisStateText();
   if(S.submitted){ S.result = grade(); renderResult(); }
   else if(S.paper) renderQuestion();
 });
