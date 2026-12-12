@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<answers category="en-10" name="英汉互译（理工类）" subject="英语">
+  <answer id="en-10-001" type="fill" key="一发生火灾，这扇门必须关上。"/>
+  <answer id="en-10-002" type="fill" key="动机被认为是汽车的心脏。"/>
+  <answer id="en-10-003" type="fill" key="还应该穿上你的个人防护装备。"/>
+  <answer id="en-10-004" type="fill" key="sed carefully">
+    <analysis>&lt;p&gt;90.operating manual&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-10-005" type="fill" key="理工类："/>
+  <answer id="en-10-006" type="fill" key="是我们新的流水线，是由电脑控制的。"/>
+  <answer id="en-10-007" type="fill" key="机器不在使用时，关闭电源，拔下插头。"/>
+  <answer id="en-10-008" type="fill" key="下这个绿色按钮启动机器工具"/>
+  <answer id="en-10-009" type="fill" key="afer"/>
+  <answer id="en-10-010" type="fill" key="ven if"/>
+  <answer id="en-10-011" type="fill" key="你准备工作时就启动机器。"/>
+  <answer id="en-10-012" type="fill" key="按错了按钮，机器坏了。">
+    <analysis>&lt;p&gt;88．这些自动驾驶汽车将采用可再生能源。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-10-013" type="fill" key="ead to"/>
+  <answer id="en-10-014" type="sub" key=""/>
+  <answer id="en-10-015" type="fill" key="们的产品在国际市场上具有真正的竞争力。"/>
+  <answer id="en-10-016" type="fill" key="据要求，我正随信附上我的简历。"/>
+  <answer id="en-10-017" type="fill" key="车制造过程中有四个主要步骤。"/>
+  <answer id="en-10-018" type="fill" key="n case of"/>
+  <answer id="en-10-019" type="fill" key="roper"/>
+  <answer id="en-10-020" type="fill" key="器人会自动检查牛奶是否纯净。"/>
+  <answer id="en-10-021" type="fill" key="些措施可以节省时间，也可以帮助工人提高效率。"/>
+  <answer id="en-10-022" type="fill" key="运行机器之前，确保其所有部件工作正常。"/>
+  <answer id="en-10-023" type="fill" key="as tired of/was fed up with"/>
+  <answer id="en-10-024" type="fill" key="eam spirit"/>
+  <answer id="en-10-025" type="fill" key="器运转时千万不要去清理它。"/>
+  <answer id="en-10-026" type="fill" key="护保养意味着照看包括机器内部的所有部件。"/>
+  <answer id="en-10-027" type="fill" key="据工作的需要选择合适的刀具，并设置好刀具。"/>
+  <answer id="en-10-028" type="fill" key="unctions"/>
+  <answer id="en-10-029" type="sub" key=""/>
+  <answer id="en-10-030" type="fill" key="过去的两年里，我一直在图书馆工作。"/>
+  <answer id="en-10-031" type="fill" key="车给了美国人他们想要的自由。"/>
+  <answer id="en-10-032" type="fill" key="按说明填写表格。"/>
+  <answer id="en-10-033" type="fill" key="anger"/>
+  <answer id="en-10-034" type="sub" key=""/>
+</answers>

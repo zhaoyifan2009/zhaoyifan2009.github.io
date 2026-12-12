@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<answers category="en-04" name="补全对话" subject="英语">
+  <answer id="en-04-001" type="single" key="F">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;空白处回答上文中A 提出的疑问，解释原因。故F 项为正确答案。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-002" type="single" key="C">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据下文 B 的回答可知，空白处在提问“你们有什么俱乐部”。故C 项为正确答案。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-003" type="single" key="B">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;空白处回答A 提出的问题，说出自己加入了哪个俱乐部。故B 项为正确答案。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-004" type="single" key="D">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据下文 B 的回答可知，空白处在提问“你不是擅长霹雳舞吗”。故D 项为正确答案。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-005" type="single" key="A">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;空白处对上文A 说的话表示同意。故A 项为正确答案。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-006" type="single" key="E">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据后面提出的建议可知，A 向B征询建议。答案为E。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-007" type="single" key="C">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据后面的问题可知，A 认为不错所以询问价格。答案为C。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-008" type="single" key="B">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据前面的问题询问价格可知，答案为B。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-009" type="single" key="G">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据答句“She already has a lot of notebooks.”可知，答案为G。&lt;/p&gt;</analysis>
+  </answer>
+  <answer id="en-04-010" type="single" key="A">
+    <analysis>&lt;p&gt;&lt;span class="tag"&gt;解析&lt;/span&gt;根据后文中另外提出了一个建议可知，前面的建议被否定了。答案为A。&lt;/p&gt;</analysis>
+  </answer>
+</answers>

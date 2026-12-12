@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<library name="湖南对口高考真题刷题库" years="语文 2014-2024 / 数学 2013-2023 / 英语 2017-2023">
+  <subject name="语文">
+    <category id="cn-01" name="字音" index="1" total="26" withAnswer="21" withOptions="26" questions="questions/cn-01.xml" answers="answers/cn-01.xml"/>
+    <category id="cn-02" name="字形" index="2" total="26" withAnswer="21" withOptions="26" questions="questions/cn-02.xml" answers="answers/cn-02.xml"/>
+    <category id="cn-03" name="词语（含成语）" index="3" total="39" withAnswer="34" withOptions="36" questions="questions/cn-03.xml" answers="answers/cn-03.xml"/>
+    <category id="cn-04" name="病句" index="4" total="29" withAnswer="29" withOptions="29" questions="questions/cn-04.xml" answers="answers/cn-04.xml"/>
+    <category id="cn-05" name="标点符号" index="5" total="34" withAnswer="34" withOptions="34" questions="questions/cn-05.xml" answers="answers/cn-05.xml"/>
+    <category id="cn-06" name="修辞手法" index="6" total="32" withAnswer="32" withOptions="32" questions="questions/cn-06.xml" answers="answers/cn-06.xml"/>
+    <category id="cn-07" name="语句连贯" index="7" total="29" withAnswer="29" withOptions="29" questions="questions/cn-07.xml" answers="answers/cn-07.xml"/>
+    <category id="cn-08" name="古诗文阅读" index="8" total="40" withAnswer="16" withOptions="38" questions="questions/cn-08.xml" answers="answers/cn-08.xml"/>
+    <category id="cn-09" name="文言文阅读" index="9" total="92" withAnswer="64" withOptions="77" questions="questions/cn-09.xml" answers="answers/cn-09.xml"/>
+    <category id="cn-10" name="古诗文默写" index="10" total="24" withAnswer="17" withOptions="0" questions="questions/cn-10.xml" answers="answers/cn-10.xml"/>
+    <category id="cn-11" name="科技文阅读" index="11" total="47" withAnswer="30" withOptions="46" questions="questions/cn-11.xml" answers="answers/cn-11.xml"/>
+    <category id="cn-12" name="论述类文本阅读" index="12" total="61" withAnswer="56" withOptions="0" questions="questions/cn-12.xml" answers="answers/cn-12.xml"/>
+    <category id="cn-13" name="语言综合实践（口语交际）" index="13" total="27" withAnswer="22" withOptions="2" questions="questions/cn-13.xml" answers="answers/cn-13.xml"/>
+    <category id="cn-14" name="应用文写作" index="14" total="11" withAnswer="3" withOptions="1" questions="questions/cn-14.xml" answers="answers/cn-14.xml"/>
+    <category id="cn-15" name="作文" index="15" total="11" withAnswer="10" withOptions="0" questions="questions/cn-15.xml" answers="answers/cn-15.xml"/>
+  </subject>
+  <subject name="数学">
+    <category id="math-01" name="集合与充要条件" index="1" total="21" withAnswer="21" withOptions="21" questions="questions/math-01.xml" answers="answers/math-01.xml"/>
+    <category id="math-02" name="不等式" index="2" total="12" withAnswer="12" withOptions="10" questions="questions/math-02.xml" answers="answers/math-02.xml"/>
+    <category id="math-03" name="函数" index="3" total="37" withAnswer="27" withOptions="22" questions="questions/math-03.xml" answers="answers/math-03.xml"/>
+    <category id="math-04" name="三角函数" index="4" total="31" withAnswer="22" withOptions="15" questions="questions/math-04.xml" answers="answers/math-04.xml"/>
+    <category id="math-05" name="数列" index="5" total="18" withAnswer="7" withOptions="0" questions="questions/math-05.xml" answers="answers/math-05.xml"/>
+    <category id="math-06" name="平面向量" index="6" total="15" withAnswer="15" withOptions="7" questions="questions/math-06.xml" answers="answers/math-06.xml"/>
+    <category id="math-07" name="平面解析几何" index="7" total="33" withAnswer="23" withOptions="16" questions="questions/math-07.xml" answers="answers/math-07.xml"/>
+    <category id="math-08" name="立体几何" index="8" total="20" withAnswer="12" withOptions="11" questions="questions/math-08.xml" answers="answers/math-08.xml"/>
+    <category id="math-09" name="概率与统计" index="9" total="33" withAnswer="24" withOptions="7" questions="questions/math-09.xml" answers="answers/math-09.xml"/>
+    <category id="math-10" name="复数及线性规划" index="10" total="9" withAnswer="0" withOptions="0" questions="questions/math-10.xml" answers="answers/math-10.xml"/>
+  </subject>
+  <subject name="英语">
+    <category id="en-02" name="词汇与语法" index="2" total="69" withAnswer="53" withOptions="69" questions="questions/en-02.xml" answers="answers/en-02.xml"/>
+    <category id="en-03" name="交际用语" index="3" total="70" withAnswer="63" withOptions="68" questions="questions/en-03.xml" answers="answers/en-03.xml"/>
+    <category id="en-04" name="补全对话" index="4" total="10" withAnswer="10" withOptions="10" questions="questions/en-04.xml" answers="answers/en-04.xml"/>
+    <category id="en-06" name="完形填空" index="6" total="70" withAnswer="24" withOptions="70" questions="questions/en-06.xml" answers="answers/en-06.xml"/>
+    <category id="en-07" name="阅读理解·选择" index="7" total="105" withAnswer="93" withOptions="105" questions="questions/en-07.xml" answers="answers/en-07.xml"/>
+    <category id="en-08" name="阅读理解·判断" index="8" total="35" withAnswer="15" withOptions="0" questions="questions/en-08.xml" answers="answers/en-08.xml"/>
+    <category id="en-09" name="阅读理解·简答" index="9" total="36" withAnswer="33" withOptions="0" questions="questions/en-09.xml" answers="answers/en-09.xml"/>
+    <category id="en-10" name="英汉互译（理工类）" index="10" total="34" withAnswer="31" withOptions="0" questions="questions/en-10.xml" answers="answers/en-10.xml"/>
+    <category id="en-11" name="英汉互译（服务类）" index="11" total="32" withAnswer="31" withOptions="0" questions="questions/en-11.xml" answers="answers/en-11.xml"/>
+    <category id="en-12" name="应用文写作" index="12" total="7" withAnswer="4" withOptions="0" questions="questions/en-12.xml" answers="answers/en-12.xml"/>
+  </subject>
+</library>

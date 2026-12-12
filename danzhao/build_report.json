@@ -1,0 +1,352 @@
+[
+ {
+  "id": "cn-01",
+  "subject": "语文",
+  "name": "字音",
+  "pipeline": "q",
+  "total": 26,
+  "with_answer": 21,
+  "with_options": 26,
+  "passages": 0
+ },
+ {
+  "id": "cn-02",
+  "subject": "语文",
+  "name": "字形",
+  "pipeline": "q",
+  "total": 26,
+  "with_answer": 21,
+  "with_options": 26,
+  "passages": 0
+ },
+ {
+  "id": "cn-03",
+  "subject": "语文",
+  "name": "词语（含成语）",
+  "pipeline": "q",
+  "total": 39,
+  "with_answer": 34,
+  "with_options": 36,
+  "passages": 0
+ },
+ {
+  "id": "cn-04",
+  "subject": "语文",
+  "name": "病句",
+  "pipeline": "q",
+  "total": 29,
+  "with_answer": 29,
+  "with_options": 29,
+  "passages": 0
+ },
+ {
+  "id": "cn-05",
+  "subject": "语文",
+  "name": "标点符号",
+  "pipeline": "q",
+  "total": 34,
+  "with_answer": 34,
+  "with_options": 34,
+  "passages": 0
+ },
+ {
+  "id": "cn-06",
+  "subject": "语文",
+  "name": "修辞手法",
+  "pipeline": "q",
+  "total": 32,
+  "with_answer": 32,
+  "with_options": 32,
+  "passages": 0
+ },
+ {
+  "id": "cn-07",
+  "subject": "语文",
+  "name": "语句连贯",
+  "pipeline": "q",
+  "total": 29,
+  "with_answer": 29,
+  "with_options": 29,
+  "passages": 0
+ },
+ {
+  "id": "cn-08",
+  "subject": "语文",
+  "name": "古诗文阅读",
+  "pipeline": "reading",
+  "total": 40,
+  "with_answer": 16,
+  "with_options": 38,
+  "passages": 20
+ },
+ {
+  "id": "cn-09",
+  "subject": "语文",
+  "name": "文言文阅读",
+  "pipeline": "reading",
+  "total": 92,
+  "with_answer": 64,
+  "with_options": 77,
+  "passages": 10
+ },
+ {
+  "id": "cn-10",
+  "subject": "语文",
+  "name": "古诗文默写",
+  "pipeline": "q",
+  "total": 24,
+  "with_answer": 17,
+  "with_options": 0,
+  "passages": 0
+ },
+ {
+  "id": "cn-11",
+  "subject": "语文",
+  "name": "科技文阅读",
+  "pipeline": "reading",
+  "total": 47,
+  "with_answer": 30,
+  "with_options": 46,
+  "passages": 8
+ },
+ {
+  "id": "cn-12",
+  "subject": "语文",
+  "name": "论述类文本阅读",
+  "pipeline": "reading",
+  "total": 61,
+  "with_answer": 56,
+  "with_options": 0,
+  "passages": 10
+ },
+ {
+  "id": "cn-13",
+  "subject": "语文",
+  "name": "语言综合实践（口语交际）",
+  "pipeline": "q",
+  "total": 27,
+  "with_answer": 22,
+  "with_options": 2,
+  "passages": 0
+ },
+ {
+  "id": "cn-14",
+  "subject": "语文",
+  "name": "应用文写作",
+  "pipeline": "essay",
+  "total": 11,
+  "with_answer": 3,
+  "with_options": 1,
+  "passages": 0
+ },
+ {
+  "id": "cn-15",
+  "subject": "语文",
+  "name": "作文",
+  "pipeline": "essay",
+  "total": 11,
+  "with_answer": 10,
+  "with_options": 0,
+  "passages": 0
+ },
+ {
+  "id": "math-01",
+  "subject": "数学",
+  "name": "集合与充要条件",
+  "pipeline": "q",
+  "total": 21,
+  "with_answer": 21,
+  "with_options": 21,
+  "passages": 0
+ },
+ {
+  "id": "math-02",
+  "subject": "数学",
+  "name": "不等式",
+  "pipeline": "q",
+  "total": 12,
+  "with_answer": 12,
+  "with_options": 10,
+  "passages": 0
+ },
+ {
+  "id": "math-03",
+  "subject": "数学",
+  "name": "函数",
+  "pipeline": "q",
+  "total": 37,
+  "with_answer": 27,
+  "with_options": 22,
+  "passages": 0
+ },
+ {
+  "id": "math-04",
+  "subject": "数学",
+  "name": "三角函数",
+  "pipeline": "q",
+  "total": 31,
+  "with_answer": 22,
+  "with_options": 15,
+  "passages": 0
+ },
+ {
+  "id": "math-05",
+  "subject": "数学",
+  "name": "数列",
+  "pipeline": "q",
+  "total": 18,
+  "with_answer": 7,
+  "with_options": 0,
+  "passages": 0
+ },
+ {
+  "id": "math-06",
+  "subject": "数学",
+  "name": "平面向量",
+  "pipeline": "q",
+  "total": 15,
+  "with_answer": 15,
+  "with_options": 7,
+  "passages": 0
+ },
+ {
+  "id": "math-07",
+  "subject": "数学",
+  "name": "平面解析几何",
+  "pipeline": "q",
+  "total": 33,
+  "with_answer": 23,
+  "with_options": 16,
+  "passages": 0
+ },
+ {
+  "id": "math-08",
+  "subject": "数学",
+  "name": "立体几何",
+  "pipeline": "q",
+  "total": 20,
+  "with_answer": 12,
+  "with_options": 11,
+  "passages": 0
+ },
+ {
+  "id": "math-09",
+  "subject": "数学",
+  "name": "概率与统计",
+  "pipeline": "q",
+  "total": 33,
+  "with_answer": 24,
+  "with_options": 7,
+  "passages": 0
+ },
+ {
+  "id": "math-10",
+  "subject": "数学",
+  "name": "复数及线性规划",
+  "pipeline": "q",
+  "total": 9,
+  "with_answer": 0,
+  "with_options": 0,
+  "passages": 0
+ },
+ {
+  "id": "en-02",
+  "subject": "英语",
+  "name": "词汇与语法",
+  "pipeline": "q",
+  "total": 69,
+  "with_answer": 53,
+  "with_options": 69,
+  "passages": 0
+ },
+ {
+  "id": "en-03",
+  "subject": "英语",
+  "name": "交际用语",
+  "pipeline": "q",
+  "total": 70,
+  "with_answer": 63,
+  "with_options": 68,
+  "passages": 7
+ },
+ {
+  "id": "en-04",
+  "subject": "英语",
+  "name": "补全对话",
+  "pipeline": "dialogue",
+  "total": 10,
+  "with_answer": 10,
+  "with_options": 10,
+  "passages": 7
+ },
+ {
+  "id": "en-06",
+  "subject": "英语",
+  "name": "完形填空",
+  "pipeline": "cloze",
+  "total": 70,
+  "with_answer": 24,
+  "with_options": 70,
+  "passages": 7
+ },
+ {
+  "id": "en-07",
+  "subject": "英语",
+  "name": "阅读理解·选择",
+  "pipeline": "reading",
+  "total": 105,
+  "with_answer": 93,
+  "with_options": 105,
+  "passages": 7
+ },
+ {
+  "id": "en-08",
+  "subject": "英语",
+  "name": "阅读理解·判断",
+  "pipeline": "reading",
+  "total": 35,
+  "with_answer": 15,
+  "with_options": 0,
+  "passages": 7
+ },
+ {
+  "id": "en-09",
+  "subject": "英语",
+  "name": "阅读理解·简答",
+  "pipeline": "reading",
+  "total": 36,
+  "with_answer": 33,
+  "with_options": 0,
+  "passages": 7
+ },
+ {
+  "id": "en-10",
+  "subject": "英语",
+  "name": "英汉互译（理工类）",
+  "pipeline": "q",
+  "total": 34,
+  "with_answer": 31,
+  "with_options": 0,
+  "passages": 1
+ },
+ {
+  "id": "en-11",
+  "subject": "英语",
+  "name": "英汉互译（服务类）",
+  "pipeline": "q",
+  "total": 32,
+  "with_answer": 31,
+  "with_options": 0,
+  "passages": 2
+ },
+ {
+  "id": "en-12",
+  "subject": "英语",
+  "name": "应用文写作",
+  "pipeline": "blank_task",
+  "total": 7,
+  "with_answer": 4,
+  "with_options": 0,
+  "passages": 0
+ }
+]
