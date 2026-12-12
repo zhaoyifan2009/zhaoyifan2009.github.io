@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="en-02" subject="英语" name="词汇与语法" index="2" total="69" source="湖南省对口高考 英语 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/en-02/img001.png" style="width:40px" alt="图"&gt;【中职专用】湖南省近七年（2017-2023）对口高考英语真题分类汇编&lt;/p&gt;&lt;p&gt;02词汇与语法&lt;/p&gt;</intro>
+  <passages/>
+  <questions>
+    <question id="en-02-001" no="21" type="single">
+      <stem>&lt;p&gt;21. I got a rabbit yesterday as a birthday gift. ______rabbit is very cute and I like it.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;A&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;An&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;不填&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;The&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-002" no="22" type="single">
+      <stem>&lt;p&gt;22. Don't leave your toys on the table, or I_______them away.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;threw&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;will throw&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;have thrown&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;had thrown&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-003" no="23" type="single">
+      <stem>&lt;p&gt;23. ----Mmm, delicious. What is it?&lt;/p&gt;&lt;p&gt;----It ______ Zongzi, Jim. It's a traditional Chinese food.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;calls&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;was called&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;called&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;is called&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-004" no="24" type="single">
+      <stem>&lt;p&gt;24. The teacher entered the classroom, with several students ______ him.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;following&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;followed&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;follows&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;follow&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-005" no="25" type="single">
+      <stem>&lt;p&gt;25. I will never forget the days ______ we spent together.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;when&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;that&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;what&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;how&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-006" no="26" type="single">
+      <stem>&lt;p&gt;26. You won't fully appreciate the charm of the Great Wall ______ you go there in person.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;because&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;after&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;if&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;unless&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-007" no="27" type="single">
+      <stem>&lt;p&gt;27. ----Did you go on the Silk Road trip by train?&lt;/p&gt;&lt;p&gt;----Yes. The train was great, just like a hotel ______ wheels-it had all that I needed.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;in&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;at&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;on&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;by&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-008" no="28" type="single">
+      <stem>&lt;p&gt;28. ---- Whose dictionary is this? &lt;/p&gt;&lt;p&gt;---- It be _______ Jack's. Look, his name is on Page 1.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;must&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;needs&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;won't&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;can't&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-009" no="29" type="single">
+      <stem>&lt;p&gt;29. ---- I am worried______ I can enter a good university or not.&lt;/p&gt;&lt;p&gt;---- Work hard and trust in yourself.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;why&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;which&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;whether&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;where&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-010" no="30" type="single">
+      <stem>&lt;p&gt;30. I have ______ but praise for the police because they often help people out of trouble.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;everything&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;nothing&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;anything&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;something&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-011" no="21" type="single">
+      <stem>&lt;p&gt;21. — Which color do you prefer, red or blue?&lt;/p&gt;&lt;p&gt;— ______ . I like green.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Either&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Both&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Neither&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;None&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-012" no="22" type="single">
+      <stem>&lt;p&gt;22. Tom is a kind boy and I’m very lucky to have ______ friend like him.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;A&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;an&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;the&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;不填&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-013" no="23" type="single">
+      <stem>&lt;p&gt;23. I heard a terrible noise ______ I got out of bed and turned on the light.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;but&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;so&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;or&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;while&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-014" no="24" type="single">
+      <stem>&lt;p&gt;24. Your dad has just fallen asleep. Don’t wake him up ______ it’s really necessary.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;unless&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;so that&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;if&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;when&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-015" no="25" type="single">
+      <stem>&lt;p&gt;25. Helen left teaching in 2010 and ______ working in her present job.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;would begin&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;had begun&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;began&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;begins&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-016" no="26" type="single">
+      <stem>&lt;p&gt;26. Today, many practical lessons ______ in this technical school.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;given&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;were given&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;give&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;are given&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-017" no="27" type="single">
+      <stem>&lt;p&gt;27. He gets up early every day ______ the first bus as his home is far from his workplace.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;to catch&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;caught&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;catching&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;catch&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-018" no="28" type="single">
+      <stem>&lt;p&gt;28. I will not forget the people ______ helped me during my hard times.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;which&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;who&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;whose&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;whom&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-019" no="29" type="single">
+      <stem>&lt;p&gt;29. Miss Zhou was born in Beijing, but Changsha has become her second ______ .&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;family&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;hometown&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;village&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;house&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-020" no="30" type="single">
+      <stem>&lt;p&gt;30. Our country has made greater progress in the fight ______ blue skies and clear waters.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;with&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;under&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;against&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;for&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-021" no="21" type="single">
+      <stem>&lt;p&gt;21．Catherine tried many ways to solve the problem, but________ of them worked．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;all&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;none&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;neither&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;both&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-022" no="22" type="single">
+      <stem>&lt;p&gt;22．People should have________ breakfast every day to keep healthy．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;a&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;an&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;不填&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;the&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-023" no="23" type="single">
+      <stem>&lt;p&gt;23．Work hard and be patient, ________ your dream won't come true．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;or&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;and&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;ut&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;so&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-024" no="24" type="single">
+      <stem>&lt;p&gt;24．We should take care of the earth________ we can make a better world to live in．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;as if&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;even if&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;ow that&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;so that&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-025" no="25" type="single">
+      <stem>&lt;p&gt;25．Nowadays an increasing number of people in Changsha go to work________ subway．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;by&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;on&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;i&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;with&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-026" no="26" type="single">
+      <stem>&lt;p&gt;26．China________ great achievements in science and technology since 2012．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;makes&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;made&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;has made&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;had made&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-027" no="27" type="single">
+      <stem>&lt;p&gt;27．There will be fewer workers in factories because most work________ by robots in the future．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;was done&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;has done&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;will be done&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;will do&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-028" no="28" type="single">
+      <stem>&lt;p&gt;28．Tom took a taxi to the airport, only________ his plane high up in the sky．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;finding&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;to find&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;having found&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;to have found&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-029" no="29" type="single">
+      <stem>&lt;p&gt;29．We'll reach the sales targets in a month________ we set at the beginning of the year．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;that&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;when&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;where&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;who&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-030" no="30" type="single">
+      <stem>&lt;p&gt;30．It's helpful to________ a good habit of reading in language learning．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;take&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;show&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;match&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;develop&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-031" no="21" type="single">
+      <stem>&lt;p&gt;21．Could you stay here a little longer？I have________ to tell you about my plan for tomorrow．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;anything&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;something&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;nothing&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;everything&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-032" no="22" type="single">
+      <stem>&lt;p&gt;22．—Hurry up, Jeff！Let's cross the road as quickly as possible．&lt;/p&gt;&lt;p&gt;—No, you________．Don't you see the light is still red?&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;couldn't&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;wouldn't&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;mustn't&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;needn't&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-033" no="23" type="single">
+      <stem>&lt;p&gt;23．—Who's________ boy under the tree?&lt;/p&gt;&lt;p&gt;—Bill．He's________ active boy．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;the；an&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;a；the&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;the；a&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;a；an&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-034" no="24" type="single">
+      <stem>&lt;p&gt;24．Yuan Longping is a Chinese rice scientist, ________ ever led a research to develop “sea rice”．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;what&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;which&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;whom&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;who&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-035" no="25" type="single">
+      <stem>&lt;p&gt;25．I ________ in the city since I left school．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;live&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;will live&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;was living&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;have lived&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-036" no="26" type="single">
+      <stem>&lt;p&gt;26．We only planned ________ the play for an hour, but in the end, we stayed for three hours．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;watching&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;watch&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;to watch&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;watched&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-037" no="27" type="single">
+      <stem>&lt;p&gt;27．We had a football match yesterday．Our fans cheered us on ________ and we felt more confident．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;slowly&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;loudly&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;early&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;firmly&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-038" no="28" type="single">
+      <stem>&lt;p&gt;28．You can surf the Internet________ you want to know about the 2020 World Middle School Games．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;if&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;after&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;until&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;unless&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-039" no="29" type="single">
+      <stem>&lt;p&gt;29．Helping others makes us very________．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;silent&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;proud&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;lazy&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;crazy&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-040" no="30" type="single">
+      <stem>&lt;p&gt;30．A baby's first month birthday is a special event in China and ________ with a special party．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;celebrated&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;celebrates&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;was celebrated&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;is celebrated&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-041" no="21" type="single">
+      <stem>&lt;p&gt;21．A smile costs ________，but gives much．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;anything&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;something&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;nothing&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;everything&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-042" no="22" type="single">
+      <stem>&lt;p&gt;22．A true friend is a person ________ reaches for your hand and touches your heart．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;who&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;what&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;whom&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;which&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-043" no="23" type="single">
+      <stem>&lt;p&gt;23．Everyone of us had a wonderful time at the class picnic ________ it rained all afternoon．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;as if&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;in case&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;o that&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;even though&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-044" no="24" type="single">
+      <stem>&lt;p&gt;24．Thanks for your directions to the house，we wouldn't have found it ________．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;therefore&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;otherwise&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;however&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;instead&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-045" no="25" type="single">
+      <stem>&lt;p&gt;25．I'll pick you up at the stop sign where 50 meters ahead the two roads ________．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;meet&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;fit&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;face&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;reach&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-046" no="26" type="single">
+      <stem>&lt;p&gt;26．The medicine ________ millions of people's lives since it was put into use．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;is saving&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;will save&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;has saved&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;had saved&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-047" no="27" type="single">
+      <stem>&lt;p&gt;27．It was so funny a show that people couldn't help ________ again and again．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;laugh&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;laughing&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;to laugh&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;laughed&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-048" no="28" type="single">
+      <stem>&lt;p&gt;28．It was not until the end of the letter ________ she mentioned her own plan．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;where&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;why&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;whe&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;that&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-049" no="29" type="single">
+      <stem>&lt;p&gt;29．Mike and his friend are going to the ________ to see the new action movie tonight．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;cinema&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;bookshop&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;concert&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;hospital&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-050" no="30" type="single">
+      <stem>&lt;p&gt;30．Changsha is ________ active city．It's such ________ nice place that many tourists come every summer．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;a；a&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;an；a&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;the；a&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;a；the&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-051" no="21" type="single">
+      <stem>&lt;p&gt;21．Could you record today's NBA basketball game for me？I can watch ________ later．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;one&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;those&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;them&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;it&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-052" no="22" type="single">
+      <stem>&lt;p&gt;22．Take care when you're driving，________ in a big storm like this．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;especially&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;immediately&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;robably&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;recently&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-053" no="23" type="single">
+      <stem>&lt;p&gt;23．How time flies! It's almost three years ________ we met last time．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;that&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;since&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;while&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;before&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-054" no="24" type="single">
+      <stem>&lt;p&gt;24．Everybody except Mike and Linda ________ there when the meeting began．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;is&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;are&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;wa&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;were&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-055" no="25" type="single">
+      <stem>&lt;p&gt;25．For safety, it's important for students to ________ the traffic rules on the way to school．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;make&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;change&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;follow&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;break&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-056" no="26" type="single">
+      <stem>&lt;p&gt;26．Just go down this road and you ________ the library next to the bank．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;see&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;will see&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;have see&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;saw&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-057" no="27" type="single">
+      <stem>&lt;p&gt;27．The child finally completed the race because of his parents'________．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;experience&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;invention&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;informatio&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;encouragement&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-058" no="28" type="single">
+      <stem>&lt;p&gt;28．I still remember the time ________ we spent together at Yuelu Mountain last year．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;which&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;what&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;who&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;when&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-059" no="29" type="single">
+      <stem>&lt;p&gt;29．All the children like Mr．White very much because he often makes them ________．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;laugh&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;to laugh&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;laughing&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;laughed&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-060" no="30" type="single">
+      <stem>&lt;p&gt;30．Sam is ________ about his speech because he thinks he is well prepared．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;honest&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;confident&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;modest&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;curious&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-061" no="21" type="single">
+      <stem>&lt;p&gt;21．She asked me ________ advice ________ how to study English well．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;of；in&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;on；for&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;for；o&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;of；at&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-062" no="22" type="single">
+      <stem>&lt;p&gt;22．—Have you seen ________ film I introduced to you?&lt;/p&gt;&lt;p&gt;—Yes．It's ________ interesting film．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;a；the&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;the；an&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;a；a&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;the；a&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-063" no="23" type="single">
+      <stem>&lt;p&gt;23．—Jenny, what's your favorite ________？&lt;/p&gt;&lt;p&gt;—I like bananas best．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;fruit&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;vegetable&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;drink&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;meat&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-064" no="24" type="single">
+      <stem>&lt;p&gt;24．—Which of the two subjects do you like better, art or music?&lt;/p&gt;&lt;p&gt;—________ They are really interesting．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Neither．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;All．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;None．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Both．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-065" no="25" type="single">
+      <stem>&lt;p&gt;25．—What are you looking for?&lt;/p&gt;&lt;p&gt;—I'm looking for the watch ________ I bought yesterday．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;which&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;who&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;whose&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;what&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-066" no="26" type="single">
+      <stem>&lt;p&gt;26．It's every policeman's dream to keep people ________ and the traffic in good order．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;busy&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;healthy&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;safe&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;famous&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-067" no="27" type="single">
+      <stem>&lt;p&gt;27．Listen！Our teachers ________ folk songs in the next room．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;are singing&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;were singing&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;ing&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;sang&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-068" no="29" type="single">
+      <stem>&lt;p&gt;29．My parents told me ________ computer games．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;not playing&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;not to play&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;ot play&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;not played&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-02-069" no="30" type="single">
+      <stem>&lt;p&gt;30．The boy is sleeping．Please ________ the TV and keep quiet．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;turn up&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;turn off&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;turn on&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;turn to&lt;/p&gt;</option>
+      </options>
+    </question>
+  </questions>
+</category>

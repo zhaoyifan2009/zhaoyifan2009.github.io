@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="math-09" subject="数学" name="概率与统计" index="9" total="33" source="湖南省对口高考 数学 真题分类汇编">
+  <intro>&lt;p&gt;&lt;strong&gt;&lt;img class="fig" src="images/math-09/img001.png" style="width:40px" alt="图"&gt;&lt;/strong&gt;&lt;strong&gt;&lt;img class="fig" src="images/math-09/img002.png" style="width:40px" alt="图"&gt;&lt;/strong&gt;&lt;strong&gt;专题0&lt;/strong&gt;&lt;strong&gt;9&lt;/strong&gt;&lt;strong&gt;      概率与统计&lt;/strong&gt;&lt;/p&gt;</intro>
+  <passages/>
+  <questions>
+    <question id="math-09-001" no="1" type="single">
+      <stem>&lt;p&gt;1.(2013湖南对口升学高考).在100件产品中有3件次品，其余均是正品，若从中任取5件进行检测，则下列事件是随机事件的为（       ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;5件产品至少2件正品&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;5件产品至多3件品&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;5件产品都是正品&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;5件产品都是次品&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-09-002" no="2" type="fill">
+      <stem>&lt;p&gt;2.(2013湖南对口升学高考)为了解某校高三学生身高，现从600名高三学生中抽取32名男生和28名女生测量身高，则样本容量为_________.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-003" no="3" type="fill">
+      <stem>&lt;p&gt;3.(2013湖南对口升学高考)在&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mtext&gt;(&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mtext&gt;)&lt;/mtext&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的二项式展开式中，&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;项的系数为_________.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-004" no="4" type="sub">
+      <stem>&lt;p&gt;4.（2013湖南对口升学高考）（本题满分10分）从编号分别为1.2.3.4的四张卡片中任取两张，将他们的编号和记为X.&lt;/p&gt;&lt;p&gt;（1）求X为奇数的概率.&lt;/p&gt;&lt;p&gt;（2）写出X的分布列并求P&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;(&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;≥&lt;/mo&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;)&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;&lt;p&gt;(1)编号之和有 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;7&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;，所以 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt; 为奇数的概率为 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;&lt;p&gt;(2)由（1）得 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;7&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;则分布列为&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;td&gt;3&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;5&lt;/td&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;td&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;故 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;P&lt;/mi&gt;&lt;mtext&gt;(&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;≥&lt;/mo&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;)&lt;/mtext&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;×&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-005" no="5" type="single">
+      <stem>&lt;p&gt;5.(2014湖南对口升学高考）&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的二项展开式中&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的系数为   （      ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;－30&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;15&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;－15&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;30&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-09-006" no="6" type="single">
+      <stem>&lt;p&gt;6.(2014湖南对口升学高考）如图从A村去B村的道路有2条，从B村去C村的道路有4条，从A村直达C村的道路有3条，则从A村去C村的不同走法种数为 （       ）                 &lt;/p&gt;&lt;p&gt;&lt;img class="fig" src="images/math-09/img003.png" style="width:202px" alt="图"&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;7&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;9&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;11&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;24&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-09-007" no="7" type="fill">
+      <stem>&lt;p&gt;7.(2014湖南对口升学高考）已知一组数据1，3，4，&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;，&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;y&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;的平均数为5，则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mi&gt;y&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;______。&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-008" no="8" type="sub">
+      <stem>&lt;p&gt;8.(2014湖南对口升学高考） 从4名男生和3名女生中任选4人参加独唱比赛，设随机变量&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;表示所选4人中女生的人数。&lt;/p&gt;&lt;p&gt;（1）求&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;的分布列；&lt;/p&gt;&lt;p&gt;（2）求事件“所选4人中女生人数&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;mo&gt;≤&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”的概率。&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-009" no="9" type="single">
+      <stem>&lt;p&gt;9.(2015湖南对口升学高考).已知&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mrow&gt;&lt;mi mathvariant="normal"&gt;ax&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的二项展开式中含&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;项的系数为&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;，则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;8&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;  &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;   &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-09-010" no="10" type="fill">
+      <stem>&lt;p&gt;10.(2015湖南对口升学高考).甲、乙两人独立地解答一个问题，若他们解答正确的概率分别为0.8和0.6，则两人都解答正确的概率为&lt;u&gt;       &lt;/u&gt;.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-011" no="11" type="fill">
+      <stem>&lt;p&gt;11.(2015湖南对口升学高考).某公司现有员工500人，为了调查员工的健康状况，拟采用分层抽样的方法从中抽取一个容量为100的样本. 若将所有员工分成A，B，C三个年龄组，各组人数依次为125，280，95，则在B组中抽取的人数为&lt;u&gt;        &lt;/u&gt;.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-012" no="12" type="sub">
+      <stem>&lt;p&gt;12.(2015湖南对口升学高考).（本小题满分10分）&lt;/p&gt;&lt;p&gt;从装有5个红球和3个白球的箱子中，随机取出2个球. 用&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;表示取出的球中白球的个数.&lt;/p&gt;&lt;p&gt;求随机变量&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;的分布列；&lt;/p&gt;&lt;p&gt;求事件“取出的2个球中至少有一个是白球”的概率.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-013" no="13" type="fill">
+      <stem>&lt;p&gt;13.(2016湖南对口升学高考）袋中有6个红色球，3个黄色球，4个黑色球．从袋中任取一个球，则取到的球&lt;span class="dotu"&gt;不是&lt;/span&gt;黑色球的概率为 &lt;u&gt;     &lt;/u&gt;．&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-014" no="14" type="fill">
+      <stem>&lt;p&gt;14，(2016湖南对口升学高考） 6位同学站成一排照相，其中甲、乙两人必须相邻，共有&lt;u&gt;     &lt;/u&gt;种不同的排法（用数字作答）．&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-015" no="15" type="single">
+      <stem>&lt;p&gt;15.（2017湖南对口升学高考）从1，2,3,4,5,6,7,8,9这9个数中取2个不同的数，使其和为偶数，则不同的取法共有（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;72种&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;36种&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;32种&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;16种&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-09-016" no="16" type="fill">
+      <stem>&lt;p&gt;16.（2017湖南对口升学高考）在一次中学生田径运动会上，参加男子跳高的10名运动员的成绩如下表所示：&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;成绩/M&lt;/td&gt;&lt;td&gt;1.50&lt;/td&gt;&lt;td&gt;1.60&lt;/td&gt;&lt;td&gt;1.65&lt;/td&gt;&lt;td&gt;1.70&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;人数&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;则这些运动员成绩的平均数是______(M).&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-017" no="17" type="sub">
+      <stem>&lt;p&gt;17.（2017湖南对口升学高考）某射击运动员射击三次，每次射击击中目标的概率为&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;/math&gt;，求&lt;/p&gt;&lt;p&gt;（1）三次射击都击中目标的概率&lt;/p&gt;&lt;p&gt;（2）击中次数 ξ的分布列&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-018" no="18" type="fill">
+      <stem>&lt;p&gt;18.(2018湖南对口升学高考)某学校有900名学生，其中女生400名.按男女比例用分层抽样的方法，从该学校学生中抽取一个容量为45的样本，则应抽取男生的人数为&lt;u&gt;          &lt;/u&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-019" no="19" type="fill">
+      <stem>&lt;p&gt;19.(2018湖南对口升学高考)&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的展开式中&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的系数为&lt;u&gt;         &lt;/u&gt;(用数字作答).&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-020" no="20" type="sub">
+      <stem>&lt;p&gt;20.(2018湖南对口升学高考) (本小题满分10分)&lt;/p&gt;&lt;p&gt;某种饮料共6瓶，其中有2瓶不合格，从中随机抽取2瓶检测。用&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;表示取出饮料中不合格的瓶数。求:&lt;/p&gt;&lt;p&gt; (1)随机变量&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;的分布列;&lt;/p&gt;&lt;p&gt;(2)检测出有不合格饮料的概率.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-021" no="21" type="fill">
+      <stem>&lt;p&gt;21.（2019湖南对口升学高考）再一次射击比赛中，某运动员射击20次成绩如下表所示：&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;单次成绩(环)&lt;/td&gt;&lt;td&gt;7&lt;/td&gt;&lt;td&gt;8&lt;/td&gt;&lt;td&gt;9&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;次数&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;6&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;则该运动员成绩的平均数是&lt;u&gt;     &lt;/u&gt;(环).&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-022" no="22" type="fill">
+      <stem>&lt;p&gt;22.（2019湖南对口升学高考）已知&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mtext&gt;(&lt;/mtext&gt;&lt;mi mathvariant="normal"&gt;ax&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;)&lt;/mtext&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;的展开形式中&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;的系数为10，则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;u&gt;     &lt;/u&gt;.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-023" no="23" type="sub">
+      <stem>&lt;p&gt;23.（2019湖南对口升学高考）(本小题满分10分)&lt;/p&gt;&lt;p&gt;10件产品中有两件不合格品，每次取一件，又放回地抽取三次，用&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;表示取到不合格品的次数，求：&lt;/p&gt;&lt;p&gt;(1)随机变量&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;的分布列；&lt;/p&gt;&lt;p&gt;(2)三次中至少有一次取不到不合格品的概率.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-024" no="24" type="fill">
+      <stem>&lt;p&gt;24.(2020湖南对口升学高考)&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt; 展开式中的常数项为 (     )&lt;/p&gt;&lt;p&gt;A,&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;20&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;      B. 20      C. &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;120&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;      D. 120&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-025" no="25" type="fill">
+      <stem>&lt;p&gt;25.(2020湖南对口升学高考) 某校有男生 300 人, 平均身高为 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;173&lt;/mn&gt;&lt;mi mathvariant="normal"&gt;cm&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;, 女生 200 人, 平均身高为 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;163&lt;/mn&gt;&lt;mi mathvariant="normal"&gt;cm&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;, 则该校所 有学生的平均身高为&lt;u&gt;      &lt;/u&gt;  &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi mathvariant="normal"&gt;cm&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;. &lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-026" no="26" type="sub">
+      <stem>&lt;p&gt;26.(2020湖南对口升学高考) (本小题满分 10 分) &lt;/p&gt;&lt;p&gt;盒子里装有五个大小相同的小球, 其中两个编号为 1 , 两个编号为 2 , 一个编号为 3 , 从盒 子里任取两个小球. &lt;/p&gt;&lt;p&gt;(1) 求取出的两个小球中, 含有编号为 3 的小球的概率; &lt;/p&gt;&lt;p&gt;(2) 在取出的两个小球中, 设编号的最大值为 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;, 求随机变量 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;X&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt; 的分布列和数学期望.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-027" no="27" type="single">
+      <stem>&lt;p&gt;27.(2021湖南对口升学高考)已知某地区中小学生人数和近视情况分别如图(1)和图(2)所示，为了解该地区中小学生的近视形成原因，用分层抽样的方法抽取2%的学生进行调查，则在抽取的高中生中，近视人数约为&lt;/p&gt;&lt;p&gt;&lt;img class="fig" src="images/math-09/img005.png" style="width:116px" alt="图"&gt;              &lt;img class="fig" src="images/math-09/img006.png" style="width:166px" alt="图"&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;1000&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;40&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;27&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;20&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-09-028" no="28" type="fill">
+      <stem>&lt;p&gt;28.(2021湖南对口升学高考)&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/mrow&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;展开式的常数项为&lt;u&gt;        &lt;/u&gt;(用数字作答). &lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-029" no="29" type="sub">
+      <stem>&lt;p&gt;29.(2021湖南对口升学高考) (10分)&lt;/p&gt;&lt;p&gt;端午节吃粽子是我国的传统习俗.设一盘中装有6个粽子，其中肉粽1个，蛋黄粽2个，豆沙粽3个，这三种粽子的外观完全相同，从中任意选取2个.&lt;/p&gt;&lt;p&gt;(1)用ξ表示取到的豆沙粽的个数，求ξ的分布列;&lt;/p&gt;&lt;p&gt;(2)求选取的2 个中至少有1个豆沙粽的概率。&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-030" no="30" type="fill">
+      <stem>&lt;p&gt;30.(2022湖南对口升学高考)在一次 “党史” 知识竞赛中, 参加知识竞赛的 10 名学生的成绩如下表:&lt;/p&gt;&lt;table&gt;&lt;tr&gt;&lt;td&gt;成绩&lt;/td&gt;&lt;td&gt;92&lt;/td&gt;&lt;td&gt;95&lt;/td&gt;&lt;td&gt;96&lt;/td&gt;&lt;td&gt;98&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;人数&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;td&gt;3&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p&gt;则这 10 名学生的平均成绩是&lt;u&gt;________&lt;/u&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-031" no="31" type="sub">
+      <stem>&lt;p&gt;31.(2022湖南对口升学高考) (本小题满分 10 分)&lt;/p&gt;&lt;p&gt;某班拟组织部分学生参观爱国主义教育基地. 已知该班第一小组有 5 名男生与 3 名女生, 从中任意选取 3 名学生去参观.&lt;/p&gt;&lt;p&gt;（1）用 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt; 表示选取的 3 人中女生的人数, 求 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;ξ&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt; 的分布列;&lt;/p&gt;&lt;p&gt;（2）求选取的 3 人中, 女生人数多于男生人数的概率.&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-032" no="32" type="fill">
+      <stem>&lt;p&gt;32.（2023湖南对口升学高考）某乒乓球队有5名队员，需派3名参加比赛．教练计划从2名主力队员中选1名排在第二场的位置，从其余3名非主力队员中选2名排在第一、三场位置，那么共有______种不同的出场安排（用数字作答）．&lt;/p&gt;</stem>
+    </question>
+    <question id="math-09-033" no="33" type="single">
+      <stem>&lt;p&gt;33，（2023湖南对口升学高考）某小学随机抽取100名学生，将他们的身高数据绘成频率分布直方图如下图所示．若从身高在，，三组内的学生中，用分层抽样的方法抽取18人参加一项活动，则从身高在内的学生中抽取的人数为（    ）&lt;/p&gt;&lt;p&gt;&lt;img class="fig" src="images/math-09/img007.png" style="width:200px" alt="图"&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;9&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;6&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;4&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;3&lt;/p&gt;</option>
+      </options>
+    </question>
+  </questions>
+</category>

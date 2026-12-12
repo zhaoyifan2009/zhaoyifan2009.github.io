@@ -1,0 +1,723 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="cn-09" subject="语文" name="文言文阅读" index="9" total="92" source="湖南省对口高考 语文 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/cn-09/img001.png" style="width:40px" alt="图"&gt;专题9 文言文阅读&lt;/p&gt;&lt;p&gt;《2022年湖南对口语文考试大纲》要求考生“能阅读浅易的文言文”，按职高高考语文能力层级的要求，它包括“理解”(B)和“分析综合”(C)这两个层级。理解主要落实在文句上，分析综合主要落实在文意上。&lt;/p&gt;&lt;p&gt;纵观近几年湖南语文对口高考试卷，文言文的考查总共9分，两个选择题和一个翻译题。选择题主要是考查文言实词和文言虚词。翻译题考查学生的文言文的综合理解能力。&lt;/p&gt;&lt;p&gt;解答文言文阅读试题，一要靠知识积累(常用实词、虚词基本用法及意义，重要文学、文化常识，常见通假字，重大的历史知识等)；二要靠基本技能(词类活用、不同句式的判定、辨析、翻译、归纳、分析等能力)；三要靠灵活运用的能力(依据具体语境、题目，进行具体的分析、比较，从而准确解决问题)。只有在这三方面努力，才能真正提高阅读分析的能力，提高解题的准确率 。&lt;/p&gt;</intro>
+  <passages>
+    <passage id="p1" title="一、(2014年湖南省对口高考试题)阅读下面的文言文，完成1—3题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;太行毛大福，疡医&lt;/strong&gt;&lt;strong&gt;①&lt;/strong&gt;&lt;strong&gt;也。一日，行术归，道遇一狼，吐裹物，蹲道左。毛拾视，则布裹金饰数事。方怪异间，狼前欢跃，略曳袍服，即去。毛行，又曳之。察其意不恶，因从之去。未几，至穴，见一狼病卧，视顶上有巨疮，溃腐生蛆。毛悟其意，拨剔净尽，敷药如法，乃行。日既晚，狼遥送之。行三四里，又遇数狼，咆哮相侵，惧甚。前狼急入其群，&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;若相告语，众狼悉散去。&lt;/strong&gt;&lt;/u&gt;&lt;strong&gt;毛乃归。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;(选自《聊斋志异》)&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p2" title="二、(2015年湖南省对口高考试题)阅读下面的文言文，完成1—3题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;陈太丘与友期行，期日中，过中不至，太丘舍去。去后乃至。元方时年七岁，门外戏。客问元方：“尊君在不？”答曰：&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;“待君久不至，已去。”&lt;/strong&gt;&lt;/u&gt;&lt;strong&gt;友人便怒曰：“非人哉！与人期行，相委而去。”元方曰：“君与家君期日中，日中不至，则是无信；对子骂父，则是无礼。”友人惭，下车引之。元方入门不顾。&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p3" title="三、(2016年湖南省对口高考试题)阅读下面的文言文，完成1—3题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;弈喻(节选)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;钱大昕&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;予观弈于友人所，一客数败，嗤(　　)失算，辄欲易置之，以为不逮己也。顷之，客请与予对局，予颇易之。甫下数子，客已得先手。局将半，予思益苦，而客之智尚有余。竟局数之，客胜予十三子，予赧甚，不能出一言。&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;后有招予观弈者，终日默坐而已。&lt;/strong&gt;&lt;/u&gt;&lt;/p&gt;</passage>
+    <passage id="p4" title="四、(2017年湖南省对口高考试题)阅读下面的文言文，完成1—3题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;田忌赛马&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;司马迁&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;(田)忌数与齐诸公子驰逐重射。孙子见其马足不甚相远，马有上、中、下辈。于是孙子谓田忌曰：“君弟重射，臣能令君胜。”田忌信然之，与王及诸公子逐射千金。及临质，孙子曰：“今以君之下驷与彼上驷，取君上驷与彼中驷，取君中驷与彼下驷。”既驰三辈毕，&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;而田忌一不胜而再胜，卒得王千金。&lt;/strong&gt;&lt;/u&gt;&lt;/p&gt;</passage>
+    <passage id="p5" title="五、(2018年湖南省对口高考试题)阅读下面的文言文，完成1—3题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;许仲平义不苟取&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;《元史·许衡传》&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;许衡，字仲平，怀之河内人也，世为农。幼有异质，七岁入学，授章句，问其师曰：“读书何为？”师曰：“取科第耳！”曰：“如斯而已乎？”师大奇之。每授书，又能问其旨义。久之师谓其父母曰：“儿颖悟不凡，他日必有大过人者，吾非其师也。”遂辞去，父母强之不能止，如是者凡更三师……(衡)尝暑中过河阳，渴甚，道有梨，众争取啖之，衡独危坐树下自若。或问之，曰：“非其有而取之，不可也。”人曰：“世乱，此无主。”曰：&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;“梨无主，吾心独无主乎？&lt;/strong&gt;&lt;/u&gt;&lt;/p&gt;</passage>
+    <passage id="p6" title="六、(2019年湖南省对口高考试题)阅读下面的文言文，完成9～11题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;桓公与管夷吾连语三日三夜，字字投机，全不知倦。桓公&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;大&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;悦，乃复斋戒三日，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;告&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;于太庙，欲拜管夷吾为相。夷吾&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;辞&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;而不受。桓公曰：“吾纳子之伯策。欲&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;成&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;吾志，故拜子为相。何为不受？”对曰：“&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;臣闻大厦之成，非一木之材也&lt;/strong&gt;&lt;/u&gt;&lt;strong&gt;；大海之润，非一流之归也。君必欲成其大志，则用五杰。”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;(节选自明代冯梦龙《东周列国志》)&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p7" title="七、(2020年湖南省对口高考试题)阅读下面的文言文，完成9～11题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;治生&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;道，莫&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;尚&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;乎勤。故邵子曰：“一日之计在于晨，一岁之计在于春，一生&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;计在于勤。”&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;言虽近，而旨则远矣！&lt;/strong&gt;&lt;/u&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;无如人之常情，恶劳而&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;好&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;逸，甘食媮&lt;/strong&gt;&lt;strong&gt;①&lt;/strong&gt;&lt;strong&gt;衣，玩日愒&lt;/strong&gt;&lt;strong&gt;②&lt;/strong&gt;&lt;strong&gt;岁。以&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;为农，则不能深耕而易耨；以之为工，则不能计日而效功；以之为商，则不能乘时而趋利；以之为士，则不能&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;笃&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;志而力行；徒然食息于天地之间，是一蠹耳！&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;夫天地&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;化，日新则不蔽。故户枢不&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;蠹&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;，流水不腐，诚不欲其常安也。人之心与力，何独不然？劳则思，逸则忘，物之情也。&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p8" title="八、(2021年湖南省对口高考试题)阅读下面的文言文，完成9～11题。(9分，每小题3分)">&lt;p&gt;&lt;strong&gt;人有鱼池，苦群鷧&lt;/strong&gt;&lt;strong&gt;①&lt;/strong&gt;&lt;strong&gt;窃啄食之，乃束草为人，&lt;/strong&gt;&lt;u&gt;&lt;strong&gt;披蓑戴笠持竿，植之池中以慑之。&lt;/strong&gt;&lt;/u&gt;&lt;strong&gt;群鷧初回翔不敢即下，已渐&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;审&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;视，下啄。久之，时飞止竿上，恬不为惊。人有见者，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;窃&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;去刍人，自披蓑戴笠而立池中，鷧仍下啄，飞止如故。人随手&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;执&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;其足，鷧不能脱，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;奋&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;翼声假假。人曰：“先故假，今亦假耶？”&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p9" title="九、(2022年湖南省对口高考试题)阅读下面的文言文，完成9—11题。（9分，每小题3分）">&lt;p&gt;时先主&lt;span class="dotu"&gt;屯&lt;/span&gt;新野，徐庶见先主，先主器之。谓先主曰：“诸葛孔明者，卧龙也，将军岂愿见之乎?”先主曰：“君与俱来。”庶曰：“此人可&lt;span class="dotu"&gt;就&lt;/span&gt;见，不可屈&lt;span class="dotu"&gt;致&lt;/span&gt;也。将军宜枉驾顾之。”由是先主遂&lt;span class="dotu"&gt;诣&lt;/span&gt;亮，凡三往，乃见。……于是与亮情好日密。关羽、张飞等不悦，先主解之曰：“&lt;u&gt;孤之有孔明，犹鱼之有水也。愿诸君勿复言。&lt;/u&gt;”羽、飞乃止。&lt;/p&gt;</passage>
+    <passage id="p10" title="十、(2023年湖南省对口高考试题)阅读下面的文言文，完成9~11题。(9分，每小题3分)">&lt;p&gt;御孙曰：“俭，德之共也；侈，恶之大也。”共，同也；言有德者皆由俭来也。夫俭  则寡欲：君子寡欲，则不役于物，可以直道而行；小人寡欲，则能谨身节用，远罪丰家。故曰：“俭，德之共也。”侈则多欲：君子多欲则贪慕富贵，枉道速祸；小人多欲则多求  妄用，败家丧身。是以居官必贿，居乡必盗。故曰：“侈，恶之大也。”&lt;/p&gt;&lt;p&gt;(节选自宋代司马光《训俭示康》)&lt;/p&gt;</passage>
+  </passages>
+  <questions>
+    <question id="cn-09-001" no="1" type="single" passage="p1">
+      <stem>&lt;p&gt;&lt;strong&gt;1．对下列句子中加点词的解释，不正确的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;行&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;术归　　　行：行走&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;方&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;怪异间　　方：正，正当&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;略&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;曳&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;袍服　　曳：拖，拉&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;察&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;其意不恶　察：看出&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-002" no="2" type="single" passage="p1">
+      <stem>&lt;p&gt;&lt;strong&gt;2．下列句中加点的词的意义和用法相同的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;则&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;布裹金饰数事　 入&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;则&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;无法家拂士&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;又曳&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;　    明日徐公来，孰视&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;毛悟&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;其&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;意　    &lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;其&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;真无马邪&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;乃&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;行　    问今是何世，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;乃&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;不知有汉&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-003" no="3" type="fill" passage="p1">
+      <stem>&lt;p&gt;&lt;strong&gt;3．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;若相告语，众狼悉散去。&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-004" no="1" type="single" passage="p2">
+      <stem>&lt;p&gt;&lt;strong&gt;1．对下列句子中加点词的解释，不正确的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;君与家君&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;期&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;日中　 期：约定&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;则是无&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;信&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;　    信：信用&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;下车&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;引&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;之　    引：引起&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;入门不&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;顾&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;　    顾：回头&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-005" no="2" type="single" passage="p2">
+      <stem>&lt;p&gt;&lt;strong&gt;2．下列选项中，与“去后乃至”的“乃”意义和用法相同的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;乃不知有汉&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;乃重修岳阳楼&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;当立者乃公子扶苏&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;蒙乃始就学&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-006" no="3" type="fill" passage="p2">
+      <stem>&lt;p&gt;&lt;strong&gt;3．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;待君久不至，已去。&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-007" no="1" type="single" passage="p3">
+      <stem>&lt;p&gt;&lt;strong&gt;1．下列句中加点词语的解释，不正确的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;一客&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;数&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;败　　　数：招数&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;以为不&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;逮&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;己也　逮：比得上&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;竟&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;局数之　　　竟：终了&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;予&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;赧&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;甚　　　　赧：羞愧&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-008" no="2" type="single" passage="p3">
+      <stem>&lt;p&gt;&lt;strong&gt;2．填入文中括号的虚词，最恰当的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;以&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;其&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;且&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;所&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-009" no="3" type="fill" passage="p3">
+      <stem>&lt;p&gt;&lt;strong&gt;3．把文中画线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;后有招予观弈者，终日默坐而已。&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-010" no="1" type="single" passage="p4">
+      <stem>&lt;p&gt;&lt;strong&gt;1．下列句子中加点的词的解释，不正确的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;君&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;弟&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;重射　　弟：只管&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;臣能&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;令&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;君胜　令：命令&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;田忌&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;信&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;然之　信：相信&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既驰三辈&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;毕&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;　毕：结束&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-011" no="2" type="single" passage="p4">
+      <stem>&lt;p&gt;&lt;strong&gt;2．若将文中的上、中、下马分别用①②③表示，田忌(经孙子点拨后)与王对阵的阵势是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;③①②对①②③&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;①②③对①②③&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;②③①对①②③　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;①③②对①②③&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-012" no="3" type="fill" passage="p4">
+      <stem>&lt;p&gt;&lt;strong&gt;3．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;而田忌一不胜而再胜，卒得王千金。&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-013" no="1" type="single" passage="p5">
+      <stem>&lt;p&gt;&lt;strong&gt;1．下列句子中加点的实词的解释，不正确的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;儿颖悟不&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;凡&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;　　　　　凡：平凡&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;他日必有大&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;过&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;人者　　过：超过&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;如是者凡&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;更&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;三师　　　更：更换&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;衡独&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;危&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;坐树下自若　　危：歪斜&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-014" no="2" type="single" passage="p5">
+      <stem>&lt;p&gt;&lt;strong&gt;2．下列句子中加点虚词“之”的用法，与其他三项不相同的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;怀&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;河内人也&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;师大奇&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;　&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;父母强&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;不能止　　　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;或问之&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-015" no="3" type="fill" passage="p5">
+      <stem>&lt;p&gt;&lt;strong&gt;3．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;梨无主，吾心独无主乎？&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-016" no="9" type="single" passage="p6">
+      <stem>&lt;p&gt;&lt;strong&gt;9．下列句子中加点的词的解释，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;桓公&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;大&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;悦　大：非常&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;告&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;于太庙　告：告状&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;辞&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;而不受　辞：推辞&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;欲&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;成&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;吾志　成：成就&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-017" no="10" type="single" passage="p6">
+      <stem>&lt;p&gt;&lt;strong&gt;10．下列语句，运用了倒装句式的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;全不知倦  &lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;乃复斋戒三日  &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;吾纳子之伯策&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;何为不受&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-018" no="11" type="sub" passage="p6">
+      <stem>&lt;p&gt;&lt;strong&gt;11．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;臣闻大厦之成，非一木之材也。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;译文：________________________________________________&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-019" no="9" type="single" passage="p7">
+      <stem>&lt;p&gt;&lt;strong&gt;9．下列句子中加点的词的解释，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;莫&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;尚&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;乎勤　尚：尊崇 &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;恶劳而&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;好&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;逸　好：美好&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;笃&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;志而力行　笃：专一    &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;户枢不&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;蠹&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;，流水不腐　蠹：蛀蚀&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-020" no="10" type="single" passage="p7">
+      <stem>&lt;p&gt;&lt;strong&gt;10．下列语句中加点词的意义和用法，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不相同&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;治生&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;道    &lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;一生&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;计在于勤&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;以&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;为农    &lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;天地&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;化&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-021" no="11" type="sub" passage="p7">
+      <stem>&lt;p&gt;&lt;strong&gt;11．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;言虽近，而旨则远矣！&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;译文：________________________________________________&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-022" no="9" type="single" passage="p8">
+      <stem>&lt;p&gt;&lt;strong&gt;9．下列句子中加点词的解释，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;已渐&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;审&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;视　审：察验    &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;窃&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;去刍人　窃：偷偷地&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;随手&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;执&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;其足　执：抓住    &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;奋&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;翼声假假　奋：振动&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-023" no="10" type="single" passage="p8">
+      <stem>&lt;p&gt;&lt;strong&gt;10．对下列语句中省略成分的补充，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;(人)乃束草为人    &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;时飞止(于)竿上&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;(人)恬不为惊    &lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;自披蓑戴笠而立(于)池中&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-024" no="11" type="sub" passage="p8">
+      <stem>&lt;p&gt;&lt;strong&gt;11．把文中画横线的句子翻译成现代汉语。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;披蓑戴笠持竿，植之池中以慑之。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;译文：________________________________________________&lt;/strong&gt;&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-025" no="9" type="single" passage="p9">
+      <stem>&lt;p&gt;9.下列句子中加点词的解释，不正确的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;时先主&lt;span class="dotu"&gt;屯&lt;/span&gt;新野&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;屯：驻扎&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;此人可&lt;span class="dotu"&gt;就&lt;/span&gt;见&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;就：造就&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;不可屈&lt;span class="dotu"&gt;致&lt;/span&gt;也&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;致：招引&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;由是先主遂&lt;span class="dotu"&gt;诣&lt;/span&gt;亮&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;诣：前往&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-026" no="10" type="single" passage="p9">
+      <stem>&lt;p&gt;10.下列句子中“之”指代的内容，不相同的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;先主器&lt;span class="dotu"&gt;之&lt;/span&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;将军岂愿见&lt;span class="dotu"&gt;之&lt;/span&gt;乎&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;将军宜枉驾顾&lt;span class="dotu"&gt;之&lt;/span&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;先主解&lt;span class="dotu"&gt;之&lt;/span&gt;曰&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-027" no="11" type="fill" passage="p9">
+      <stem>&lt;p&gt;11.把文中画横线的句子翻译成现代汉语。（3分）&lt;/p&gt;&lt;p&gt;孤之有孔明，犹鱼之有水也。愿诸君勿复言。&lt;/p&gt;&lt;p&gt;译文：_________________________&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-028" no="9" type="single" passage="p10">
+      <stem>&lt;p&gt;9. 下列句子中加点词的解释，不正确的一项是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;则能谨身节用                    谨：重视&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;远罪丰家                         远：避开&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;枉道速祸                          枉：冤屈&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;是以居官必贿                    贿：受贿&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-029" no="10" type="single" passage="p10">
+      <stem>&lt;p&gt;10. 语段中，作者的基本主张是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;寡欲&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;有德&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;丰家&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;节俭&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-030" no="11" type="fill" passage="p10">
+      <stem>&lt;p&gt;11. 把文中画横线的句子翻译成现代汉语。(3分)&lt;/p&gt;&lt;p&gt;君子寡欲，则不役于物，可以直道而行。&lt;/p&gt;&lt;p&gt;译文：                                                     &lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-031" no="10" type="fill" passage="p10">
+      <stem>&lt;p&gt;10.D【解析】本题考查文言文文意的理解。语段中，作者主张“俭则寡欲”,认为节俭可以减少欲望，是善行的基础。因此，作者的基本主张是节俭。故正确答案为D。&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-032" no="" type="sub" year="2024" passage="p10" label="(2024年湖南省对口高考试题)阅读下面的文言文，完成9～11题。(9分，每小题">
+      <stem>&lt;p&gt;(2024年湖南省对口高考试题)阅读下面的文言文，完成9～11题。(9分，每小题3分)&lt;/p&gt;&lt;p&gt;视人家若其家，谁乱？视人国若其国，谁攻？故大夫之相乱家、诸侯之相攻国者则天下治。有亡。若使天下兼相爱，国与国不相攻，家与家不相乱，盗贼无有，君臣父子皆能孝慈，若此则天下治。&lt;/p&gt;&lt;p&gt;故圣人以治天下为事者，恶得不禁恶而劝爱？&lt;u&gt;故天下兼相爱则治，交相恶则乱。&lt;/u&gt;故子墨子曰不可以不劝爱人者，此也。&lt;/p&gt;&lt;p&gt;(节选自《墨子·兼爱》)&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-033" no="9" type="single" passage="p10">
+      <stem>&lt;p&gt;9.下列句子中加点词的解释，不正确的一项是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;国与国不相&lt;span class="dotu"&gt;攻&lt;/span&gt;&lt;span class="dotu"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span class="dotu"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span class="dotu"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/span&gt;攻：攻伐&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;君臣父子皆能&lt;span class="dotu"&gt;孝&lt;/span&gt;慈&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;孝：孝敬&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;以治天下为&lt;span class="dotu"&gt;事&lt;/span&gt;者&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;事：事务&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;禁恶而&lt;span class="dotu"&gt;劝&lt;/span&gt;爱&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;劝：劝阻&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-034" no="1" type="single" passage="p10">
+      <stem>&lt;p&gt;1．对下列句子中带点词的解释的错误的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;舅&lt;span class="dotu"&gt;夺&lt;/span&gt;母志        夺：改变&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;终&lt;span class="dotu"&gt;鲜&lt;/span&gt;兄弟        鲜：少、没有&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;晚有儿息        息：作息&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;而刘夙&lt;span class="dotu"&gt;婴&lt;/span&gt;疾病    婴：缠绕&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-035" no="2" type="single" passage="p10">
+      <stem>&lt;p&gt;2．下列句子中，加点词的含义与现代汉语最相近的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;span class="dotu"&gt;躬亲&lt;/span&gt;抚养&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;九岁&lt;span class="dotu"&gt;不行&lt;/span&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;至于&lt;span class="dotu"&gt;成立&lt;/span&gt;&lt;span class="dotu"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;祖母刘愍臣&lt;span class="dotu"&gt;孤弱&lt;/span&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-036" no="2" type="single" passage="p10">
+      <stem>&lt;p&gt;2．本题考查学生对文言词语中的古今异义现象的理解能力。&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;古今同义，亲自。句意：亲自抚养。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;古今异义，古义，不能走路，这里指柔弱；今义，不可以。句意：九岁时还不能走路。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;古今异义，古义，成人自立；今义，组织等开始存在。句意：一直到成人自立。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;古今异义，古义，这里指幼年丧父，身体病弱，幼年丧父即为“孤”；今义，孤单弱小。句意：祖母刘氏怜悯我幼年丧父。&lt;br&gt;故选A。&lt;br&gt;参考译文：&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-037" no="3" type="single" passage="p10">
+      <stem>&lt;p&gt;3．阅读下面的文言文，完成各题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;赤壁赋（节选）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;〔宋〕苏轼&lt;/p&gt;&lt;p&gt;壬戌之秋，七月既望，苏子与客泛舟游于赤壁之下。清风徐来，水波不&lt;span class="dotu"&gt;兴&lt;/span&gt;。举酒&lt;span class="dotu"&gt;属&lt;/span&gt;客，诵明月之诗，歌窈窕之章。少焉，月&lt;span class="dotu"&gt;于&lt;/span&gt;东山之上，徘徊于斗牛之间。白露横江，水光接天。&lt;u&gt;纵一苇之所如，凌万顷之茫然。&lt;/u&gt;浩浩乎如冯虚御风，而不知其所止；飘飘乎如遗世独立,羽化而登仙。&lt;/p&gt;&lt;p&gt;于是饮酒乐甚，扣舷&lt;span class="dotu"&gt;而&lt;/span&gt;歌之。歌曰：“桂棹兮兰桨，击空明兮溯流光。渺渺兮予怀，望美人兮天一方。”客有吹洞箫者，&lt;span class="dotu"&gt;其&lt;/span&gt;声呜呜然，如怨如慕，如泣如诉，不绝如缕。舞幽壑之潜蛟，泣孤舟之嫠妇。&lt;/p&gt;&lt;p&gt;苏子愀然，正襟&lt;span class="dotu"&gt;危&lt;/span&gt;坐而问客曰：“何为其然也？”客曰：“‘月明星稀，乌鹊南飞’，此非曹孟德之诗乎？西望夏口，东望武昌，山川相缪，郁乎苍苍，此非孟德之困于周郎者乎？方其破荆州，下江陵，顺流而&lt;span class="dotu"&gt;东&lt;/span&gt;也，舳舻千里，旌旗蔽空，酾酒临江，横槊赋诗，固一世之雄也，而今安在哉？况吾与子渔樵&lt;span class="dotu"&gt;于&lt;/span&gt;江渚之上，侣鱼虾而友麋鹿，驾一叶之扁舟，举匏樽以相属。寄蜉蝣于天地，渺沧海&lt;span class="dotu"&gt;之&lt;/span&gt;一粟。哀吾生之须臾，羡长江之无穷。挟飞仙以遨游，抱明月而长终。知不可乎骤得，托遗响于悲风。” &lt;/p&gt;&lt;p&gt;(1)下列句中加点词的解释，不正确的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;水波不&lt;span class="dotu"&gt;兴&lt;/span&gt;    兴：起&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;举酒&lt;span class="dotu"&gt;属&lt;/span&gt;客    属：劝酒&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;正襟&lt;span class="dotu"&gt;危&lt;/span&gt;坐    危：端正&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;顺流而&lt;span class="dotu"&gt;东&lt;/span&gt;也    东：向东&lt;br&gt;(2)下列句子中加点词的意义和用法，相同的一项是（   ）&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-038" no="4" type="single" passage="p10">
+      <stem>&lt;p&gt;4．下列句子中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;臣闻求木之&lt;span class="dotu"&gt;长&lt;/span&gt;者    长：生长，这里指长得好。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必&lt;span class="dotu"&gt;浚&lt;/span&gt;其泉源        浚：疏通水道。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;人君&lt;span class="dotu"&gt;当&lt;/span&gt;神器之重    当：主持，掌握。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;永保无疆之&lt;span class="dotu"&gt;休&lt;/span&gt;      休：休息，安息。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-039" no="5" type="single" passage="p10">
+      <stem>&lt;p&gt;5．下列句子中加点“以”的意义和用法，与例句相同的一项是（    ）&lt;/p&gt;&lt;p&gt;例：斯亦伐根&lt;span class="dotu"&gt;以&lt;/span&gt;求木茂&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;span class="dotu"&gt;以&lt;/span&gt;吾一日长乎尔&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;作《师说》&lt;span class="dotu"&gt;以&lt;/span&gt;贻之&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;余&lt;span class="dotu"&gt;以&lt;/span&gt;乾隆三十九年十二月&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;敢&lt;span class="dotu"&gt;以&lt;/span&gt;烦执事&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-040" no="6" type="single" passage="p10">
+      <stem>&lt;p&gt;6．下列对选文的理解与分析，&lt;span class="dotu"&gt;不恰当&lt;/span&gt;的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;选文开篇连用三个排比句，对仗工整，比喻精切，说明了人君安国应当积累德行和道义的道理。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;作者用三个含“不”字的排比句反向论证，将下愚和明哲对映，这是委婉陈述，也是严肃的劝谏。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;“人君”句开始，作者扣住君主的作为，正面立说，强调了“居安思危，戒奢以俭”的重要性。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;全段从头至尾，多用骈偶，或相对为文，辞工文畅，音律和谐，铿锵成韵，给人一气呵成之感。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-041" no="6" type="single" passage="p10">
+      <stem>&lt;p&gt;6．本题考查学生理解文章内容的能力。&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;“正面立说”错，应为“反面立说”。&lt;br&gt;故选C。&lt;br&gt;参考译文：&lt;br&gt;（节选自《谏太宗十思疏》）&lt;br&gt;阅读下面文言文，完成下面小题。&lt;br&gt;（节选自《烛之武退秦师》）&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-042" no="7" type="single" passage="p10">
+      <stem>&lt;p&gt;7．下列句子中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;郑&lt;span class="dotu"&gt;既&lt;/span&gt;知亡矣                 既：既然。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;焉用亡郑以&lt;span class="dotu"&gt;陪&lt;/span&gt;邻      陪：增加。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;行李&lt;/span&gt;之往来      行李：外交使者。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;若不&lt;span class="dotu"&gt;阙&lt;/span&gt;秦        阙：侵损、削减。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-043" no="8" type="single" passage="p10">
+      <stem>&lt;p&gt;8．下列句子中加点“而”的意义和用法，与例句相同的一项是（   ）&lt;/p&gt;&lt;p&gt;例：夜缒&lt;span class="dotu"&gt;而&lt;/span&gt;出&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;蟹六跪&lt;span class="dotu"&gt;而&lt;/span&gt;二螯&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;赂秦&lt;span class="dotu"&gt;而&lt;/span&gt;力亏&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;顺流&lt;span class="dotu"&gt;而&lt;/span&gt;东也&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;简能&lt;span class="dotu"&gt;而&lt;/span&gt;任之&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-044" no="9" type="single" passage="p10">
+      <stem>&lt;p&gt;9．下列对选文的理解与分析，不恰当的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;烛之武见秦穆公，不在白天，不走城门，而是“夜缒而出”，进一步说明了情势之危急。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;烛之武先向秦穆公示弱，表示秦晋围郑，郑国亡国在所难免，试图以此博得秦穆公赏识。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;烛之武认为对于秦国而言，亡郑有害无益，存郑有益无害，这是促使秦穆公退兵的主因。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;这个语段充分显示了烛之武善于辞令的一面，他思路清晰，逆辑合理，用语也颇有分寸。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-045" no="9" type="single" passage="p10">
+      <stem>&lt;p&gt;9．本题考查学生理解文章内容的能力。&lt;/p&gt;</stem>
+      <options>
+        <option key="B">&lt;p&gt;“试图以此博得秦穆公觉识”错误，原文“秦、晋围郑，郑既知亡矣。若亡郑而有益于君，敢以烦执事。越国以鄙远，君知其难也，焉用亡郑以陪邻”，可看出只是表明秦晋与郑实力相差悬殊，郑国必败无疑的事实。&lt;br&gt;故选B。&lt;br&gt;参考译文：&lt;br&gt;阅读下面文言文，完成下面小题。&lt;br&gt;庖丁为文惠君解牛，手之所触，肩之所倚，足之所履，膝之所踦，砉然向然，奏刀騞然，莫不中音。合于《桑林》之舞，乃中《经首》之会。&lt;br&gt;文惠君曰：“嘻，善哉！技盖至此乎？”&lt;br&gt;文惠君曰：“善哉！吾闻庖丁之言，得养生焉。”&lt;br&gt;（节选自庄子《庖丁解牛）》）&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-046" no="10" type="single" passage="p10">
+      <stem>&lt;p&gt;10．下列句子中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;乃&lt;span class="dotu"&gt;中&lt;/span&gt;《经首》之会        中：合乎。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;span class="dotu"&gt;批&lt;/span&gt;大卻，导大窾        批：劈，击。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;如土&lt;span class="dotu"&gt;委&lt;/span&gt;地        委：卸落，坠下。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;技&lt;span class="dotu"&gt;盖&lt;/span&gt;至此乎        盖：大概。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-047" no="11" type="single" passage="p10">
+      <stem>&lt;p&gt;11．下列句子中加点“而”的意义和用法，与例句相同的一项是（   ）&lt;/p&gt;&lt;p&gt;例：官知止&lt;span class="dotu"&gt;而&lt;/span&gt;神欲行&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;提刀&lt;span class="dotu"&gt;而&lt;/span&gt;立&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;羽化&lt;span class="dotu"&gt;而&lt;/span&gt;登仙&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;朝济&lt;span class="dotu"&gt;而&lt;/span&gt;夕设版焉&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;内自虚&lt;span class="dotu"&gt;而&lt;/span&gt;外树怨于诸侯&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-048" no="12" type="single" passage="p10">
+      <stem>&lt;p&gt;12．下列对选文的理解和分析，&lt;span class="dotu"&gt;不恰当&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;庖丁的解牛刀，“以无厚入有间”，因此刀刃十九年“若新发于硎”。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;庖丁解牛能“以神遇而不以目视”，主要是因为他“依乎天理，因其固然”。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;对技术的追求、对规律的尊重、探求和运用是庖丁技艺高超的主要原因。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;本文以庖丁解牛喻一个人的养生之道，阐释了庄子顺其自然的处世哲学。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-049" no="12" type="single" passage="p10">
+      <stem>&lt;p&gt;12．本题考查学生理解文章内容的能力。&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;“对技术的追求”错。庖丁不停留在掌握具体的“技”上，而是“进乎技”，探求“道”——解牛的规律。&lt;br&gt;故选C。&lt;br&gt;参考译文：&lt;br&gt;庖丁给梁惠王宰牛。手接触的地方，肩膀倚靠的地方，脚踩的地方，膝盖顶的地方，哗哗作响，进刀时豁豁地，没有不合音律的：合乎（汤时）《桑林》舞乐的节拍，又合乎（尧时）《经首》乐曲的节奏。&lt;br&gt;梁惠王说：“嘻，好啊！（你解牛的）技术怎么竟会高超到这种程度啊？”&lt;br&gt;梁惠王说：“好啊！我听了庖丁的这番话，懂得了养生的道理了。”&lt;br&gt;阅读下面文言文，完成小题。&lt;br&gt;晋侯、秦伯围郑，以其无礼于晋，且贰于楚也。晋&lt;span class="dotu"&gt;军&lt;/span&gt;函陵，秦军氾南。&lt;br&gt;侠之狐言于郑伯曰：“国危矣，若使烛之武见秦君，师必退。”公从之。辞曰：“臣之壮也，犹不如人；今老矣，无能为也已。”公曰：“吾不能早用子，今急而求子，是寡人之过也。然郑亡，子亦有不利焉。”许之。&lt;br&gt;（节选自《烛之武退秦师》）&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-050" no="13" type="single" passage="p10">
+      <stem>&lt;p&gt;13．下列句子中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;晋&lt;span class="dotu"&gt;军&lt;/span&gt;函陵    军：驻扎。&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;焉用亡郑以&lt;span class="dotu"&gt;陪&lt;/span&gt;邻    陪：增加。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;行李&lt;/span&gt;之往来    行李：商旅。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;span class="dotu"&gt;阙&lt;/span&gt;秦以利晋    阙：侵损、削减。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-051" no="14" type="single" passage="p10">
+      <stem>&lt;p&gt;14．下列句子中加点“而”的意义和用法，与例句相同的一项是（   ）&lt;/p&gt;&lt;p&gt;例：夜缒&lt;span class="dotu"&gt;而&lt;/span&gt;出&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;倚歌&lt;span class="dotu"&gt;而&lt;/span&gt;和之&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;德不厚&lt;span class="dotu"&gt;而&lt;/span&gt;望国之治&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;赂秦&lt;span class="dotu"&gt;而&lt;/span&gt;力亏&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;君子博学&lt;span class="dotu"&gt;而&lt;/span&gt;日参省乎己&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-052" no="15" type="single" passage="p10">
+      <stem>&lt;p&gt;15．下列对选文的理解与分析，&lt;span class="dotu"&gt;不恰当&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;晋秦围郑是因郑国“无礼于晋，且贰于楚”，这也暗示秦郑并无仇怨，而这正是烛之武说退秦师的重要前提。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;作者在叙述事件的过程中，非常注意相关内容前后照应，比如烛之武“夜缒而出”呼应了前面的“国危矣”。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;烛之武从“阙秦以利晋”的既成事实出发，帮助秦伯分析了亡郑之害与存郑之利，可谓句句击中秦伯的心坎。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;选文记述了晋秦联合攻打郑国之前开展的一场外交斗争，生动刻画了烛之武通晓利害、能言善辩的人物形象。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-053" no="15" type="single" passage="p10">
+      <stem>&lt;p&gt;15．本题考查学生理解文章内容的能力。&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;“既成事实”错误，结合原文“若不阙秦，将焉取之？阙秦以利晋，唯君图之”可知，应是预测。&lt;br&gt;故选C。&lt;br&gt;参考译文：&lt;br&gt;晋文公、秦穆公出兵围攻郑国，因为郑国曾对文公无礼，并且郑国同时依附于楚国与晋国。晋军驻扎在函陵，秦军驻扎在氾水的南面。&lt;br&gt;郑国大夫佚之狐对郑文公说：“国家很危险了！如果派烛之武去见秦国的国君，秦国的军队必定撤退。”郑伯同意了。烛之武辞谢说：“我在壮年的时候，尚且不如别人；现在老了，无能为力啊。”郑公说：“我不能早早用你，现在由于情况危急因而求您，这是我的过错。然而，郑国灭亡了，你也有所不利啊！”烛之武就答应了。&lt;br&gt;阅读下面的文言文，完成下面小题。&lt;br&gt;&lt;strong&gt;赤壁赋（节选）&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-054" no="16" type="single" passage="p10">
+      <stem>&lt;p&gt;16．下列句中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;水波不&lt;span class="dotu"&gt;兴&lt;/span&gt;    兴：起&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;举酒&lt;span class="dotu"&gt;属&lt;/span&gt;客    属：劝酒&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;正襟&lt;span class="dotu"&gt;危&lt;/span&gt;坐    危：端正&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;顺流而&lt;span class="dotu"&gt;东&lt;/span&gt;也    东：向东&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-055" no="17" type="single" passage="p10">
+      <stem>&lt;p&gt;17．下列句子中加点词的意义和用法，相同的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;月出&lt;span class="dotu"&gt;于&lt;/span&gt;东山之上         况吾与子渔樵&lt;span class="dotu"&gt;于&lt;/span&gt;江渚之上&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;扣舷&lt;span class="dotu"&gt;而&lt;/span&gt;歌之               拔剑切&lt;span class="dotu"&gt;而&lt;/span&gt;啖之&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;其&lt;/span&gt;声呜呜然                 吾&lt;span class="dotu"&gt;其&lt;/span&gt;还也&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;渺沧海&lt;span class="dotu"&gt;之&lt;/span&gt;一粟             行李&lt;span class="dotu"&gt;之&lt;/span&gt;往来&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-056" no="18" type="single" passage="p10">
+      <stem>&lt;p&gt;18．下列对文章内容和写法的理解与分析，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;第一段写夜游赤壁的情景，交代时间、地点、人物，展现了一幅诗情画意的夜游图，表达了作者夜游赤壁的兴奋之情。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;作者饮酒乐极，扣舷而歌，抒发其思“美人”而不得见的怅然失意的情怀。歌词里所说的“美人”实际上是作者的理想和一切美好事物的化身。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;文章运用主客问答的方式，使行文结构波澜起伏，摇曳多姿；客的一番话是试图用曹操的经历说明人生短暂，要珍惜时间，创造“一世之雄”的伟业。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;作者运用比喻的手法，将抽象而不易捉摸的感情和思想变化，写得具体可感，如“寄蜉蝣于天地，渺沧海之一粟”。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-057" no="19" type="fill" passage="p10">
+      <stem>&lt;p&gt;19．请把上面文言文中画横线的句子翻译成现代汉语。&lt;/p&gt;&lt;p&gt;纵一苇之所如，凌万顷之茫然。&lt;/p&gt;</stem>
+      <options>
+        <option key="D">&lt;p&gt;东：名词用作动词，向东行进。句意：随着江水向东行驶。&lt;br&gt;故选D。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-058" no="20" type="single" passage="p10">
+      <stem>&lt;p&gt;20．下列句中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;肩之所&lt;span class="dotu"&gt;倚&lt;/span&gt;        倚：靠着&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;乃中《经首》之&lt;span class="dotu"&gt;会&lt;/span&gt;        会：节奏&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;庖丁&lt;span class="dotu"&gt;释&lt;/span&gt;刀对曰        释：解脱&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;臣之所&lt;span class="dotu"&gt;好&lt;/span&gt;者道也        好：喜爱&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-059" no="21" type="single" passage="p10">
+      <stem>&lt;p&gt;21．下列选项中加点词的意义和用法，与其他三项&lt;span class="dotu"&gt;不相同&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;庖丁&lt;span class="dotu"&gt;为&lt;/span&gt;文惠君解牛&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;视&lt;span class="dotu"&gt;为&lt;/span&gt;止，行为迟&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;为&lt;/span&gt;之四顾&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;span class="dotu"&gt;为&lt;/span&gt;之踌躇满志&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-060" no="22" type="single" passage="p10">
+      <stem>&lt;p&gt;22．下列对文言文内容和写法的理解与分析，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;庖丁解牛能做到“以神遇而不以目视”，主要原因是“依乎天理，因其固然”。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;庖丁的解牛刀，“以无厚入有间”，游刃有余，因此刀刃十九年“若新发于硎”。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;文中把三年前庖丁用刀的情况跟普通厨工用刀的情况对比，衬托庖丁的超凡技艺。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;本文以庖丁解牛比喻人的养生之道，阐释了庄子的处世哲学，蕴含着深刻的哲理。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-061" no="23" type="fill" passage="p10">
+      <stem>&lt;p&gt;23．请把上面文言文中画横线的句子翻译成现代汉语。&lt;/p&gt;&lt;p&gt;以无厚入有间，恢恢乎其于游刃必有余地矣！&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;释：放下。句意：庖丁放下刀回答说。&lt;br&gt;故选C。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-062" no="24" type="single" passage="p10">
+      <stem>&lt;p&gt;24．下列加点词语的解释不正确的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;古之&lt;span class="dotu"&gt;学者&lt;/span&gt;必有师                学者：求学的人。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;今之&lt;span class="dotu"&gt;众人&lt;/span&gt;，其下圣人也亦远矣    众人：一般人。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;吾&lt;span class="dotu"&gt;从而&lt;/span&gt;师之                    从而：跟随(他)。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;君子&lt;span class="dotu"&gt;不齿&lt;/span&gt;                      不齿：不值得谈论。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-063" no="25" type="single" passage="p10">
+      <stem>&lt;p&gt;25．下列对文中有关词语含义的理解，不正确的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;句读，古人指文辞的休止和停顿处。文辞语意已尽处为“句”，未尽而须停顿的地方为“读”。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;童子，与科举考试中的“童生”意思相同，都指未成年(古代一般是14岁以下)的读书人。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;小学，古代把研究文字训诂音韵方面的学问叫小学，今天指的是接受最初阶段教育的学校。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;六艺经传，“六艺”指的是《诗》《书》《礼》《乐》《易》《春秋》六部经典，“传”是解释经书的著作。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-064" no="26" type="single" passage="p10">
+      <stem>&lt;p&gt;26．下列对原文内容的理解分析，正确的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;圣人没有经常可以学习的老师，孔子就多次更换老师，因为只要道理存在的地方就是老师存在的地方。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;韩愈对巫医乐师百工之人相互学习的风气大加赞美，因为在学习方面他强调有教无类，学习不应该有等级差别。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;文章谈论了从师学习的态度，认为任何人都可以作自己的老师，不应因地位贵贱或年龄差别，就不肯虚心学习。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;作者从“道之所存，师之所存”的择师标准出发，推论出“今其智乃反不能及，其可怪也欤”的论断。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-065" no="27" type="fill" passage="p10">
+      <stem>&lt;p&gt;27．把文中画横线的语句翻译成现代汉语。&lt;/p&gt;&lt;p&gt;圣人之所以为圣，愚人之所以为愚，其皆出于此乎？&lt;/p&gt;</stem>
+      <options>
+        <option key="D">&lt;p&gt;“不齿”：不屑与之同列，羞与为伍。句意：君子们不屑一提。&lt;br&gt;故选D。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-066" no="28" type="single" passage="p10">
+      <stem>&lt;p&gt;28．下列句中加点词的解释，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;莫不&lt;span class="dotu"&gt;中&lt;/span&gt;音  中：符合&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;技&lt;span class="dotu"&gt;盖&lt;/span&gt;至此乎  盖：同“盍”，何&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;因&lt;/span&gt;其固然  因：趁着&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;span class="dotu"&gt;善&lt;/span&gt;刀而藏之  善：揩拭&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-067" no="29" type="single" passage="p10">
+      <stem>&lt;p&gt;29．下列选项中加点词的意义和用法，相同的一组是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;始臣&lt;span class="dotu"&gt;之&lt;/span&gt;解牛之时    异乎三子者&lt;span class="dotu"&gt;之&lt;/span&gt;撰&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;臣&lt;span class="dotu"&gt;以&lt;/span&gt;神遇而不以目视  百姓皆&lt;span class="dotu"&gt;以&lt;/span&gt;王为爱也&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;而&lt;/span&gt;刀刃若新发于硎    臂非加长也，&lt;span class="dotu"&gt;而&lt;/span&gt;见者远&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;恢恢乎其&lt;span class="dotu"&gt;于&lt;/span&gt;游刃必有余地矣  寄蜉蝣&lt;span class="dotu"&gt;于&lt;/span&gt;天地&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-068" no="30" type="single" passage="p10">
+      <stem>&lt;p&gt;30．下列对文章内容和写法的理解与分析，&lt;span class="dotu"&gt;不正确&lt;/span&gt;的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;庖丁解牛时的行为举止以及发出的声响合乎音律，富有节奏，故而引得文惠君对其技艺大加赞赏。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;将庖丁与良庖、族庖更换刀具的频率进行对比，充分证明了庖丁“依乎天理”这一做法的正确性。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;庖丁技艺虽已炉火纯青，但仍保持戒惧之心，这也是其刀解牛数千头仍完好如初的一个重要原因。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;庄子借此文阐明了如下道理：人若想养生，必须对自己的身体结构充分了解，且使行为合乎“道”。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-069" no="31" type="fill" passage="p10">
+      <stem>&lt;p&gt;31．请把上面文言文中画横线的句子翻译成现代汉语。&lt;/p&gt;&lt;p&gt;臣之所好者道也，进乎技矣。&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;“因：趁着”错误，“因”，顺着。句意：顺着它本来的结构。&lt;br&gt;故选C。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-070" no="32" type="single" passage="p10">
+      <stem>&lt;p&gt;32．下列语句中加点字解释有误的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;与时独心推&lt;span class="dotu"&gt;让&lt;/span&gt;之：谦让&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;自古论刑取其&lt;span class="dotu"&gt;要&lt;/span&gt;：要旨&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;以此&lt;span class="dotu"&gt;恨&lt;/span&gt;韩公为不知己：遗憾&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;余&lt;span class="dotu"&gt;故&lt;/span&gt;为文隐公所知：从前&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-071" no="33" type="fill" passage="p10">
+      <stem>&lt;p&gt;33．将文中画线句翻译为现代汉语。&lt;/p&gt;&lt;p&gt;（1）安定孟与时与余为同年进士，以余年长，常兄事之。&lt;/p&gt;&lt;p&gt;（2）嘉靖二十九年，虏骑薄都城，公卿会内廷，赵先生独申大议。&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-072" no="34" type="fill" passage="p10">
+      <stem>&lt;p&gt;34．从全文来看，本文与《送东阳马生序》的主要手法有何不同？分别表达了作者的何种赠别之意？请结合全文作答。&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;“让”：礼让。句意：独独与时真心推崇礼让我。&lt;br&gt;故选A。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-073" no="35" type="single" passage="p10">
+      <stem>&lt;p&gt;35．下列语句中加点字解释有误的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;不&lt;span class="dotu"&gt;蔓&lt;/span&gt;不枝：生长枝蔓&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;span class="dotu"&gt;宜&lt;/span&gt;乎众矣：应当&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;丈夫之&lt;span class="dotu"&gt;冠&lt;/span&gt;也：行加冠礼&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;必敬必&lt;span class="dotu"&gt;戒&lt;/span&gt;：警戒&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-074" no="36" type="single" passage="p10">
+      <stem>&lt;p&gt;36．下列语句中加点字的意义和用法相同的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;濯清涟&lt;span class="dotu"&gt;而&lt;/span&gt;不妖         一怒&lt;span class="dotu"&gt;而&lt;/span&gt;诸侯惧&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;父命之         辍耕&lt;span class="dotu"&gt;之&lt;/span&gt;垄上&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;是焉得&lt;span class="dotu"&gt;为&lt;/span&gt;大丈夫乎     不足&lt;span class="dotu"&gt;为&lt;/span&gt;外人道也&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;span class="dotu"&gt;以&lt;/span&gt;顺为正者     故临崩寄臣&lt;span class="dotu"&gt;以&lt;/span&gt;大事也&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-075" no="37" type="single" passage="p10">
+      <stem>&lt;p&gt;37．对文中画线句翻译最准确的一项是（   ）&lt;/p&gt;&lt;p&gt;得志，与民由之；不得志，独行其道。&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;能够实现自己的志向时，给人民自由；不能够实现自己的志向时，就独自行走自己的道路。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;能够实现自己的志向时，给人民自由；不能够实现自己的志向时，就让百姓走自己的路。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;能够实现自己的志向时，与百姓一同遵循正道而行；不能够实现自己的志向时，就独自行走自己的道路。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;能够实现自己的志向时，与百姓一同遵循正道而行；不能够实现自己的志向时，就让百姓走自己的路。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-076" no="38" type="single" passage="p10">
+      <stem>&lt;p&gt;38．下列对文章理解和分析有误的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;两文都凸显了所写对象的精神品质。甲文中“莲”象征的君子洁身自爱，乙文中的大丈夫意志坚定，坚守初心。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;两文都表达了作者鲜明的情感。甲文表达了对莲的赞美和对菊花、牡丹的不屑，乙文表达了对大丈夫的赞叹和对张仪等人的鄙视。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;两文都运用了对比手法。甲文中把世人对牡丹的爱和对莲花的爱进行对比；乙文中将“妾妇之道”和“大丈夫之道”进行对比。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;两文都用语气词增强表达效果。甲文中“宜乎众矣”，“矣”表达了作者深深的感慨；乙文中“是焉得为大丈夫乎”，“焉”“乎”表达了对对方观点的坚决否定。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-077" no="38" type="single" passage="p10">
+      <stem>&lt;p&gt;38．本题考查学生分析理解文章内容的能力。&lt;/p&gt;</stem>
+      <options>
+        <option key="B">&lt;p&gt;“对菊花、牡丹的不屑”“对张仪等人的鄙视”说法有误。原文列举菊花、牡丹和张仪等人的例子，是为了衬托作者对莲花的赞美和“大丈夫之道”的理解，并没有对它们的不屑和鄙视。&lt;br&gt;故选B。&lt;br&gt;参考译文：&lt;br&gt;甲&lt;br&gt;水上、陆地上各种草本木本的花，值得喜爱的非常多。晋代的陶渊明只喜爱菊花。从李氏唐朝以来，世上的人十分喜爱牡丹。而我唯独喜爱莲花从淤泥中长出却不被污染，经过清水的洗涤却不显得妖艳。它的茎内空外直，不生蔓不长枝，香气远播更加清香，笔直洁净地立在水中。人们只能远远地观赏而不能靠近赏玩它啊。&lt;br&gt;我认为菊花，是花中的隐士；牡丹，是花中的富贵者；莲花，是花中品德高尚的君子。唉！对于菊花的喜爱，陶渊明以后就很少听到了。对于莲花的喜爱，像我一样的还有什么人呢？对于牡丹的喜爱，当然就很多人了！&lt;br&gt;乙&lt;br&gt;阅读下面的文言文，完成下列小题。&lt;br&gt;沛公已出，项王使都尉陈平召沛公。沛公曰：“今者出，未辞也，&lt;span class="dotu"&gt;为&lt;/span&gt;之奈何？”樊哙曰：“大行不顾细谨，大礼不辞小让。如今人方为刀俎，我为鱼肉，何辞&lt;span class="dotu"&gt;为&lt;/span&gt;？”于是遂去。&lt;br&gt;（节选自《史记·项羽本纪》）&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-078" no="39" type="single" passage="p10">
+      <stem>&lt;p&gt;39．下列加点字词的解释，不正确的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;拔剑切而&lt;span class="dotu"&gt;啖&lt;/span&gt;之      啖：吃&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;杀人如不能&lt;span class="dotu"&gt;举&lt;/span&gt;    举：举起&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;窃&lt;/span&gt;为大王不取也    窃：私下&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;沛公起&lt;span class="dotu"&gt;如&lt;/span&gt;厕    如：往&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-079" no="40" type="single" passage="p10">
+      <stem>&lt;p&gt;40．下列句子中加点的词的意义或用法相同的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;起，立&lt;span class="dotu"&gt;而&lt;/span&gt;饮之          劳苦&lt;span class="dotu"&gt;而&lt;/span&gt;功高如此&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;夫秦王有虎狼&lt;span class="dotu"&gt;之&lt;/span&gt;心      此亡秦&lt;span class="dotu"&gt;之&lt;/span&gt;续耳&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;span class="dotu"&gt;以&lt;/span&gt;待大王来            项王未有&lt;span class="dotu"&gt;以&lt;/span&gt;应&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;我为鱼肉，何辞&lt;span class="dotu"&gt;为&lt;/span&gt;      &lt;span class="dotu"&gt;为&lt;/span&gt;之奈何&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-080" no="41" type="single" passage="p10">
+      <stem>&lt;p&gt;41．下列句子与画横线的句子句式相同的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;莲，花之君子者也（《爱莲说》）&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;苟全性命于乱世（《出师表》）&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;微斯人，吾谁与归（《岳阳楼记》）&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;士不可以不弘毅（《论语·泰伯》）&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-081" no="42" type="single" passage="p10">
+      <stem>&lt;p&gt;42．对画波浪线的句子翻译正确的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;所以派遣将领把守函谷关，是为了防备其他盗贼的进入和意外的变故。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;特意派遣将领把守函谷关的原因，是为了防备其他盗贼的出入和非常紧急的事情。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;所以派遣将领把守函谷关，是为了防备其他盗贼的出入和非常紧急的事情。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;特意派遣将领把守函谷关的原因，是为了防备其他盗贼的进入和意外的变故。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-082" no="43" type="single" passage="p10">
+      <stem>&lt;p&gt;43．下列各句加横线字解释不正确的一项是（ ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;高祖令诸故项籍臣&lt;u&gt;名&lt;/u&gt;籍 名：称呼……的名字&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;u&gt;存&lt;/u&gt;诸故人，请谢宾客 存：问候&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;然其游知交，皆其大父&lt;u&gt;行&lt;/u&gt; 行：辈，辈分&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;庄&lt;u&gt;稍&lt;/u&gt;迁为鲁中尉、济南太守 稍：稍微，略微&lt;br&gt;44．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-083" no="45" type="single" passage="p10">
+      <stem>&lt;p&gt;45．下列句中加横线词语意义和现代汉语相同的一项是（ ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;执宾主之礼，以其贵&lt;u&gt;下人&lt;/u&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;闻人之善言，进之上，&lt;u&gt;唯恐&lt;/u&gt;后&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;及&lt;u&gt;晚节&lt;/u&gt;，汉征匈奴&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;庄任人&lt;u&gt;宾客&lt;/u&gt;为大农僦人&lt;br&gt;46．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-084" no="47" type="single" passage="p10">
+      <stem>&lt;p&gt;47．下列加横线的字，意义用法相同的一组是（ ）&lt;/p&gt;&lt;p&gt;&lt;u&gt;与&lt;/u&gt;嬴不助五国也&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;脱张羽&lt;u&gt;于&lt;/u&gt;厄，声闻梁楚之间青，取之&lt;u&gt;于&lt;/u&gt;蓝，而青于蓝&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;u&gt;其&lt;/u&gt;慕长者，如恐不见燕畏赵，&lt;u&gt;其&lt;/u&gt;势必不敢留君&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;请治行&lt;u&gt;者&lt;/u&gt;何也又因厚币用事&lt;u&gt;者&lt;/u&gt;臣靳尚&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;u&gt;与&lt;/u&gt;官属言，若恐伤之&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-085" no="48" type="single" passage="p10">
+      <stem>&lt;p&gt;48．下列对原文有关内容的分析和概括，不正确的一项是（ ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;郑庄的先祖曾因不奉诏而被逐，郑庄也以行侠仗义为自豪，因解救张羽而闻名，虽然年小官薄，却能结交天下名士。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;郑庄为人谦和平易，从不摆架子。他交游十分广泛，连皇帝都有所耳闻。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;郑庄在朝廷上，常常揣测迎合皇帝的意思，不敢明确地决断是非。但一有机会，也总向皇帝荐上士人及下属好的言论。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;郑庄在任用官吏的问题上，与司马安意见不合，后来司马安乘隙诬陷，使他一度丢了官职。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-086" no="45" type="sub" passage="p10">
+      <stem>&lt;p&gt;45．试题分析：本题考查文言虚词的意思和用法。A项，两个“于”都是介词，都表示动作行为的起点，相当于“从”；其余三项，B项，两个“其”字，都是代词，但前者是人称代词，后者是指示代词；C项两个“者”字都是助词，但前者在句中表示停顿，后者用在定语和中心词之间，相当于“的”；D项两个“与”字，前者是介词，后者是动词。&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-087" no="46" type="sub" passage="p10">
+      <stem>&lt;p&gt;46．试题分析：本题考查学生对文本内容的理解和概括。D项，“意见不合”和“乘隙诬陷”有误，在文中无根据。&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-09-088" no="49" type="single" passage="p10">
+      <stem>&lt;p&gt;49．对下列句子中加点字的解释，有误的一项是(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;span class="dotu"&gt;除&lt;/span&gt;臣冼马              除：革除&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;以刘日&lt;span class="dotu"&gt;薄&lt;/span&gt;西山          薄：迫近&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;则刘病日&lt;span class="dotu"&gt;笃&lt;/span&gt;            笃：病重&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;span class="dotu"&gt;逮&lt;/span&gt;奉圣朝，沐浴清化    逮：到了&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-089" no="50" type="single" passage="p10">
+      <stem>&lt;p&gt;50．下列句中，加点文言虚词的意义和用法完全相同的一项是(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;①州司临门，急&lt;span class="dotu"&gt;于&lt;/span&gt;星火   ②是臣尽节&lt;span class="dotu"&gt;于&lt;/span&gt;陛下之日长&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;①臣之进退，实&lt;span class="dotu"&gt;为&lt;/span&gt;狼狈   ②况臣孤苦，特&lt;span class="dotu"&gt;为&lt;/span&gt;尤甚&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;①伏惟圣朝&lt;span class="dotu"&gt;以&lt;/span&gt;孝治天下   ②猥&lt;span class="dotu"&gt;以&lt;/span&gt;微贱，当侍东宫&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;①报养刘&lt;span class="dotu"&gt;之&lt;/span&gt;日短也       ②奚以&lt;span class="dotu"&gt;之&lt;/span&gt;九万里而南为&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-090" no="51" type="single" passage="p10">
+      <stem>&lt;p&gt;51．下列语句中加点的词语，活用类型不相同的一组是(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;①且臣少&lt;span class="dotu"&gt;仕&lt;/span&gt;伪朝，历职郎署   ②虽然，犹有未&lt;span class="dotu"&gt;树&lt;/span&gt;也&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;①非臣陨首所能&lt;span class="dotu"&gt;上&lt;/span&gt;报         ②雄州&lt;span class="dotu"&gt;雾&lt;/span&gt;列，俊采星驰&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;①臣具以表闻               ②&lt;span class="dotu"&gt;屈&lt;/span&gt;贾谊于长沙&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;①是以区区不能废远         ②宾主尽东南之&lt;span class="dotu"&gt;美&lt;/span&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-091" no="52" type="single" passage="p10">
+      <stem>&lt;p&gt;52．下列对这段文字的分析，不正确的一项是(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;这段文字叙述了朝廷屡次征召催逼，自己辞不赴命，进退两难的处境，提出了“愿乞终养”的要求。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;“逮奉圣朝……实为狼狈”一段分别以“逮”“寻”两个时间副词领起，连续两次征召，一次“辞不赴命”，一次“辞不就职”，原因都是祖母“供养无主”，与全文首段呼应。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;本段连用“察臣”“举臣”“拜臣”“除臣”到“责臣”“催臣”，不仅文法错落，显出由弛而张、逐步紧迫的情势，同时也体现出先恭维皇恩浩荡，后申诉委屈矛盾的心理层次。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;在本段末，作者以两个年龄数字的对比，说明报国日长，尽孝日短，表明忠孝难以两全，有力地证明自己只好舍忠而取孝的抉择的正确性，以使皇帝心甘情愿地批准他的请求。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-09-092" no="53" type="fill" passage="p10">
+      <stem>&lt;p&gt;53．翻译下面的文句。&lt;/p&gt;&lt;p&gt;①臣欲奉诏奔驰，则刘病日笃；欲苟顺私情，则告诉不许。&lt;/p&gt;&lt;p&gt;②伏惟圣朝以孝治天下，凡在故老，犹蒙矜育，况臣孤苦，特为尤甚。&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;除：授予官职。句意：任命我为冼马。&lt;br&gt;故选A。&lt;/p&gt;</option>
+      </options>
+    </question>
+  </questions>
+</category>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="math-01" subject="数学" name="集合与充要条件" index="1" total="21" source="湖南省对口高考 数学 真题分类汇编">
+  <intro>&lt;p&gt;&lt;strong&gt;&lt;img class="fig" src="images/math-01/img001.png" style="width:41px" alt="图"&gt;&lt;/strong&gt;&lt;strong&gt;&lt;img class="fig" src="images/math-01/img002.png" style="width:40px" alt="图"&gt;&lt;/strong&gt;&lt;strong&gt;专题01  集合与充要条件&lt;/strong&gt;&lt;/p&gt;</intro>
+  <passages/>
+  <questions>
+    <question id="math-01-001" no="1" type="single">
+      <stem>&lt;p&gt;1，(2013湖南对口高考)已知集合&lt;em&gt;A&lt;/em&gt;=&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;，集合&lt;em&gt;B&lt;/em&gt;=&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;，则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∩&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt; =（       ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mo&gt;∅&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-002" no="2" type="single">
+      <stem>&lt;p&gt;2. (2013湖南对口高考)”&lt;em&gt;x&lt;/em&gt;=2”是”（&lt;em&gt;x&lt;/em&gt;-1）(&lt;em&gt;x&lt;/em&gt;-2)=0”的什么条件（       ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-003" no="3" type="single">
+      <stem>&lt;p&gt;3. (2014湖南对口高考)已知集合&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;,&lt;/em&gt;则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∪&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;等于         (       )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-004" no="4" type="single">
+      <stem>&lt;p&gt;4. (2014湖南对口高考) “&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mi&gt;y&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt;”是“&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mrow&gt;&lt;mi&gt;y&lt;/mi&gt;&lt;/mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;”的                 （       ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-005" no="5" type="single">
+      <stem>&lt;p&gt;5. (2015湖南对口高考)已知集合&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;，&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;，则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∩&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt; ,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;{&lt;/mo&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt; , &lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;mo&gt;}&lt;/mo&gt;&lt;/mrow&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-006" no="6" type="single">
+      <stem>&lt;p&gt;6. (2015湖南对口高考) “&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”是“&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”的（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件                  &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-007" no="7" type="single">
+      <stem>&lt;p&gt;7. (2016湖南对口高考)设全集&lt;em&gt;U&lt;/em&gt;={1，2，3，4，5}，&lt;em&gt;A&lt;/em&gt;={1，2}，&lt;em&gt;B&lt;/em&gt;={5}，则(&lt;em&gt;C&lt;/em&gt;&lt;em&gt;u&lt;/em&gt;&lt;em&gt;A&lt;/em&gt;)&lt;em&gt;UB&lt;/em&gt;=（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;{5}&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;{3&lt;em&gt;,&lt;/em&gt;4&lt;em&gt;,&lt;/em&gt;5}&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;{3&lt;em&gt;,&lt;/em&gt;4}&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;{1&lt;em&gt;,&lt;/em&gt;2&lt;em&gt;,&lt;/em&gt;5}&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-008" no="8" type="single">
+      <stem>&lt;p&gt;8. (2016湖南对口高考) “&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;lt;&lt;/mo&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;或&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;gt;&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”是“&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;lt;&lt;/mo&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”的（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-009" no="9" type="single">
+      <stem>&lt;p&gt;9. (2016湖南对口高考)不等式&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;|&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;|&lt;/mtext&gt;&lt;mo&gt;&amp;gt;&lt;/mo&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;的解集为（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;|&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;gt;&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;|&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;lt;&lt;/mo&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;|−&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mo&gt;&amp;lt;&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;lt;&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;|&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;lt;&lt;/mo&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;或&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;&amp;gt;&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-010" no="10" type="single">
+      <stem>&lt;p&gt;10. (2017湖南对口高考)已知集合&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;，&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;，&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;,&lt;/em&gt;则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∪&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-011" no="11" type="single">
+      <stem>&lt;p&gt;11. (2018湖南对口高考)己知集合&lt;em&gt;A&lt;/em&gt;={1&lt;em&gt;,&lt;/em&gt;2&lt;em&gt;,&lt;/em&gt;3&lt;em&gt;,&lt;/em&gt;4}， &lt;em&gt;B&lt;/em&gt;={3&lt;em&gt;,&lt;/em&gt;4&lt;em&gt;,&lt;/em&gt;5&lt;em&gt;,&lt;/em&gt;6}，则&lt;em&gt;A&lt;/em&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mo&gt;∩&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;B&lt;/em&gt;=（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;{1&lt;em&gt;,&lt;/em&gt;2&lt;em&gt;,&lt;/em&gt;3&lt;em&gt;,&lt;/em&gt;4&lt;em&gt;,&lt;/em&gt;5&lt;em&gt;,&lt;/em&gt;6}&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;{2&lt;em&gt;,&lt;/em&gt;3&lt;em&gt;,&lt;/em&gt;4}&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;{3&lt;em&gt;,&lt;/em&gt;4}&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;｛1&lt;em&gt;,&lt;/em&gt;2&lt;em&gt;,&lt;/em&gt;5&lt;em&gt;,&lt;/em&gt;6}&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-012" no="12" type="single">
+      <stem>&lt;p&gt;12. (2018湖南对口高考) “&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;/mrow&gt;&lt;/math&gt;=9”是“&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;/math&gt; =3”的（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分必要条件&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分不必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-013" no="13" type="single">
+      <stem>&lt;p&gt;13. (2019湖南对口高考)已知集合&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;，&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;mtext&gt;，&lt;/mtext&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;，且&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∪&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;，则&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;0&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;1&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;2&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;3&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-014" no="14" type="single">
+      <stem>&lt;p&gt;14. (2019湖南对口高考) “&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;＞&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”是“&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;＞&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”的(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;即不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-015" no="15" type="single">
+      <stem>&lt;p&gt;15. (2020湖南对口高考)已知集合 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∩&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;,&lt;/em&gt; 则 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt; (     )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;2&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-016" no="16" type="single">
+      <stem>&lt;p&gt;16. (2020湖南对口高考) “ &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt; ” 是 “ &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt; ” 的 (     )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分必要条件&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分不必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-017" no="17" type="single">
+      <stem>&lt;p&gt;17. (2021湖南对口高考)已知集合 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;,&lt;/em&gt; 且 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;∩&lt;/mo&gt;&lt;mi&gt;B&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-018" no="18" type="single">
+      <stem>&lt;p&gt;18. (2021湖南对口高考) “&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;”是“&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/msup&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt; ”的(   )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件 &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-019" no="19" type="single">
+      <stem>&lt;p&gt;19. (2022湖南对口高考)设全集 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;U&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;7&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;,&lt;/em&gt; 集合 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;em&gt;,&lt;/em&gt; 则 &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;msub&gt;&lt;mrow&gt;&lt;mi&gt;C&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;U&lt;/mi&gt;&lt;/mrow&gt;&lt;/msub&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;/mrow&gt;&lt;/math&gt;(&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;   )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;7&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;7&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;&lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;{&lt;/mtext&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mtext&gt;,&lt;/mtext&gt;&lt;mn&gt;7&lt;/mn&gt;&lt;mtext&gt;}&lt;/mtext&gt;&lt;/mrow&gt;&lt;/math&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-020" no="20" type="single">
+      <stem>&lt;p&gt;20. (2022湖南对口高考) “ &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mtext&gt;(&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mtext&gt;)(&lt;/mtext&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mtext&gt;−&lt;/mtext&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;mtext&gt;)&lt;/mtext&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;0&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt; ” 是 “ &lt;math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt; ” 的(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;充分不必要条件&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;必要不充分条件&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;充分且必要条件&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;既不充分也不必要条件&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="math-01-021" no="21" type="single">
+      <stem>&lt;p&gt;21. (2023湖南对口高考)已知集合，，则（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+      </options>
+    </question>
+  </questions>
+</category>

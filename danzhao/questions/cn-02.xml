@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="cn-02" subject="语文" name="字形" index="2" total="26" source="湖南省对口高考 语文 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/cn-02/img001.png" style="width:40px" alt="图"&gt;专题2 字形&lt;/p&gt;&lt;p&gt;湖南省对口升学考试每年都会对汉字的字形进行考查，主要考点集中在常见字、常用字、易混字等方面，特别是易混字，即因音近、形近或音义相近而导致的混淆。考查的重点是音形相近易混的词语、成语，题量为1题，题型是单项选择题，分值为3分。题目的设置多干扰性强，迷惑性大，不宜直接做出判断。因此，在2025年湖南对口升学考试的备考过程中，考生应该重点注意音近字、形近字、形声字，掌握教材中的重点词语， 同时对《中等职业学校语文教学大纲》所要求的字词进行复习掌握。     &lt;/p&gt;</intro>
+  <passages/>
+  <questions>
+    <question id="cn-02-001" no="1" type="single">
+      <stem>&lt;p&gt;1．(2014年湖南省对口高考试题)下列词语中，没有错别字的一组是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;松弛　谈笑风声&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;熨贴　金榜提名&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;诀择　仗义直言　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;安详　泾渭分明&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-002" no="2" type="single">
+      <stem>&lt;p&gt;2．(2015年湖南省对口高考试题)下列词语中，有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;一尘不染&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;当之无魁&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;断壁残垣　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;俯仰苍茫&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-003" no="3" type="single">
+      <stem>&lt;p&gt;3．(2016年湖南省对口高考试题)下列词语有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;悠久　遵重&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;辉煌　百家争鸣&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;艰巨　剧烈　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;懈怠　固步自封&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-004" no="4" type="single">
+      <stem>&lt;p&gt;4．(2017年湖南省对口高考试题)下列词语有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;安营扎寨　斗转星移&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;吐露芬芳　蔚然成林&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;翠碧连云　气贯长虹&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;青筋暴露　摒住呼吸&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-005" no="5" type="single">
+      <stem>&lt;p&gt;5．(2018年湖南省对口高考试题)下列词语有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;知行合一&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;见贤思齐&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;求同存异　　　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;形神兼倍&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-006" no="6" type="single">
+      <stem>&lt;p&gt;6.(2019年湖南省对口高考试题)语段中的下列词语，有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;绿水青山　　&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;莺歌燕语&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;安静详和　　　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;柔美多情&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-007" no="7" type="single">
+      <stem>&lt;p&gt;7.(2020年湖南省对口高考试题)语段中的下列词语，有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;文人默客　　&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;绵延不休&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;千古流传　　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;雄浑激越&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-008" no="8" type="single">
+      <stem>&lt;p&gt;8.(2021年湖南省对口高考试题)语段中的下列词语，有错别字的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;源远流长&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;宏伟壮丽&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;艰韧不屈&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;岁月锤炼&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-009" no="9" type="single">
+      <stem>&lt;p&gt;9.(2022年湖南省对口高考试题)语段中的下列词语，有错别字的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;撒娇  琐碎&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;屋梁  悠扬&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;飘荡  蔚篮&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;澎湃  忙碌&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-010" no="10" type="single">
+      <stem>&lt;p&gt;10.(2023年湖南省对口高考试题)语段中的下列词语，有错别字的一项是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;呼啸   歌咏&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;奔弛    躯壳&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;膨胀   潮汐&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;边塞    堑壕&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-011" no="11" type="single">
+      <stem>&lt;p&gt;11.(2024年湖南省对口高考试题)语段中的下列词语，有错别字的一项是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;围坐&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;翩跹&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;骏马   &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;雕塑&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;暮年&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;谪仙&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;驰俜   &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;蕴藏&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-012" no="1" type="single">
+      <stem>&lt;p&gt;1．下列各组词语中，没有错别字的一组是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;渴望  撕毁  撕杀  不可磨灭&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;妥协  屠杀  企图  繁荣昌盛&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;松懈  阴谋  阴暗  毫无疑意&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;姿态  决议  抉择  坚苦奋斗&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-013" no="2" type="single">
+      <stem>&lt;p&gt;2．下列词语中，&lt;span class="dotu"&gt;没有&lt;/span&gt;错别字的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;掂念      斯杀        刀光剑影&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;磨砺      祥和        发号施令&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;部暑      酒馔        含糊奇辞&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;修葺      干躁        厚古薄今&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-014" no="3" type="single">
+      <stem>&lt;p&gt;3．下列各句中，没有错别字且注音全都正确的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;中国精神，在抗疫中淬（cuì）练，在磨砺中升华。这笔弥足珍贵的精神财富，永远是中华民族披荆（jīn）斩棘、奋勇向前的力量之源。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;掩映（yìng）在绿树丛中的港督府于1855年建成，在以后的一个多世纪中，包括彭定康在内的许多港督曾对其进行过大规模扩建、改建和装修。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;作为一位具有创造性的书法家，她在艺术上孜孜以求，将帖（tiè）学和碑学有机融合，在擅长行草书的基础上，熔颜、米于一炉，笔力遒劲（jìn），跌宕多姿。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;青史如镜，鉴照峥嵘岁月；初心如炬，辉映前行之路。不管遇到怎样的惊滔骇浪，我们都应始终乘（chéng）势而上，瞄准既定目标，擎（qíng）举科学权杖，以真理驱逐谬论。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-015" no="4" type="single">
+      <stem>&lt;p&gt;4．下列各句中，没有错别字且加点字的注音全部正确的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;未来之星青少年足球选拔赛已举行多届赛事，共有超过7500名青少年在属于他们的绿&lt;span class="dotu"&gt;茵&lt;/span&gt;（yīng）场上，踢出了无限精彩与可能。8支经过预赛&lt;span class="dotu"&gt;厮&lt;/span&gt;（sī）杀而晋级的队伍，将上演最后的巅峰对决。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;经年&lt;span class="dotu"&gt;累&lt;/span&gt;（lěi）月、日复一日地默默坚守，&lt;span class="dotu"&gt;栉&lt;/span&gt;（zhì）风沐雨，黄帝故里的每一寸土地都留下了他不知疲倦的足迹，他把人生最后那一抹容光，永远定格在了这条守护平安的大路上。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;《流浪地球》中英雄倍出，主人公们在形势危急之时雷厉风行地做了该做的事。电影虽然有部分台词略显浮夸，但瑕不掩&lt;span class="dotu"&gt;瑜&lt;/span&gt;（yú），绝对可以&lt;span class="dotu"&gt;媲&lt;/span&gt;（pìn）美好莱坞史诗科幻大片。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;每次登录电子邮箱、微博或使用银行卡、会员卡时都须输入密码，而不同的密码容易混&lt;span class="dotu"&gt;淆&lt;/span&gt;（xiáo），这给人们平添了许多烦恼。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-016" no="5" type="single">
+      <stem>&lt;p&gt;5．下列选项中有错别字的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;挥斥方遒   楔入   罅隙   摈弃&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;酣畅淋漓   张惶   照管   契阔&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;铮嵘岁月   脂膏   踌躇   磨蹭&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;出类拔萃   雍容   锈蚀   虔诚&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-017" no="6" type="single">
+      <stem>&lt;p&gt;6．下列词语中有错别字的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;爆炸  笼统  辨别  精明强干&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;和睦  烦燥  徘徊  心荒意乱&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;逻辑  推辞  辉煌  索然无味&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;疏远  眺望  流逝  富丽堂皇&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-018" no="7" type="single">
+      <stem>&lt;p&gt;7．下列词语中，没有错别字的一项是 （   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;嘟囔    隧道    掂脚尖    昂首阔步&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;娇嗔    笼罩    橡皮筋    憾天动地&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;检阅    温存    耍滑头    不知所措&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;尴尬    安祥    翘下巴    一惊一乍&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-019" no="8" type="single">
+      <stem>&lt;p&gt;8．下列词语没有错别字的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;猖獗    敷衍    倩影    含辛如苦&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;丰姿    帐簿    袅娜    没精打采&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;虹霓    炫耀    馈赠    闲情逸志&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;朗照    弥望    风致    鸟语盈耳&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-020" no="9" type="single">
+      <stem>&lt;p&gt;9．下列词语中有错别字的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;寥廓        撕裂        遐想        瞻前顾后&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;山梁        慷慨        挑剔        全神贯注&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;接洽        步履        沧桑        礼尚往来&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;诚垦        肆虐        烦脑        残羹冷炙&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-021" no="10" type="single">
+      <stem>&lt;p&gt;10．下列字形没有错别字的一项是(    )&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;并行不背 杀一儆百 连篇累牍&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;遗笑大方 不胫而走 一筹莫展&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;饱经沧桑 不落窠臼 矢志不渝&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;众口烁金 破绽百出 鳞次栉比&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-022" no="11" type="single">
+      <stem>&lt;p&gt;11．下列选项中没有错别字的一项是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;蜡炬     云蒸霞蔚     瞻前顾后     掂量&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;震撼     磕磕拌拌     落荒而逃     亲昵&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;胁迫     出类拔萃     雍荣华贵     帐篷&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;分蘖     离群索居     雷厉风行     浮燥&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-023" no="12" type="single">
+      <stem>&lt;p&gt;12．下列词语中，全都有错别字的一组是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;沧茫    万户侯    寥廓    书生义气&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;橘子州    融汇贯通    气慨    怄心沥血&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;竟自由    力挽狂澜    罅隙    酣畅淋漓&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;张皇    通迅员    发髻    篷篷松松&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-024" no="13" type="single">
+      <stem>&lt;p&gt;13．下列各组词语中，&lt;span class="dotu"&gt;没有&lt;/span&gt;错别字的一组是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;安详    融会贯通    针砭时弊    饮鸩止渴&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;编纂    肺腑之言    身先仕卒    暴殄天物&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;诀别    暇不掩瑜    旁征博引    颐指气使&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;寒喧    苦思冥想    应接不暇    名副其实&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-025" no="14" type="single">
+      <stem>&lt;p&gt;14．下列词语书写全部正确的一项是（   ）。&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;躯体  耕耘  楔入  万户候&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;掂量  踌躇  担搁  笑咪咪&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;皎洁  安祥  撕裂  莫明其妙&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;忸怩  虔诚  惆怅  书生意气&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-02-026" no="15" type="single">
+      <stem>&lt;p&gt;15．下列各项中没有错别字的一项句是（   ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;楔入    销融       不事雕琢     酣唱淋漓&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;吟诵    分辨       风华正茂     狂飙突进&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;洪涛    醇酒       瞻前顾后     霞为云蒸&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;婉转    岩璧        卓有成效    一惊一咋&lt;/p&gt;</option>
+      </options>
+    </question>
+  </questions>
+</category>

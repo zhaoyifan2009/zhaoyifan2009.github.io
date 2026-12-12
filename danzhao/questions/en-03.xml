@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="en-03" subject="英语" name="交际用语" index="3" total="70" source="湖南省对口高考 英语 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/en-03/img001.png" style="width:40px" alt="图"&gt;【中职专用】湖南省近七年（2017-2023）对口高考英语真题分类汇编&lt;/p&gt;&lt;p&gt;03交际用语&lt;/p&gt;</intro>
+  <passages>
+    <passage id="p1" title="（2023年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景和含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+    <passage id="p2" title="（2022年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景和含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+    <passage id="p3" title="（2021年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景和含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+    <passage id="p4" title="（2020年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景和含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+    <passage id="p5" title="（2019年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景或含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+    <passage id="p6" title="（2018年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景或含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+    <passage id="p7" title="（2017年·湖南对口真题）">&lt;p&gt;(一)选择：看下面10组小对话。根据文字提供的信息，从A、B、C、D四个选项中选出一个符合对话情景或含义的最佳选项，并将答案填涂在答题卡上。&lt;/p&gt;</passage>
+  </passages>
+  <questions>
+    <question id="en-03-001" no="31" type="single" passage="p1">
+      <stem>&lt;p&gt;31. ---- Will you be able to finish your report today?&lt;/p&gt;&lt;p&gt;----__________.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I hope so&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I like it&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I'll do so&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I'd love it&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-002" no="32" type="single" passage="p1">
+      <stem>&lt;p&gt;32. ---- How did you find your visit to Qingdao, Joanna?&lt;/p&gt;&lt;p&gt;----__________. &lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I went there alone&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Oh, wonderful indeed&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;First by train and then by ship&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;A guide led me the way&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-003" no="33" type="single" passage="p1">
+      <stem>&lt;p&gt;33. ---- These books are too heavy for me to carry.&lt;/p&gt;&lt;p&gt;----__________. &lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I need your help&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I'll give you a hand&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Please do me a favour&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;You may ask for help&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-004" no="34" type="single" passage="p1">
+      <stem>&lt;p&gt;34. ---- Bill, if it doesn't rain, we can go straight on and spend more time in Vienna.&lt;/p&gt;&lt;p&gt;----__________. I just want to hear Mozart.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Well done&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's it&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;That's great&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It doesn't matter&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-005" no="35" type="single" passage="p1">
+      <stem>&lt;p&gt; 35. ---- Thank you for joining in our conversation tonight.&lt;/p&gt;&lt;p&gt;----__________. &lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;It's my duty&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It’s all right&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;It's my pleasure&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's nice to say so&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-006" no="36" type="single" passage="p1">
+      <stem>&lt;p&gt;36. ----I've studied growing plants as one of my interests. Could I make some suggestions? &lt;/p&gt;&lt;p&gt;----__________. &lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Take it easy&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Go right ahead&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Don't mention it&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;You will make it&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-007" no="37" type="single" passage="p1">
+      <stem>&lt;p&gt; 37. ---- I am afraid I can't return the book to you before Friday. &lt;/p&gt;&lt;p&gt;----__________. You can keep it until next week.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Not at all&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Be careful&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Don't be afraid&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Take your time&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-008" no="38" type="single" passage="p1">
+      <stem>&lt;p&gt;38. ---- I can't repair these machines until tomorrow, I'm afraid.&lt;/p&gt;&lt;p&gt;---- That's OK. There’s__________.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;no way&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;no wonder&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;no doubt&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;no hurry&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-009" no="39" type="single" passage="p1">
+      <stem>&lt;p&gt;39. ---- Reading is the best way to pass time on the train.&lt;/p&gt;&lt;p&gt;----__________. I never go travelling without a book.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;That’s true&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;You are joking&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I don't think so&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It sounds like fun&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-010" no="40" type="single" passage="p1">
+      <stem>&lt;p&gt;40. ---- Next week I'll take part in the oral English competition.&lt;/p&gt;&lt;p&gt;----__________. &lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Never mind&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Not too bad&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Good luck&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Have a nice day&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-011" no="31" type="fill" passage="p2">
+      <stem>&lt;p&gt;31. — Shall we go out for some outdoor activities?&lt;/p&gt;&lt;p&gt;— ______ .&lt;/p&gt;&lt;p&gt;That’s a good idea&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;B. You’re welcome     &lt;/p&gt;&lt;p&gt;It doesn’t matter&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;D. It’s none of your business&lt;/p&gt;</stem>
+    </question>
+    <question id="en-03-012" no="32" type="single" passage="p2">
+      <stem>&lt;p&gt;32. — We were caught in a heavy rain yesterday and were all wet.&lt;/p&gt;&lt;p&gt;— ______ .&lt;/p&gt;&lt;p&gt;Sounds exciting&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;B. Enjoy yourself&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;You are so lucky&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I’m sorry to hear that&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-013" no="33" type="single" passage="p2">
+      <stem>&lt;p&gt;33. — Can you come over to my house for dinner?&lt;/p&gt;&lt;p&gt;— ______ .Shall I bring something?&lt;/p&gt;&lt;p&gt;Perhaps next time      B. Have a nice meal&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;Yes, I’d love to&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It depends&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-014" no="34" type="fill" passage="p2">
+      <stem>&lt;p&gt;34. — Summer holiday is coming! I’m going to Hainan to see my aunt.&lt;/p&gt;&lt;p&gt;— ______ .&lt;/p&gt;&lt;p&gt;Thank you&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;B. Have a good trip&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;C. My pleasure&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;D. Not at all&lt;/p&gt;</stem>
+    </question>
+    <question id="en-03-015" no="35" type="single" passage="p2">
+      <stem>&lt;p&gt;35. — Jenny, I think I’ll just have some coffee for a change.&lt;/p&gt;&lt;p&gt;— ______ . The coffee I bought yesterday is in the cupboard.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;With pleasure&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Never mind&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Help yourself&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Forget it&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-016" no="36" type="single" passage="p2">
+      <stem>&lt;p&gt;36. — Thanks a lot for taking care of my boy when I was away.&lt;/p&gt;&lt;p&gt;— ______ . We had great fun together.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;All the best&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Well done&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;That’s right&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Don’t mention it&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-017" no="37" type="single" passage="p2">
+      <stem>&lt;p&gt;37. — What a beautiful song! It brings the great old days back to me.&lt;/p&gt;&lt;p&gt;— ______ . I feel the same.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No wonder&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That’s true&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;No problem&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Take it easy&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-018" no="38" type="single" passage="p2">
+      <stem>&lt;p&gt;38. — I feel really bad about all the mess.&lt;/p&gt;&lt;p&gt;— ______ . I can always clear it up later.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Don’t worry&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That sounds great&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Thanks a lot&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Go ahead&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-019" no="39" type="single" passage="p2">
+      <stem>&lt;p&gt;39. — I’m afraid I can’t pass the test tomorrow.&lt;/p&gt;&lt;p&gt;— ______ ! I’m sure you’ll make it.&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No way&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Congratulations&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Fantastic&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Cheer up&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-020" no="40" type="single" passage="p2">
+      <stem>&lt;p&gt;40. — I’ve nothing on me except this ten-yuan note to give you, I’m afraid.&lt;/p&gt;&lt;p&gt;— Never mind. ______ . We really appreciate your help.&lt;/p&gt;&lt;p&gt;Every little helps&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;                   B. The more, the better  &lt;/p&gt;</stem>
+      <options>
+        <option key="C">&lt;p&gt;It’s better to give than to receive&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;No one is perfect&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-021" no="31" type="single" passage="p3">
+      <stem>&lt;p&gt;31．—Tom fell off his bike and hurt his knee．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Pretty good．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's too bad．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;That's funny．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Wonderful．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-022" no="32" type="single" passage="p3">
+      <stem>&lt;p&gt;32．—May I use your computer, Mr．Black?&lt;/p&gt;&lt;p&gt;—________ I will use my iPad instead．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Sure, go ahead．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's nothing．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Sorry, you can't．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I'm afraid not．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-023" no="33" type="single" passage="p3">
+      <stem>&lt;p&gt;33．—Would you like more dumplings, Harry?&lt;/p&gt;&lt;p&gt;—________ I'm full．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Yes, please．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;No way．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;No, thanks．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;All right．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-024" no="34" type="single" passage="p3">
+      <stem>&lt;p&gt;34．—Thank you for showing me the way．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;It's my pleasure．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Thank you very much．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;No problem．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's kind of you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-025" no="35" type="single" passage="p3">
+      <stem>&lt;p&gt;35．—Do you think it will be cool tomorrow?&lt;/p&gt;&lt;p&gt;—________ It has been too hot for a week．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;That's all right．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I'm afraid so．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Of course not．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I hope so．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-026" no="36" type="single" passage="p3">
+      <stem>&lt;p&gt;36．—Tomorrow my parents will take me to Hong Kong Disneyland．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Take it easy．&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It's a good idea．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Have a good day．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Gook luck to you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-027" no="37" type="single" passage="p3">
+      <stem>&lt;p&gt;37．—I'm very sorry I am late．Too crowded in the street．&lt;/p&gt;&lt;p&gt;—________ Better late than never．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I'm sorry to hear that．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;You'd better not．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;You're welcome．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It doesn't matter．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-028" no="38" type="single" passage="p3">
+      <stem>&lt;p&gt;38．—Let's go for a picnic on Saturday, James．&lt;/p&gt;&lt;p&gt;—________ I have to do my homework at home．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;What a pity！&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Don't worry．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Sounds great！&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;How come?&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-029" no="39" type="single" passage="p3">
+      <stem>&lt;p&gt;39．—The black T­shirt is very good on you．And it's only 30 yuan．&lt;/p&gt;&lt;p&gt;—Great．________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;It looks bad．&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I'll take it．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I don't like it．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's too expensive．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-030" no="40" type="single" passage="p3">
+      <stem>&lt;p&gt;40．—How are you doing, Daisy?&lt;/p&gt;&lt;p&gt;—________， thank you．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I'm coming&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I'm a teacher&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I'd love to&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I'm OK&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-031" no="31" type="single" passage="p4">
+      <stem>&lt;p&gt;31．—Sorry, I took the wrong seat．&lt;/p&gt;&lt;p&gt;—________ I will take yours instead．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No way．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;All right．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Excuse me．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;That's all right．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-032" no="32" type="single" passage="p4">
+      <stem>&lt;p&gt;32．—Mum, I've got the first prize in the speech competition．&lt;/p&gt;&lt;p&gt;—________， my boy．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Well done&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;With pleasure&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Good luck&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's hard to say&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-033" no="33" type="single" passage="p4">
+      <stem>&lt;p&gt;33．—Will you join in the discussion tomorrow?&lt;/p&gt;&lt;p&gt;—________ Maybe I'll have a meeting．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Never mind．&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Well, I'm not sure．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Certainly．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Thanks a lot．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-034" no="34" type="single" passage="p4">
+      <stem>&lt;p&gt;34．—Would you mind my turning up the TV？The New Year concert has just begun．&lt;/p&gt;&lt;p&gt;—________ Just go ahead．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Don't say that．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;You're kidding．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I'm afraid so．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Of course not．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-035" no="35" type="single" passage="p4">
+      <stem>&lt;p&gt;35．—I'm going to take the kids to see the movie．&lt;/p&gt;&lt;p&gt;—________ The kids are too young．That movie is not suitable for them．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;You'd better not．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Good idea．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I think so．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;No problem．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-036" no="36" type="single" passage="p4">
+      <stem>&lt;p&gt;36．—Nowadays children are bearing too heavy a learning burden．&lt;/p&gt;&lt;p&gt;—________ So much homework do they have to do that they almost have no time to play．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;So what?&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It can't be better．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Good idea．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I can't agree more．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-037" no="37" type="single" passage="p4">
+      <stem>&lt;p&gt;37．—May I do some sports after I finish my homework? &lt;/p&gt;&lt;p&gt;—________ It's good for your health．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I hope not．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Sorry, you can't．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Of course．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's your duty．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-038" no="38" type="single" passage="p4">
+      <stem>&lt;p&gt;38．—My friends and I will go fishing today．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;My pleasure．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Thanks a lot．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Have a nice day．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Nice to see you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-039" no="39" type="single" passage="p4">
+      <stem>&lt;p&gt;39．—I tried to pass the driving test, but I failed．&lt;/p&gt;&lt;p&gt;—________ Gook luck to you next time．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;That's great．&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's a pity．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;It's interesting．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Glad to hear that．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-040" no="40" type="single" passage="p4">
+      <stem>&lt;p&gt;40．—I'm sorry．I broke your tea cup．&lt;/p&gt;&lt;p&gt;—________ I have another one at home．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;It doesn't matter．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Here you are．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Take your time．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;That's too bad．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-041" no="31" type="single" passage="p5">
+      <stem>&lt;p&gt;31．—Can you help me repair the bike?&lt;/p&gt;&lt;p&gt;—________ Come and get it in half an hour．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No problem．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's right．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I'm sorry I can't．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Never mind．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-042" no="32" type="single" passage="p5">
+      <stem>&lt;p&gt;32．—Rose isn't here today．Is she ill?&lt;/p&gt;&lt;p&gt;—________ I saw her at the doctor's this morning．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I hope so．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I don't know．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I'm afraid so．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I don't think so．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-043" no="33" type="single" passage="p5">
+      <stem>&lt;p&gt;33．—Excuse me, where is the Moonlight Hotel?&lt;/p&gt;&lt;p&gt; —________ I am a stranger myself．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Have a good time．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I don't agree with you．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;That's for sure．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Sorry, I don't know．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-044" no="34" type="single" passage="p5">
+      <stem>&lt;p&gt;34．—Reading is a good way to kill time on the plane．&lt;/p&gt;&lt;p&gt;—________ I never go traveling without a book．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;You're joking．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's true．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Glad to hear that．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;That would be nice．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-045" no="35" type="single" passage="p5">
+      <stem>&lt;p&gt;35．—Are you confident about the English speech contest, Sally?&lt;/p&gt;&lt;p&gt;—________ I've got everything ready．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Of course not．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It's hard to say．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Sure, I am．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's impossible．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-046" no="36" type="single" passage="p5">
+      <stem>&lt;p&gt;36．—Shall we go to Alberta for the summer holiday?&lt;/p&gt;&lt;p&gt;—________ It's one of the world's cleanest places．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Sounds great．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Not at all．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;You're kidding．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's nothing．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-047" no="37" type="single" passage="p5">
+      <stem>&lt;p&gt;37．—It will be my turn．I feel a little nervous．&lt;/p&gt;&lt;p&gt;—________ You can make it．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;The same to you．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Take it easy．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;It's wonderful．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Don't say that．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-048" no="38" type="single" passage="p5">
+      <stem>&lt;p&gt;38．—Remember to print on both sides of the paper．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Sure, I will．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Me, too．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Good luck．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Well done．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-049" no="39" type="single" passage="p5">
+      <stem>&lt;p&gt;39．—Help yourself to some more fish, Linda．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Pleased to meet you．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It's my pleasure．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;It doesn't matter．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I'm full, thanks．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-050" no="40" type="single" passage="p5">
+      <stem>&lt;p&gt;40．—We failed in the singing competition．&lt;/p&gt;&lt;p&gt;—________ Better times are waiting for you．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No way．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Best wishes．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Cheer up．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Good job．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-051" no="31" type="single" passage="p6">
+      <stem>&lt;p&gt;31．—How do you like the TV play?&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;It's wonderful．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's all right．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Yes, I like it．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;No, I don't like it．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-052" no="32" type="single" passage="p6">
+      <stem>&lt;p&gt;32．—You'd better not eat too much salt．It's bad for your health．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Not at all．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I'm sorry to hear that．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;It doesn't matter．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Thanks for your advice．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-053" no="33" type="single" passage="p6">
+      <stem>&lt;p&gt;33．—________ Something is falling down from the tall building．&lt;/p&gt;&lt;p&gt;—Dear me！It's too dangerous．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Look out！&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Mind your step！&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Come on！&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Shut up!&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-054" no="34" type="single" passage="p6">
+      <stem>&lt;p&gt;34．—Shall we go to the amusement park right away or next weekend?&lt;/p&gt;&lt;p&gt;—________ Any time will do．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Excuse me．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Have a good time．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;I'm afraid．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It's up to you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-055" no="35" type="single" passage="p6">
+      <stem>&lt;p&gt;35．—Wish you good luck in this English exam．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;That would be nice．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Thank you．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Congratulations．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;No problem．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-056" no="36" type="single" passage="p6">
+      <stem>&lt;p&gt;36．—Do you mind my smoking here?&lt;/p&gt;&lt;p&gt;—________ Look at the sign．It says “No smoking”．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Of course not．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;That's too bad．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Sure, go ahead．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;You'd better not．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-057" no="37" type="single" passage="p6">
+      <stem>&lt;p&gt;37．—Thank you for helping me with my physics．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Good idea．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;See you then．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;You're welcome．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Don't say that．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-058" no="38" type="single" passage="p6">
+      <stem>&lt;p&gt;38．—I'm sorry that I forgot to give back your dictionary．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;It's a pleasure．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Never mind．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Don't be nervous．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Bad manners．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-059" no="39" type="single" passage="p6">
+      <stem>&lt;p&gt;39．—I'm always a little nervous when I talk to Mr．Smith．&lt;/p&gt;&lt;p&gt;—________ He's strict, but he is kind to his students．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;That's right．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Sounds great．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Take it easy．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Take your time．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-060" no="40" type="single" passage="p6">
+      <stem>&lt;p&gt;40．—Sharon, remember to lock the door before leaving the room．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;OK, I will．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Yes, please．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;It's hard to say．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;The same to you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-061" no="31" type="single" passage="p7">
+      <stem>&lt;p&gt;31．—Shall we go to the station on foot?&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Enjoy yourself．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Congratulations．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Good idea．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Thank you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-062" no="32" type="single" passage="p7">
+      <stem>&lt;p&gt;32．—Excuse me, Dad, but I'm going to the club to meet my friends in the football team．&lt;/p&gt;&lt;p&gt;—________ &lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Have fun．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I guess so．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Don't worry．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;The same to you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-063" no="33" type="single" passage="p7">
+      <stem>&lt;p&gt;33．—Will you do me a favor and pick me up tonight?&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Well done．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;With pleasure．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Go ahead．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Take it easy．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-064" no="34" type="single" passage="p7">
+      <stem>&lt;p&gt;34．—I'm sorry for being late．I wanted to be here earlier，but the traffic was too heavy．&lt;/p&gt;&lt;p&gt;—________ Please take your seat．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Never mind．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Sounds great．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;That's right．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Glad to hear that．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-065" no="35" type="single" passage="p7">
+      <stem>&lt;p&gt;35．—Could you please turn down the radio？It's too noisy．&lt;/p&gt;&lt;p&gt;—________， Mum．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Sorry, I won't&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It's OK&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;OK, I will&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;It doesn't matter&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-066" no="36" type="single" passage="p7">
+      <stem>&lt;p&gt;36．—Excuse me？May I use your computer now?&lt;/p&gt;&lt;p&gt;—________ I'm typing an important letter．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No problem．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;I'm afraid not．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Take care．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I hope so．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-067" no="37" type="single" passage="p7">
+      <stem>&lt;p&gt;37．—Hi！My name's Tim．It's my first time to be here．&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Nice to meet you．&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It's all right．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;That would be very nice．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Very well, thank you．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-068" no="38" type="single" passage="p7">
+      <stem>&lt;p&gt;38．—Would you like to come to dinner tomorrow evening?&lt;/p&gt;&lt;p&gt;—________&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;Yes, it's true．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;You really do．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;You are welcome．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;Yes, I'd love to．&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-069" no="39" type="single" passage="p7">
+      <stem>&lt;p&gt;39．—Would you like some more tea?&lt;/p&gt;&lt;p&gt;—________，please．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;No more&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;Yes, I would&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;Just a little&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I've had enough&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="en-03-070" no="40" type="single" passage="p7">
+      <stem>&lt;p&gt;40．—If our parents would listen more to us, they would understand us better．&lt;/p&gt;&lt;p&gt;—________ They just expect us to listen．&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;I believe not．&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;It's fine．&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;All right．&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;I can't agree more．&lt;/p&gt;</option>
+      </options>
+    </question>
+  </questions>
+</category>

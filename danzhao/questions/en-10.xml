@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="en-10" subject="英语" name="英汉互译（理工类）" index="10" total="34" source="湖南省对口高考 英语 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/en-10/img001.png" style="width:40px" alt="图"&gt;【中职专用】湖南省近七年（2017-2023）对口高考英语真题分类汇编&lt;/p&gt;&lt;p&gt;10英汉互译（理工类）&lt;/p&gt;</intro>
+  <passages>
+    <passage id="p1" title="（2023年·湖南对口真题）">&lt;p&gt;理工类：&lt;/p&gt;</passage>
+  </passages>
+  <questions>
+    <question id="en-10-001" no="86" type="fill" passage="p1">
+      <stem>&lt;p&gt;86. In the event of fire, this door must be closed.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-002" no="87" type="fill" passage="p1">
+      <stem>&lt;p&gt;87. An engine is considered as the heart of an automobile.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-003" no="88" type="fill" passage="p1">
+      <stem>&lt;p&gt;88. You should also put on your personal protective equipment.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-004" no="89" type="fill" passage="p1">
+      <stem>&lt;p&gt;89. Remember, wrenches should be_________________ (小心使用) and be stored properly.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-005" no="90" type="fill" passage="p1">
+      <stem>&lt;p&gt;90. Please check the________________ (操作手册) for more information about the product.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-006" no="86" type="fill">
+      <stem>&lt;p&gt;86. This is our new assembly line and it is controlled by the computer.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-007" no="87" type="fill">
+      <stem>&lt;p&gt;87. When the machine is not in use, turn it off and unplug it.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-008" no="88" type="fill">
+      <stem>&lt;p&gt;88. Press down this green button to start the machine tool.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-009" no="89" type="fill">
+      <stem>&lt;p&gt;89. Well maintained machines are more reliable, ______ (更安全) and last longer.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-010" no="90" type="fill">
+      <stem>&lt;p&gt;90. Accept whatever makes sense to you ______ (即使) it is constructive criticism.&lt;/p&gt;&lt;p&gt;理工类：&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-011" no="86" type="fill">
+      <stem>&lt;p&gt;86. Start the machine when you are ready to work.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-012" no="87" type="fill">
+      <stem>&lt;p&gt;87. I pressed the wrong button and the machine broke down.&lt;/p&gt;&lt;p&gt;88 These self-driving cars will be powered by renewable energy.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-013" no="89" type="fill">
+      <stem>&lt;p&gt;89. Failure to report equipment problems could___(导致) injuring you.&lt;/p&gt;&lt;p&gt;The new technology is helping people connect to______(无线的) Internet.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-014" no="90" type="sub">
+      <stem>&lt;p&gt;90．wireless&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-015" no="86" type="fill">
+      <stem>&lt;p&gt;86. Our products are truly competitive in the international market.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-016" no="87" type="fill">
+      <stem>&lt;p&gt;87. As requested, I’m enclosing my resume with this letter.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-017" no="88" type="fill">
+      <stem>&lt;p&gt;88. There are four main procedures in the process of making a car.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-018" no="89" type="fill">
+      <stem>&lt;p&gt;89. This could be disastrous __________ (万一) an emergency.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-019" no="90" type="fill">
+      <stem>&lt;p&gt;90. It’s very important to follow the_______(合适的) procedures when you work.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-020" no="86" type="fill">
+      <stem>&lt;p&gt;86. The robots will automatically check to see if the milk is pure.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-021" no="87" type="fill">
+      <stem>&lt;p&gt;87. These measures could save time and also help workers to improve efficiency.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-022" no="88" type="fill">
+      <stem>&lt;p&gt;88. Before running the machine, make sure that all its parts are working properly.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-023" no="89" type="fill">
+      <stem>&lt;p&gt;89. I _______________（对...厌倦）the writing task, I didn’t know how to write a report.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-024" no="90" type="fill">
+      <stem>&lt;p&gt;90. A man with good _______（团队精神）it is more likely to achieve career success.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-025" no="86" type="fill">
+      <stem>&lt;p&gt;86. Never try to clean the machine while it is in motion.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-026" no="87" type="fill">
+      <stem>&lt;p&gt;87. Maintenance means taking care of all the parts, even there inside the machine.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-027" no="88" type="fill">
+      <stem>&lt;p&gt;88. I choose the right cutting tool according to the needs of the work and set it up.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-028" no="89" type="fill">
+      <stem>&lt;p&gt;89. The giant Swiss Army knife has a wide range of tools with one than 100 ____(功能).   &lt;/p&gt;&lt;p&gt;Workers must take reasonable precautions to &lt;u&gt;      &lt;/u&gt; (保护)their own health.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-029" no="90" type="sub">
+      <stem>&lt;p&gt;&lt;strong&gt;90．&lt;/strong&gt;protect&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-030" no="86" type="fill">
+      <stem>&lt;p&gt;86. We will solve the problem as soon as possible.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-031" no="87" type="fill">
+      <stem>&lt;p&gt;87. Traveling is good for people’s health.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-032" no="88" type="fill">
+      <stem>&lt;p&gt;88. We would like to thank you for helping us to improve our work.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-033" no="89" type="fill">
+      <stem>&lt;p&gt;89. Don’t _______________(欺骗) customers in business.&lt;/p&gt;&lt;p&gt;Everybody in our department has to _________(上交) their work reports and plans.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-10-034" no="90" type="sub">
+      <stem>&lt;p&gt;&lt;strong&gt;90&lt;/strong&gt;．do&lt;strong&gt; &lt;/strong&gt;their&lt;strong&gt; &lt;/strong&gt;best&lt;strong&gt;/&lt;/strong&gt;try&lt;strong&gt; &lt;/strong&gt;their&lt;strong&gt; &lt;/strong&gt;best&lt;strong&gt;/&lt;/strong&gt;try&lt;/p&gt;</stem>
+    </question>
+  </questions>
+</category>

@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="cn-08" subject="语文" name="古诗文阅读" index="8" total="40" source="湖南省对口高考 语文 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/cn-08/img001.png" style="width:44px" alt="图"&gt;专题8 古诗文阅读&lt;/p&gt;&lt;p&gt;古代诗歌鉴赏是对口招生考试语文考试中每年必考的内容，要求学生能阅读浅易的古代诗词，其中考查的内容主要表现在对古代诗词的基本常识的掌握，对作品中词语及句子的理解，对表现手法的作用的分析，对作品的形象、语言和表达技巧进行初步的鉴赏，对作品的思想内容进行评价。所谓的阅读浅易，也就是初步鉴赏，主要就是针对诗词本身的内容、形象、情感、语言、表达技巧做概要、粗浅的赏析。  &lt;/p&gt;</intro>
+  <passages>
+    <passage id="p1" title="一、(2014年湖南省对口高考试题)阅读下面的唐诗，完成1—2题。(6分，每小题3分)">&lt;p&gt;夜　雪&lt;/p&gt;&lt;p&gt;白居易&lt;/p&gt;&lt;p&gt;已讶①衾枕冷，复见窗户明。&lt;/p&gt;&lt;p&gt;夜深知雪重，时闻折竹声。&lt;/p&gt;</passage>
+    <passage id="p2" title="二、(2015年湖南省对口高考试题)阅读下面的唐诗，完成1—2题。(6分，每小题3分)">&lt;p&gt;赋得古原草送别&lt;/p&gt;&lt;p&gt;离离原上草，一岁一枯荣。野火烧不尽，春风吹又生。&lt;/p&gt;&lt;p&gt;远芳侵古道，晴翠接荒城。又送王孙去，萋萋满别情。&lt;/p&gt;</passage>
+    <passage id="p3" title="三、(2016年湖南省对口高考试题)阅读下面的唐诗，完成1～2小题。(6分，每小题3分)">&lt;p&gt;过分水岭&lt;/p&gt;&lt;p&gt;温庭筠&lt;/p&gt;&lt;p&gt;溪水无情似有情，入山三日得同行。&lt;/p&gt;&lt;p&gt;岭头便是分头处，惜别潺湲一夜声。&lt;/p&gt;</passage>
+    <passage id="p4" title="四、(2017年湖南省对口高考试题)阅读下面的一首词，完成1—2题。(6分，每小题3分)">&lt;p&gt;南乡子&lt;/p&gt;&lt;p&gt;李　珣&lt;/p&gt;&lt;p&gt;乘彩舫，过莲塘。棹歌惊起睡鸳鸯。游女带花偎伴笑，争窈窕，竞折团荷遮晚照。&lt;/p&gt;</passage>
+    <passage id="p5" title="五、(2018年湖南省对口高考试题)阅读下面的一首诗，完成1～2题。(6分，每小题3分)">&lt;p&gt;东栏梨花&lt;/p&gt;&lt;p&gt;苏　轼&lt;/p&gt;&lt;p&gt;梨花淡白柳深青，柳絮飞时花满城。&lt;/p&gt;&lt;p&gt;惆怅东栏一株雪，人生看得几清明。&lt;/p&gt;</passage>
+    <passage id="p6" title="六、(2019年湖南省对口高考试题)(一)阅读下面的诗歌，完成7～8题。(6分，每小题3分)">&lt;p&gt;泾　溪①&lt;/p&gt;&lt;p&gt;杜荀鹤&lt;/p&gt;&lt;p&gt;泾溪石险人兢慎，终岁不闻倾覆人。&lt;/p&gt;&lt;p&gt;却是平流无石处，时时闻说有沉沦。&lt;/p&gt;</passage>
+    <passage id="p7" title="七、(2020年湖南省对口高考试题)(一)阅读下面的诗歌，完成7～8题。(6分，每小题3分)">&lt;p&gt;&lt;strong&gt;少年行(其一)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;王　维&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;新丰美酒斗十千，咸阳游侠多少年。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;相逢意气为君饮，系马高楼垂柳边。&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p8" title="八、(2021年湖南省对口高考试题)(一)阅读下面的诗歌，完成7～8题。(6分，每小题3分)">&lt;p&gt;&lt;strong&gt;赠从弟(其二)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;刘　桢&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;亭亭山上松，瑟瑟谷中风。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;风声一何盛，松枝一何劲。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;冰霜正惨凄，终岁常端正。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;岂不罹凝寒？松柏有本性。&lt;/strong&gt;&lt;/p&gt;</passage>
+    <passage id="p9" title="九、(2022年湖南省对口高考试题)（一）阅读下面的诗歌，完成7—8题。（6分，每小题3分）">&lt;p&gt;邯郸冬至夜思家  &lt;/p&gt;&lt;p&gt;白居易&lt;/p&gt;&lt;p&gt;邯郸驿时逢冬至，抱膝灯前影伴身。&lt;/p&gt;&lt;p&gt;想得家中夜深坐，还应说着远行人。&lt;/p&gt;</passage>
+    <passage id="p10" title="十、(2023年湖南省对口高考试题)(一)阅读下面的诗歌，完成7~8题。(6分，每小题3分)">&lt;p&gt;富春至严陵山水甚佳(其二)    &lt;/p&gt;&lt;p&gt;纪昀&lt;/p&gt;&lt;p&gt;浓似春云淡似烟，参差绿到大江边。&lt;/p&gt;&lt;p&gt;斜阳流水推篷坐，翠色随人欲上船。&lt;/p&gt;</passage>
+    <passage id="p11" title="一、(2006年湖南高考试题)对下面这首诗的赏析，不正确的一项是( )">&lt;p&gt;鸟鸣涧&lt;/p&gt;&lt;p&gt;王　维&lt;/p&gt;&lt;p&gt;人闲桂花落，夜静春山空。&lt;/p&gt;&lt;p&gt;月出惊山鸟，时鸣春涧中。&lt;/p&gt;&lt;p&gt;A.诗人用花落、山空、月出、鸟鸣这些动态的描写，来反衬出春山的静寂。&lt;/p&gt;&lt;p&gt;B．诗人将静与动巧妙地统一在本诗中，构成了动人的意境。&lt;/p&gt;&lt;p&gt;C．全诗语言清新自然，不堆砌典故。&lt;/p&gt;&lt;p&gt;D．全诗诗中有画，画中有诗，为我们描绘了一幅淡雅而意境幽远的春山月夜图。&lt;/p&gt;</passage>
+    <passage id="p12" title="二、(2007年湖南省对口高考试题)对下面这首诗的赏析，不恰当的一项是( )">&lt;p&gt;约　客&lt;/p&gt;&lt;p&gt;赵师秀&lt;/p&gt;&lt;p&gt;黄梅时节家家雨，青草池塘处处蛙。&lt;/p&gt;&lt;p&gt;有约不来过夜半，闲敲棋子落灯花。&lt;/p&gt;&lt;p&gt;A.前两句写出了时令特色和地方气息，从侧面透露出诗人在静候友人来访时的感受。&lt;/p&gt;&lt;p&gt;B．第三句点题，以“夜半”说明诗人在久久等待，但客人未至，却只听到阵阵的雨声、蛙声。&lt;/p&gt;&lt;p&gt;C．第四句描写了“闲敲棋子”这一细节，生动地表现出诗人此时闲适恬淡的心情。&lt;/p&gt;&lt;p&gt;D．全诗通过对环境和人物动作的渲染，描写诗人雨夜等候客人的情景，含蓄而有韵味。&lt;/p&gt;</passage>
+    <passage id="p13" title="三、(2008年湖南省对口高考试题)诗歌赏析，完成1—2题。">&lt;p&gt;山居秋暝&lt;/p&gt;&lt;p&gt;王　维&lt;/p&gt;&lt;p&gt;空山新雨后，天气晚来秋。&lt;/p&gt;&lt;p&gt;明月松间照，清泉石上流。&lt;/p&gt;&lt;p&gt;竹喧归浣女，莲动下渔舟。&lt;/p&gt;&lt;p&gt;随意春芳歇，王孙自可留。&lt;/p&gt;</passage>
+    <passage id="p14" title="四、(2009年湖南省对口高考试题)诗歌赏析，完成1—2题。">&lt;p&gt;如梦令&lt;/p&gt;&lt;p&gt;李清照&lt;/p&gt;&lt;p&gt;昨夜雨疏风骤，浓睡不消残酒。试问卷帘人，却道海棠依旧。知否？知否？应是绿肥红瘦。&lt;/p&gt;</passage>
+    <passage id="p15" title="五、(2010年湖南省对口高考试题)诗歌赏析，完成1—2题。">&lt;p&gt;明君①词&lt;/p&gt;&lt;p&gt;陈　昭&lt;/p&gt;&lt;p&gt;跨鞍今永诀，垂泪别亲宾。&lt;/p&gt;&lt;p&gt;汉地随行尽，胡关逐望新。&lt;/p&gt;&lt;p&gt;交河拥塞雾，陇日暗沙尘。&lt;/p&gt;&lt;p&gt;唯有孤明月，犹能远送人。&lt;/p&gt;</passage>
+    <passage id="p16" title="六、(2011年湖南省对口高考试题)诗歌赏析，完成1—2题。">&lt;p&gt;晚　晴&lt;/p&gt;&lt;p&gt;李商隐&lt;/p&gt;&lt;p&gt;深居俯夹城，春去夏犹清。天意怜幽草，人间重晚晴。&lt;/p&gt;&lt;p&gt;并添高阁迥，微注小窗明。越鸟巢干后，归飞体更轻。&lt;/p&gt;</passage>
+    <passage id="p17" title="七、(2012年湖南省对口高考试题)诗歌赏析，完成1—2题。">&lt;p&gt;江楼旧感&lt;/p&gt;&lt;p&gt;赵　嘏&lt;/p&gt;&lt;p&gt;独上江楼思渺然，月光如水水如天。&lt;/p&gt;&lt;p&gt;同来望月人何处？风景依稀似去年。&lt;/p&gt;</passage>
+    <passage id="p18" title="八、(2013年湖南省对口高考试题)阅读下面唐诗，完成1—2题。">&lt;p&gt;秋　词&lt;/p&gt;&lt;p&gt;刘禹锡&lt;/p&gt;&lt;p&gt;自古逢秋悲寂寥，我言秋日胜春朝。&lt;/p&gt;&lt;p&gt;晴空一鹤排云上，便引诗情到碧霄。&lt;/p&gt;</passage>
+    <passage id="p19" title="九、阅读下面这首唐诗，完成1—2题。">&lt;p&gt;军城早秋&lt;/p&gt;&lt;p&gt;严武①&lt;/p&gt;&lt;p&gt;昨夜秋风入汉关，朔云边月满西山。&lt;/p&gt;&lt;p&gt;更催飞将追骄虏，莫遣沙场匹马还。&lt;/p&gt;</passage>
+    <passage id="p20" title="十、阅读下面的唐诗，完成1—2小题。">&lt;p&gt;春日忆李白&lt;/p&gt;&lt;p&gt;杜　甫&lt;/p&gt;&lt;p&gt;白也诗无敌，飘然思不群。清新庾开府，俊逸鲍参军。&lt;/p&gt;&lt;p&gt;渭北春天树，江东日暮云。何时一樽酒，重与细论文。&lt;/p&gt;</passage>
+  </passages>
+  <questions>
+    <question id="cn-08-001" no="1" type="single" passage="p1">
+      <stem>&lt;p&gt;1．下列对这首诗描写角度的分析，不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;“衾枕冷”是从触觉的角度来写夜雪的。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;“窗户明”是从视觉的角度来写夜雪的。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;“知雪重”是从味觉的角度来写夜雪的。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;“折竹声”是从听觉的角度来写夜雪的。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-002" no="2" type="single" passage="p1">
+      <stem>&lt;p&gt;2．对这首诗的赏析，下列各项中不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;“讶”“见”二字，从侧面描写了夜雪的情景。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;从“夜深”“时闻”可以看出诗人长夜无眠。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;诗歌第三、四句采用了先果后因的写法。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;诗歌通过对夜雪的描写，表现了诗人对雪的赞美之情。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-003" no="1" type="single" passage="p2">
+      <stem>&lt;p&gt;1．这首诗的作者是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;王维&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;王昌龄&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;白居易&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;杜牧&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-004" no="2" type="single" passage="p2">
+      <stem>&lt;p&gt;2．下列对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首联“枯荣”一词表现的是“原上草”自然的生命特征。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;第二联“烧不尽”“吹又生”表现了草顽强旺盛的生命力。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;第三联的“侵”“接”二字写出了春草的蔓延扩展之势。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;尾联用草之“萋萋”形容王孙送别人时依依惜别的深情。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-005" no="1" type="single" passage="p3">
+      <stem>&lt;p&gt;1．这首诗运用的主要修辞手法是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;比喻&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;拟人&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;反复&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;夸张&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-006" no="2" type="single" passage="p3">
+      <stem>&lt;p&gt;2．下列对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;一、二两句写溪水与诗人一路同行，相依相伴。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;三、四两句写溪水与诗人在岭头惜别，依依难舍。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;该诗写景状物，化无情为有情，别有一番情趣。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;全诗表现了诗人对大自然的喜爱和对现实的憎恶。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-007" no="1" type="single" passage="p4">
+      <stem>&lt;p&gt;1．词起源于唐代，又称(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;小令&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;慢词&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;散曲&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;长短句&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-008" no="2" type="single" passage="p4">
+      <stem>&lt;p&gt;2．下列对这首词的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;前三句以动衬静既表现出游兴的盎然，又渲染了荷塘的静谧。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;第四句声、味、形兼备，刻画出游女的活泼情状和娇羞神态。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;末句对比映衬，夕阳、团荷、脸庞构成一幅鲜亮美妙的图画。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;全词通过动作、细节描写，展示了人物微妙的心理，饶有趣味。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-009" no="1" type="single" passage="p5">
+      <stem>&lt;p&gt;1．下列关于苏轼的解说，不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;“唐宋八大家”之一&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;“豪放派”代表词人&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;晚唐著名的文学家&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;与父、弟合称“三苏&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-010" no="2" type="single" passage="p5">
+      <stem>&lt;p&gt;2．下列对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;第一句用深青的柳色以映衬梨花的洁白，色彩鲜明。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;第二句将纷飞柳絮与满城梨花两相对比，突出主旨。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;第三句以白雪摹状梨花，比喻巧妙，自然铺垫下文。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;第四句用议论的方式收束点睛，由物及人，寄意隽永。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-011" no="7" type="single" passage="p6">
+      <stem>&lt;p&gt;7．下列对这首诗的赏析，不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;一、二句意为行于“石险”处，人们谨慎警惕，常年未发生倾覆。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;三、四句意为行于“平流”无险处，却经常发生“沉沦”的事故。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;石险“不闻倾覆”，平流时有“沉沦”，形成鲜明对比，突出主旨。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;诗歌借景抒怀，以事明理，阐明人生哲理，既能动人，又能服人。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-012" no="8" type="single" passage="p6">
+      <stem>&lt;p&gt;&lt;strong&gt;8．下列选项与诗歌蕴含的哲理，不相符的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;千里之行，始于足下&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;小心驶得万年船&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;生于忧患，死于安乐 &lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;居安思危，有备无患&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-013" no="7" type="single" passage="p7">
+      <stem>&lt;p&gt;&lt;strong&gt;7．下列对这首诗作者的解说，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;晚唐时期著名诗人 &lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;有“诗佛”之称&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;唐代山水诗代表诗人&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;苏轼评价其诗“诗中有画”&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-014" no="8" type="single" passage="p7">
+      <stem>&lt;p&gt;&lt;strong&gt;8．下列对这首诗的赏析，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;一、二句“新丰美酒”“咸阳游侠”并列，以价贵美酒映衬少年游侠的高贵气质和轻财重义。&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;三句写少年游侠一见如故，彼此倾心，意气相投，肝胆相照，举杯痛饮，尽显侠士豪爽性格。&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;四句动静结合，在骏马、高楼、垂柳构成的华美、飘逸的画面中更显出少年游侠的豪迈爽朗。&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;诗歌于清爽流利中展现少年游侠的生活情调和精神风貌，充满浪漫气息，给人以隽永的诗意享受。&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-015" no="7" type="single" passage="p8">
+      <stem>&lt;p&gt;&lt;strong&gt;7．从题材上看，这首诗属于(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;边塞诗&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;咏物诗&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;山水诗&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;田园诗&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-016" no="8" type="single" passage="p8">
+      <stem>&lt;p&gt;&lt;strong&gt;8．下列对这首诗的赏析，&lt;/strong&gt;&lt;strong&gt;&lt;span class="dotu"&gt;不正确&lt;/span&gt;&lt;/strong&gt;&lt;strong&gt;的一项是(　　)&lt;/strong&gt;&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;前两句写松树尽管生长环境恶劣，但仍能与风抗衡，枝繁叶茂，傲然挺立。三、四句“盛”和“劲”字前分别加上“一何”修饰，有力衬托松树无惧风雨的倔强性格。&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;后四句热情歌颂松柏不仅不惧风雨，而且能经住冰霜严寒的考验，始终保持挺拔俊秀的姿态，并点出松柏的优良品质，即“有本性”，具有坚贞的性格和威武不屈之志。&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;诗歌立意高远，诗人以松柏作比，启示人们只有具备坚强、正直的品格，才能战胜一切艰难险阻，勉励堂弟和自己要像松柏那样做人，永远保持坚贞不屈的高尚情操。&lt;/strong&gt;&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;诗歌运用质朴的语言，通过形象的描绘，托物言志，表达了对松树的赞美之情，抒发了诗人远大的理想和高尚的志趣。诗风婉转缠绵，悲而不壮，很好地体现了汉魏风骨。&lt;/strong&gt;&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-017" no="7" type="single" passage="p9">
+      <stem>&lt;p&gt;7.下面对这首诗作者的解说，不正确的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;唐朝著名的现实主义诗人。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;唐代新乐府运动的倡导者。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;主张“文章合为时而著，歌诗合为事而作”。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;代表作有《琵琶行》《将进酒》《长恨歌》等。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-018" no="8" type="single" passage="p9">
+      <stem>&lt;p&gt;8.下列对这首诗的赏析，不正确的一项是（    ）&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首句点明客居地点在邯郸驿站，时节为冬至，已植“思家”之根，同时照应标题。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;次句叙写客店过节，“抱膝”二字，活画出枯坐的神态，“影伴身”更显孤寂之感。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;三、四两句直写思家，实写家人如同自己一般，夜不能寐，思念亲人，耐人寻味。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;全诗用直率质朴、通俗易懂的语言，道出了人们常有的生活体验，感情真挚动人。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-019" no="7" type="single" passage="p10">
+      <stem>&lt;p&gt;7. 从题材上看，这首诗属于&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;送别诗&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;咏物诗&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;边塞诗&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;山水诗&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-020" no="8" type="single" passage="p10">
+      <stem>&lt;p&gt;8. 下列对这首诗的赏析，不正确的一项是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首句写富春山色，运用比喻，写临岸之山和远处之山浓淡不一、深浅相间的妩媚之态。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;次句写江，富春江穿行在葱翠山峦之间， 一座座青山仿佛是浸在水中似的，景色优美。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;后两句写江水，诗人坐在斜阳中，赏波光绿影，看江水像要跃上船舷，描写颇具情趣。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;全诗紧紧抓住一个“翠”字，表现了富春至严陵一带独特景致，想象丰富，立意新巧。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-021" no="8" type="single" passage="p10">
+      <stem>&lt;p&gt;8.B【解析】本题考查诗歌鉴赏。次句“参差绿到大江边”写的是富春山色好似春天的云彩那样浓厚，又好似薄烟轻淡，参差不齐的树影映在江面上，所以“次句写江”的表述错误。故正确答案为B。&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;诗中所写的地点为秦淮河，位于江苏南京。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;诗歌将历史与现实融为一体，意味深长。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;《后庭花》据传为陈后主所作，是靡靡之音。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;全诗表达出对秦淮河繁华景象的由衷赞美。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-022" no="" type="sub" year="2024" passage="p10" label="(2024年湖南省对口高考试题)阅读下面的诗歌，完成7～8题。(6分，每小题3分">
+      <stem>&lt;p&gt;(2024年湖南省对口高考试题)阅读下面的诗歌，完成7～8题。(6分，每小题3分)&lt;/p&gt;&lt;p&gt;泊秦淮 杜牧&lt;/p&gt;&lt;p&gt;烟笼寒水月笼沙，&lt;/p&gt;&lt;p&gt;夜泊秦淮近酒家。&lt;/p&gt;&lt;p&gt;商女不知亡国恨，&lt;/p&gt;&lt;p&gt;隔江犹唱《后庭花》。&lt;/p&gt;</stem>
+    </question>
+    <question id="cn-08-023" no="7" type="single" passage="p10">
+      <stem>&lt;p&gt;7.下列对这首诗作者的解说，不正确的一项是&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;晚唐时期著名诗人。&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;与李商隐并称“小李杜”。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;后世称其为“诗鬼”。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;长于诗赋，以诗歌成就最高。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-024" no="1" type="single" passage="p13">
+      <stem>&lt;p&gt;1．这首诗中对仗工整的两联是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首联　颔联&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;颈联　尾联&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;颔联　颈联　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;首联　尾联&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-025" no="2" type="single" passage="p13">
+      <stem>&lt;p&gt;2．下列赏析不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;这首山水诗寄托了诗人高洁的情怀和对理想境界的追求。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;首联点明了时间与地点，描绘了秋天雨后傍晚山中的宁静清新之美。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;诗中间两联各有侧重，颔联侧重写物，颈联侧重写人。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;尾联借《楚辞·招隐士》中的“王孙兮归来，山中兮不可久留”，表达了与屈原相同的人生愿望。&lt;br&gt;这首诗中对仗工整的两联是C.颔联　颈联。颔联“明月松间照，清泉石上流。”与颈联“竹喧归浣女，莲动下渔舟。”在字数、词性和意境上都呈现出对仗工整的特点。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-026" no="1" type="single" passage="p14">
+      <stem>&lt;p&gt;1．下列对这首词形式的解说，正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;“如梦”是这首词的词题。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;“如梦令”是这首词的词牌名。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;按字数多少分类，这首词应归为中调。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;“知否？知否？应是绿肥红瘦”是词的下阕。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-027" no="2" type="single" passage="p14">
+      <stem>&lt;p&gt;2．下列对这首词内容的赏析，不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;“不消”表面是指酒意未消，实际指的是难以排遣的伤感和烦恼。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;“绿肥红瘦”中，“绿”“红”分别代指叶和花，“肥”“瘦”分别形容叶的茂盛和花的凋零。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;这首词从一般叙述，转入到一问一答，最后抒发感叹，层层拓展，深入。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;作者采用直接抒情的方式，表达了春光易逝、人事无常的伤感情绪。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-028" no="1" type="single" passage="p15">
+      <stem>&lt;p&gt;1．这首诗中对仗的两项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首联　颔联&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;颈联　尾联&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;颔联　颈联　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;首联　尾联&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-029" no="2" type="single" passage="p15">
+      <stem>&lt;p&gt;2．下列赏析不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;第三联通过“拥”“暗”写出了边塞早晨雾气弥漫和大漠落日的昏黄暗淡之景。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;第四联赋予明月以人情，抒写出昭君对汉地的无尽思念和在胡地的孤寂哀愁。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;诗中流露出作者对民族融合的真诚向往之情。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;这首诗歌咏的是王昭君初别汉宫远赴塞外的悲怨离情。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-030" no="1" type="single" passage="p16">
+      <stem>&lt;p&gt;1．这首诗中对仗的两联是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首联　颔联&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;颈联　尾联&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;颔联　颈联　&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;首联　尾联&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-031" no="2" type="single" passage="p16">
+      <stem>&lt;p&gt;2．下列赏析不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;首联点明在清和的初夏时节，作者居处的幽僻。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;“怜幽草”饱含作者对仕宦经历和人情冷暖的诸多感叹。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;颈联描写出凭高极目远眺所见的雨后晚晴之景。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;“重晚晴”表达出一种对美好而短暂事物的珍爱之情。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-032" no="1" type="single" passage="p17">
+      <stem>&lt;p&gt;1．对这首诗的判断，不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;本诗的体裁属于七言律诗。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;诗作运用了比喻的手法。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;第三句由上句绘景转入怀人。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;本诗语言浅近，意境开阔。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-033" no="2" type="single" passage="p17">
+      <stem>&lt;p&gt;2．对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;第一句点题，既写出诗人所处的地点，又抒写了情怀。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;第三句写友人未如约归来，表露出诗人的遗憾和谴责之情。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;“同来”与“独上”相对比，表现出了诗人落寞的感受。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;本诗既描绘了月夜所见的美景，又抒发了怀人的情感。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-034" no="1" type="single" passage="p18">
+      <stem>&lt;p&gt;1．下列对这首诗的一、二句写作手法的分析正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;对比的手法，诗人颂秋与前人悲秋对比。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;拟人的手法，将秋天当作一个人来描写。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;运用了比喻的手法，将秋天比喻成古人。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;运用了对仗的手法，词义词性两两相对。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-035" no="2" type="single" passage="p18">
+      <stem>&lt;p&gt;2．对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;诗人盛赞秋天的美好，反映了作者乐观豁达的心境。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;借鹤飞云霄的形象，表现了诗人奋发向上的精神。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;既描绘了秋高气爽、鹤飞云霄的美景，又抒发了诗人积极乐观的情怀。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;这是一首七言绝句，诗人以秋自喻，以春喻人，表达了强烈的自信。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-036" no="1" type="single" passage="p19">
+      <stem>&lt;p&gt;1．下列对诗句解说有误的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;本诗的体裁是七言律诗，一、二、四句押韵，押an韵。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;本诗的体裁是七言绝句，一、二、四句押韵，押an韵。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;汉关：汉朝的关塞，诗歌中指唐朝军队驻守的关塞。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;飞将：西汉名将李广被匈奴称为“飞将军”，这里泛指严武部下作战勇猛的将领。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-037" no="2" type="single" passage="p19">
+      <stem>&lt;p&gt;2．下列说法不正确的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;诗的前两句通过对秋风、汉关、朔云、边月、西山等景物的描写，描绘了一幅初秋边关阴沉凝重的夜景图，暗示边境局势的紧张，渲染出战败后悲凉的气氛。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;第三句“更催”二字暗示战事已按主将部署胜利展开。笔意酣畅，字字千钧，既显示出战场上势如破竹的气势，也表现了主将刚毅果断的气魄和胜利在握的神情。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;后两句表现了作者作为镇守边疆的将领，斗志昂扬、坚信必胜的豪迈情怀。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;这首诗写得开阖跳跃，气概雄壮，干净利落，表现出地道的统帅本色。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-038" no="1" type="single" passage="p20">
+      <stem>&lt;p&gt;1．下列对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;开头四句，一气贯注，都是对李白诗的热烈赞美。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;颔联赞美李白的诗像庾信的诗那样清新，像鲍照的诗那样俊逸。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;第三联写作者和李白各自所在之地之景，抒发了浓重的离情。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;末联写作者过去和李白把酒论诗的情景。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-039" no="2" type="single" passage="p20">
+      <stem>&lt;p&gt;2．下列对这首诗的赏析，不恰当的一项是(　　)&lt;/p&gt;</stem>
+      <options>
+        <option key="A">&lt;p&gt;从此诗坦荡真率的赞语中，可以见出杜甫对李白的诗作十分钦仰。&lt;/p&gt;</option>
+        <option key="B">&lt;p&gt;全诗通篇始终贯穿着一个“忆”字，把对人和对诗的倾慕怀念，展示得淋漓尽致。&lt;/p&gt;</option>
+        <option key="C">&lt;p&gt;本诗运用了以景寓情的手法，把作者的思念之情，写得深厚无比，情韵绵绵。&lt;/p&gt;</option>
+        <option key="D">&lt;p&gt;这首五言律诗，以“赞诗”发端，以“论文”收结，由人到诗，又由诗回到人，转折自然，用语隽永。&lt;br&gt;答案：&lt;br&gt;一、A&lt;br&gt;二、C&lt;br&gt;三、1.C　2.D&lt;br&gt;四、1.B　2.D&lt;br&gt;五、1.C　2.C&lt;br&gt;六、1.C　2.B&lt;br&gt;七、1.A　2.B&lt;br&gt;八、1.A　【解析】一“悲”一“胜”对比鲜明。此题主要考查学生在赏析诗歌时，要注意了解古诗词常用的修辞手法，并体会其作用。&lt;/p&gt;</option>
+      </options>
+    </question>
+    <question id="cn-08-040" no="2" type="sub" passage="p20">
+      <stem>&lt;p&gt;2．D　【解析】诗人不是以秋自喻，而是以鹤自喻，以鹤喻人。诗人借鹤的形象来表现自己乐观豁达的情怀和积极向上的精神。此诗是诗人被贬朗州后的作品，它一反常人的“悲秋”，以其最大的热情讴歌了秋天的美好。&lt;/p&gt;&lt;p&gt;九、1.A　2.A&lt;/p&gt;&lt;p&gt;十、1.D　2.D&lt;/p&gt;</stem>
+    </question>
+  </questions>
+</category>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<category id="en-11" subject="英语" name="英汉互译（服务类）" index="11" total="32" source="湖南省对口高考 英语 真题分类汇编">
+  <intro>&lt;p&gt;&lt;img class="fig" src="images/en-11/img001.png" style="width:40px" alt="图"&gt;【中职专用】湖南省近七年（2017-2023）对口高考英语真题分类汇编&lt;/p&gt;&lt;p&gt;11英汉互译（服务类）&lt;/p&gt;</intro>
+  <passages>
+    <passage id="p1" title="（2023年·湖南对口真题）">&lt;p&gt;服务类：&lt;/p&gt;</passage>
+    <passage id="p2" title="（2022年·湖南对口真题）">&lt;p&gt;Listen to customers carefully and answer each question patiently.&lt;/p&gt;&lt;p&gt;You should make sure that all the equipment will work well.&lt;/p&gt;</passage>
+  </passages>
+  <questions>
+    <question id="en-11-001" no="86" type="fill" passage="p1">
+      <stem>&lt;p&gt;86. Please extend our sincere thanks to him.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-002" no="87" type="fill" passage="p1">
+      <stem>&lt;p&gt;87. Fill in your address at the bottom of the application form.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-003" no="88" type="fill" passage="p1">
+      <stem>&lt;p&gt;88. We look forward to working together with you again in the near future.&lt;/p&gt;&lt;p&gt;Try to enjoy listening to people even when it is difficult to ___________________(与......相处) them.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-004" no="90" type="fill" passage="p1">
+      <stem>&lt;p&gt;90. Before the meeting, you should make sure that all the equipment will ________________ (运行良好).&lt;/p&gt;&lt;p&gt;服务类：&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-005" no="88" type="fill" passage="p2">
+      <stem>&lt;p&gt;88. Everyone wants to climb career ladders, but we should work hard first.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-006" no="89" type="fill" passage="p2">
+      <stem>&lt;p&gt;89. If you want to attract more customers, try ______ (打广告) in the local paper.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-007" no="90" type="fill" passage="p2">
+      <stem>&lt;p&gt;90. When you ______ (处理) emergencies, the most important thing is to keep calm.&lt;/p&gt;&lt;p&gt;服务类：&lt;/p&gt;&lt;p&gt;86. 认真听客户讲并耐心地回答他们的每个问题。&lt;/p&gt;&lt;p&gt;87. 你应当确保所有的设备都正常运转。&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-008" no="86" type="fill">
+      <stem>&lt;p&gt;86. I'd like to have the parcel checked first before I sign.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-009" no="87" type="fill">
+      <stem>&lt;p&gt;87. We received your letter as to the shortcomings of our service,&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-010" no="88" type="fill">
+      <stem>&lt;p&gt;88. You can return the blouse for a full refund with the sale's receipt within 30 days of purchase.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-011" no="89" type="fill">
+      <stem>&lt;p&gt;89. I have got this promotion as an_______(区域经理) thanks to your help and support.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-012" no="90" type="fill">
+      <stem>&lt;p&gt;90. I have no choice but to complain to the_____(当地的) customers' service.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-013" no="86" type="fill">
+      <stem>&lt;p&gt;86. We would be greatly honoured by your presence.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-014" no="87" type="fill">
+      <stem>&lt;p&gt;87. We would like to make an appointment with Mr. Hunter.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-015" no="88" type="fill">
+      <stem>&lt;p&gt;88. I should have checked the book on delivery.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-016" no="89" type="fill">
+      <stem>&lt;p&gt;89. Mr.Smith has considered your request and___________ (核实) his schedule.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-017" no="90" type="fill">
+      <stem>&lt;p&gt;90. He not only offered me _________ (专业的) advice, but also came to my home to help me.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-018" no="86" type="fill">
+      <stem>&lt;p&gt;86. I’d like to invite you to my home for dinner next Sunday.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-019" no="87" type="fill">
+      <stem>&lt;p&gt;87. Jiuzhaigou is considered to be one of the most beautiful places on earth.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-020" no="88" type="fill">
+      <stem>&lt;p&gt;88. There will be excellent performances at the opening and closing ceremonies.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-021" no="89" type="fill">
+      <stem>&lt;p&gt;89. The sales manager will give a presentation about the _________（售后的）service.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-022" no="90" type="fill">
+      <stem>&lt;p&gt;90. Our electricians _____（忙于）looking into the cause of the accident at the moment.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-023" no="86" type="fill">
+      <stem>&lt;p&gt;86. Would you please fill out the hotel registration form?&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-024" no="87" type="fill">
+      <stem>&lt;p&gt;87. I would like you to join me in a toast to the friendship between us.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-025" no="88" type="fill">
+      <stem>&lt;p&gt;88. I never thought that working as a tour guide could be so challenging&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-026" no="89" type="fill">
+      <stem>&lt;p&gt;89. We have always worked to&lt;u&gt;     &lt;/u&gt;(使……满意) our customers through quality service&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-027" no="90" type="fill">
+      <stem>&lt;p&gt;90. We sincerely invite you to come to our hotel again and we'll give you a 20%&lt;/p&gt;&lt;p&gt;&lt;u&gt;             &lt;/u&gt;（折扣）&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-028" no="86" type="fill">
+      <stem>&lt;p&gt;86. We will solve the problem as soon as possible.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-029" no="87" type="fill">
+      <stem>&lt;p&gt;87. Traveling is good for people’s health.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-030" no="88" type="fill">
+      <stem>&lt;p&gt;88. We would like to thank you for helping us to improve our work.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-031" no="89" type="fill">
+      <stem>&lt;p&gt;89. Don’t _______________(欺骗) customers in business.&lt;/p&gt;&lt;p&gt;Everybody in our department has to _________(上交) their work reports and plans.&lt;/p&gt;</stem>
+    </question>
+    <question id="en-11-032" no="90" type="sub">
+      <stem>&lt;p&gt;&lt;strong&gt;90．&lt;/strong&gt;hand&lt;strong&gt; &lt;/strong&gt;in&lt;/p&gt;</stem>
+    </question>
+  </questions>
+</category>
